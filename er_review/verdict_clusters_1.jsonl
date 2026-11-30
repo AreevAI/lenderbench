@@ -1,0 +1,534 @@
+{"id": "C0000", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0001", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0002", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0003", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0004", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0005", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0006", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0007", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0008", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0009", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0010", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0011", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0012", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0013", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0014", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0015", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0016", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0017", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0018", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0019", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0020", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0021", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0022", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0023", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0024", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0025", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0026", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0027", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0028", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0029", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0030", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0031", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0032", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0033", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0034", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0035", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0036", "verdict": "split", "remove": ["acceleration partners"], "note": "Acceleration LLC vs Acceleration Partners are different companies"}
+{"id": "C0037", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0038", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0039", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0040", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0041", "verdict": "split", "remove": ["accord law apc"], "note": "Accord Buyer LLC vs unrelated law firm Accord Law APC"}
+{"id": "C0042", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0043", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0044", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0045", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0046", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0047", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0048", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0049", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0050", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0051", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0052", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0053", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0054", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0055", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0056", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0057", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0058", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0059", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0060", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0061", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0062", "verdict": "split", "remove": ["aethon br"], "note": "Aethon III BR vs Aethon United BR are different vehicles"}
+{"id": "C0063", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0064", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0065", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0066", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0067", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0068", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0069", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0070", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0071", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0072", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0073", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0074", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0075", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0076", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0077", "verdict": "split", "remove": ["wyspen", "charlestown ace"], "note": "Wyspen Corp (Charlestown Ace) is a separate legal entity from Ailky Corp"}
+{"id": "C0078", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0079", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0080", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0081", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0082", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0083", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0084", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0085", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0086", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0087", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0088", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0089", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0090", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0091", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0092", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0093", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0094", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0095", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0096", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0097", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0098", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0099", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0100", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0101", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0102", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0103", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0104", "verdict": "split", "remove": ["allspring treasury plus money market fund"], "note": "Money market fund is not the Allspring Buyer borrower"}
+{"id": "C0105", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0106", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0107", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0108", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0109", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0110", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0111", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0112", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0113", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0114", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0115", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0116", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0117", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0118", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0119", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0120", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0121", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0122", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0123", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0124", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0125", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0126", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0127", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0128", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0129", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0130", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0131", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0132", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0133", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0134", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0135", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0136", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0137", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0138", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0139", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0140", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0141", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0142", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0143", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0144", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0145", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0146", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0147", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0148", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0149", "verdict": "split", "remove": ["blaschak anthracite", "blaschak coal"], "note": "Blaschak Anthracite coal company unrelated to Anthracite Buyer (Coalfire)"}
+{"id": "C0150", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0151", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0152", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0153", "verdict": "split", "remove": ["royal anvil"], "note": "Royal Anvil unrelated to Anvil Bidco"}
+{"id": "C0154", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0155", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0156", "verdict": "split", "remove": ["ap highlands invest"], "note": "Holdings LP vs Co-Invest LP are different vehicles"}
+{"id": "C0157", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0158", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0159", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0160", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0161", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0162", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0163", "verdict": "split", "remove": ["apollo commercial real estate finance", "apollo intelligence"], "note": "Apollo Acquisition (Appriss Retail) unrelated to Apollo Commercial RE Finance / Apollo Intelligence"}
+{"id": "C0164", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0165", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0166", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0167", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0168", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0169", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0170", "verdict": "split", "remove": ["appriss"], "note": "Appriss Holdings (retail) is a different company from Appriss Health/Bamboo Health"}
+{"id": "C0171", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0172", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0173", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0174", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0175", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0176", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0177", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0178", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0179", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0180", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0181", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0182", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0183", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0184", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0185", "verdict": "split", "remove": ["ardagh", "ardagh ardagh"], "note": "Ardagh Group SA and Ardagh Metal Packaging are separate issuers"}
+{"id": "C0186", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0187", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0188", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0189", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0190", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0191", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0192", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0193", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0194", "verdict": "split", "remove": ["arnott s", "snacking investments"], "note": "Arnott LLC (auto parts) vs Arnott's Group (Australian snacks)"}
+{"id": "C0195", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0196", "verdict": "split", "remove": ["all regional recyclers of wood", "arrow superior carting", "arrow superior carting dba"], "note": "Arrow Buyer (Archer Technologies) vs All Regional Recyclers of Wood dba ARROW"}
+{"id": "C0197", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0198", "verdict": "split", "remove": ["arrowhead pharmaceuticals"], "note": "Arrowhead Pharmaceuticals unrelated to Arrowhead Holdco"}
+{"id": "C0199", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0200", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0201", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0202", "verdict": "split", "remove": ["artera"], "note": "Artera Inc (software) vs Artera Services (utility services)"}
+{"id": "C0203", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0204", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0205", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0206", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0207", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0208", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0209", "verdict": "split", "remove": ["smokerz land 2 smoke shop"], "note": "ASAP Tobacco 3 Inc is a separate entity from ASAP Tobacco Inc"}
+{"id": "C0210", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0211", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0212", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0213", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0214", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0215", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0216", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0217", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0218", "verdict": "split", "remove": ["astra energy gnz energy", "astra service partners"], "note": "Astra Acquisition (Anthology) vs unrelated Astra Energy / Astra Service Partners"}
+{"id": "C0219", "verdict": "split", "remove": ["astro one"], "note": "Astro Acquisition LLC vs Astro One Acquisition Corp likely different"}
+{"id": "C0220", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0221", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0222", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0223", "verdict": "split", "remove": ["khari e j myers", "khari imagery 190 minerva"], "note": "Khari Imagery sole proprietor unrelated to athenahealth/Minerva"}
+{"id": "C0224", "verdict": "split", "remove": ["infinite athlete", "tempus ex machina"], "note": "Infinite Athlete unrelated to Allstar/Athlete Buyer"}
+{"id": "C0225", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0226", "verdict": "split", "remove": ["lsf9 atlantis"], "note": "LSF9 Atlantis (Victra, retail) differs from Atlantis health care"}
+{"id": "C0227", "verdict": "split", "remove": ["anovo", "nearmap"], "note": "Atlas Borrower (Anovo) and Atlas US Finco (Nearmap) are different businesses from Atlas Purchaser (Aspect); canonical key mixes Finco and Purchaser"}
+{"id": "C0228", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0229", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0230", "verdict": "split", "remove": ["workholding"], "note": "ATS Workholding vs Workholding US Holdings (Forkardt Hardinge)"}
+{"id": "C0231", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0232", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0233", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0234", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0235", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0236", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0237", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0238", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0239", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0240", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0241", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0242", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0243", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0244", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0245", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0246", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0247", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0248", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0249", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0250", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0251", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0252", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0253", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0254", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0255", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0256", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0257", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0258", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0259", "verdict": "split", "remove": ["axiom global"], "note": "Axiom Global (legal services) vs Axiom software (Syntellis)"}
+{"id": "C0260", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0261", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0262", "verdict": "split", "remove": ["azalea multifamily portfolio"], "note": "Azalea Multifamily Portfolio unrelated to Azalea/Press Ganey"}
+{"id": "C0263", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0264", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0265", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0266", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0267", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0268", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0269", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0270", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0271", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0272", "verdict": "split", "remove": ["baxter planning systems"], "note": "Baxter Planning Systems unrelated to Bamboo US BidCo (Baxter)"}
+{"id": "C0273", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0274", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0275", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0276", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0277", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0278", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0279", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0280", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0281", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0282", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0283", "verdict": "split", "remove": ["barnes", "machinery barnes", "noble", "t services noble"], "note": "Barnes Group, Noble Midco unrelated to Barnes & Noble"}
+{"id": "C0284", "verdict": "split", "remove": ["barracuda networks"], "note": "Barracuda Networks (security) vs Barracuda Dental / National Dentex"}
+{"id": "C0285", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0286", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0287", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0288", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0289", "verdict": "split", "remove": ["biogaran bastille sas"], "note": "Biogaran (French pharma) unrelated to Bastille Buyer"}
+{"id": "C0290", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0291", "verdict": "split", "remove": ["mike n jac enterprises"], "note": "Franchisee unrelated to Batteries Plus franchisor"}
+{"id": "C0292", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0293", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0294", "verdict": "unsure", "remove": [], "note": "Stonepeak Bayou Holdings LP may be sponsor vehicle rather than Bayou borrower"}
+{"id": "C0295", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0296", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0297", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0298", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0299", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0300", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0301", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0302", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0303", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0304", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0305", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0306", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0307", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0308", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0309", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0310", "verdict": "split", "remove": ["beekeeper s naturals"], "note": "Beekeeper's Naturals unrelated to Beekeeper Buyer"}
+{"id": "C0311", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0312", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0313", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0314", "verdict": "split", "remove": ["pacific bells"], "note": "Pacific Bells unrelated to Bells Parent (Atwell)"}
+{"id": "C0315", "verdict": "split", "remove": ["belmont", "valenz"], "note": "Belmont Instrument unrelated to Belmont Buyer (Valenz)"}
+{"id": "C0316", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0317", "verdict": "unsure", "remove": [], "note": "Belong Inc vs Belong Health: unclear"}
+{"id": "C0318", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0319", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0320", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0321", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0322", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0323", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0324", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0325", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0326", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0327", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0328", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0329", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0330", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0331", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0332", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0333", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0334", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0335", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0336", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0337", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0338", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0339", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0340", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0341", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0342", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0343", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0344", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0345", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0346", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0347", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0348", "verdict": "split", "remove": ["blackstone", "blackstone mortgage trust"], "note": "Blackstone Inc, Blackstone Mortgage Trust, Blackstone CQP are distinct"}
+{"id": "C0349", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0350", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0351", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0352", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0353", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0354", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0355", "verdict": "split", "remove": ["dream", "the blonde bistro"], "note": "Different franchisees / unrelated Blonde Bistro"}
+{"id": "C0356", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0357", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0358", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0359", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0360", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0361", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0362", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0363", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0364", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0365", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0366", "verdict": "split", "remove": ["bobcat of connecticut"], "note": "Bobcat of Connecticut unrelated to Bobcat Purchaser"}
+{"id": "C0367", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0368", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0369", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0370", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0371", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0372", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0373", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0374", "verdict": "split", "remove": ["t and b boots", "takken s shoes"], "note": "Takken's Shoes unrelated to Boots Group"}
+{"id": "C0375", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0376", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0377", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0378", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0379", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0380", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0381", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0382", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0383", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0384", "verdict": "split", "remove": ["brain balance", "shining star kids"], "note": "Brain Balance franchisee unrelated to Brain Corporation"}
+{"id": "C0385", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0386", "verdict": "split", "remove": ["brave care technologies", "brave korean bbq", "cjy enterprise"], "note": "Brave Korean BBQ and Brave Care are unrelated to Brave Parent Holdings"}
+{"id": "C0387", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0388", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0389", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0390", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0391", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0392", "verdict": "unsure", "remove": [], "note": "Brightview LLC (healthcare industry) vs BrightView Landscapes unclear"}
+{"id": "C0393", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0394", "verdict": "split", "remove": ["brite energy solutions", "brite star manufacturing", "ejgr", "j kinderman sons"], "note": "Unrelated businesses sharing word Brite"}
+{"id": "C0395", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0396", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0397", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0398", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0399", "verdict": "split", "remove": ["brook", "hello garage of stony brook", "longo acquisitions"], "note": "Brook Bidco and Hello Garage franchisee unrelated to Brook & Whittle"}
+{"id": "C0400", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0401", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0402", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0403", "verdict": "split", "remove": ["mid ohio hospitality"], "note": "Two separate legal entities sharing Bucks Bar and Grill brand"}
+{"id": "C0404", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0405", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0406", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0407", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0408", "verdict": "split", "remove": ["fluid connections"], "note": "Different franchisees of Burgerim"}
+{"id": "C0409", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0410", "verdict": "split", "remove": ["burgess", "burgess pigment"], "note": "Burgess and Dudley / Burgess Pigment unrelated to Burgess Point"}
+{"id": "C0411", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0412", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0413", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0414", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0415", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0416", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0417", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0418", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0419", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0420", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0421", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0422", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0423", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0424", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0425", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0426", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0427", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0428", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0429", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0430", "verdict": "split", "remove": ["mediaworks"], "note": "Mediaworks Holdings unrelated to Cadent"}
+{"id": "C0431", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0432", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0433", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0434", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0435", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0436", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0437", "verdict": "unsure", "remove": [], "note": "AHP Caliber Purchaser relation to Caliber Collision unclear"}
+{"id": "C0438", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0439", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0440", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0441", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0442", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0443", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0444", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0445", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0446", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0447", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0448", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0449", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0450", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0451", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0452", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0453", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0454", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0455", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0456", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0457", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0458", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0459", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0460", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0461", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0462", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0463", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0464", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0465", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0466", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0467", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0468", "verdict": "split", "remove": ["carriage inn", "k r enterprises", "kr enterprises", "the frozen cow"], "note": "Newtek franchisees unrelated to Carriage Purchaser"}
+{"id": "C0469", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0470", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0471", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0472", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0473", "verdict": "split", "remove": ["optima"], "note": "Optima Holdings LLC unrelated to Casa Optima/Rota Bidco"}
+{"id": "C0474", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0475", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0476", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0477", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0478", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0479", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0480", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0481", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0482", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0483", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0484", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0485", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0486", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0487", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0488", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0489", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0490", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0491", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0492", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0493", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0494", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0495", "verdict": "split", "remove": ["centaur"], "note": "Centaur Holdings III (Copperweld) vs Centaur Palm Beach Owner / golf club"}
+{"id": "C0496", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0497", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0498", "verdict": "split", "remove": ["textiles apparel luxury goods authentic brands"], "note": "Authentic Brands unrelated to Centric Brands"}
+{"id": "C0499", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0500", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0501", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0502", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0503", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0504", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0505", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0506", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0507", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0508", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0509", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0510", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0511", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0512", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0513", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0514", "verdict": "split", "remove": ["charlotte county painting"], "note": "Charlotte County Painting unrelated to Charlotte Buyer"}
+{"id": "C0515", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0516", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0517", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0518", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0519", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0520", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0521", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0522", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0523", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0524", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0525", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0526", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0527", "verdict": "split", "remove": ["chick ncone", "chickncone", "jmi investments"], "note": "Different franchisees of Chick'n Cone"}
+{"id": "C0528", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0529", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0530", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0531", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0532", "verdict": "ok", "remove": [], "note": ""}
+{"id": "C0533", "verdict": "ok", "remove": [], "note": ""}

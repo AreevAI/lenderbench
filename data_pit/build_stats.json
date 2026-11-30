@@ -1,0 +1,24 @@
+{
+ "matching_rows_before": {
+  "test": 1306,
+  "train": 5018,
+  "val": 2945
+ },
+ "matching_rows": {
+  "test": 1306,
+  "train": 5013,
+  "val": 2017
+ },
+ "matching_cold_test": 789,
+ "test_events_with_a_lender_not_yet_public": 0.1026,
+ "terms_rows_before": {
+  "test": 3141,
+  "train": 11484,
+  "val": 6684
+ },
+ "terms_rows": {
+  "test": 3141,
+  "train": 10934,
+  "val": 4461
+ }
+}

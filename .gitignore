@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env
+*.env
+runs/
+logs/
+data/raw/
+*.pt
+*.safetensors
+.DS_Store

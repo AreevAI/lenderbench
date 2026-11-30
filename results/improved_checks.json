@@ -1,0 +1,203 @@
+{
+ "ablation": {
+  "name similarity (nm_*, knn*)": {
+   "mrr_without": 0.2989643499940883,
+   "n": 1192,
+   "diff": 0.003558339746323243,
+   "ci_cluster": [
+    -0.0026357331771848856,
+    0.009595785922157705
+   ],
+   "p_cluster": 0.2398
+  },
+  "holdings name model (hlr, hlr4, hlrw)": {
+   "mrr_without": 0.29307625056597036,
+   "n": 1192,
+   "diff": 0.00944643917444117,
+   "ci_cluster": [
+    0.0005430487933337246,
+    0.01841378682222276
+   ],
+   "p_cluster": 0.0366
+  },
+  "all name-based additions": {
+   "mrr_without": 0.27758640196356493,
+   "n": 1192,
+   "diff": 0.024936287776846516,
+   "ci_cluster": [
+    0.015281354313253604,
+    0.034884368715097154
+   ],
+   "p_cluster": 0.0002
+  },
+  "lender portfolio (p_*)": {
+   "mrr_without": 0.2990893569468895,
+   "n": 1192,
+   "diff": 0.0034333327935220687,
+   "ci_cluster": [
+    -0.0026260029325326545,
+    0.009654471765285357
+   ],
+   "p_cluster": 0.28819999999999996
+  },
+  "overlap, deal and industry": {
+   "mrr_without": 0.2946816606442221,
+   "n": 1192,
+   "diff": 0.007841029096189445,
+   "ci_cluster": [
+    0.0004435124761277354,
+    0.015038346299760245
+   ],
+   "p_cluster": 0.037
+  },
+  "cold / warm and decayed shares": {
+   "mrr_without": 0.30054724978934827,
+   "n": 1192,
+   "diff": 0.0019754399510632584,
+   "ci_cluster": [
+    -0.0035291114273155793,
+    0.007306031703314892
+   ],
+   "p_cluster": 0.48619999999999997
+  },
+  "full": 0.30252268974041147
+ },
+ "lookalike": {
+  "nm_prev>=0.6": {
+   "events_flagged": 150,
+   "events_with_any_candidate_at_threshold": 432,
+   "model_mrr_flagged": 0.5464827483763562,
+   "claude_mrr_flagged": 0.5430297041875074,
+   "model_mrr_rest": 0.26740367938015075,
+   "claude_mrr_rest": 0.2229145917520239,
+   "test_rest": {
+    "n": 1042,
+    "diff": 0.04448908762812683,
+    "ci_cluster": [
+     0.024438852148764668,
+     0.064245428960115
+    ],
+    "p_cluster": 0.0002
+   }
+  },
+  "nm_prev>=0.7": {
+   "events_flagged": 59,
+   "events_with_any_candidate_at_threshold": 175,
+   "model_mrr_flagged": 0.6941408638442538,
+   "claude_mrr_flagged": 0.6995264551255232,
+   "model_mrr_rest": 0.28212951032988487,
+   "claude_mrr_rest": 0.2404760806543064,
+   "test_rest": {
+    "n": 1133,
+    "diff": 0.04165342967557845,
+    "ci_cluster": [
+     0.023260665202205846,
+     0.06049589707905985
+    ],
+    "p_cluster": 0.0002
+   }
+  },
+  "nm_prev>=0.8": {
+   "events_flagged": 22,
+   "events_with_any_candidate_at_threshold": 44,
+   "model_mrr_flagged": 0.696744227994228,
+   "claude_mrr_flagged": 0.7433904259991216,
+   "model_mrr_rest": 0.29510997705529696,
+   "claude_mrr_rest": 0.2541682656938071,
+   "test_rest": {
+    "n": 1170,
+    "diff": 0.040941711361489865,
+    "ci_cluster": [
+     0.021750491655636774,
+     0.05916625320487793
+    ],
+    "p_cluster": 0.0002
+   }
+  },
+  "nm_prev>=0.9": {
+   "events_flagged": 3,
+   "events_with_any_candidate_at_threshold": 5,
+   "model_mrr_flagged": 1.0,
+   "claude_mrr_flagged": 1.0,
+   "model_mrr_rest": 0.3007628647355513,
+   "claude_mrr_rest": 0.2613384863193734,
+   "test_rest": {
+    "n": 1189,
+    "diff": 0.03942437841617786,
+    "ci_cluster": [
+     0.02079460204100861,
+     0.05787358752716909
+    ],
+    "p_cluster": 0.0002
+   }
+  },
+  "nm_max>=0.6": {
+   "events_flagged": 183,
+   "events_with_any_candidate_at_threshold": 495,
+   "model_mrr_flagged": 0.5507916510901725,
+   "claude_mrr_flagged": 0.5302847118505155,
+   "model_mrr_rest": 0.257494721527323,
+   "claude_mrr_rest": 0.2147565490238758,
+   "test_rest": {
+    "n": 1009,
+    "diff": 0.04273817250344723,
+    "ci_cluster": [
+     0.022711226837612047,
+     0.06226623990799423
+    ],
+    "p_cluster": 0.0006000000000000001
+   }
+  },
+  "nm_max>=0.7": {
+   "events_flagged": 76,
+   "events_with_any_candidate_at_threshold": 209,
+   "model_mrr_flagged": 0.6773351465785676,
+   "claude_mrr_flagged": 0.6831075773632879,
+   "model_mrr_rest": 0.2769978270883507,
+   "claude_mrr_rest": 0.23460150927788992,
+   "test_rest": {
+    "n": 1116,
+    "diff": 0.04239631781046077,
+    "ci_cluster": [
+     0.023807002913078038,
+     0.06159291319908154
+    ],
+    "p_cluster": 0.0002
+   }
+  },
+  "nm_max>=0.8": {
+   "events_flagged": 26,
+   "events_with_any_candidate_at_threshold": 54,
+   "model_mrr_flagged": 0.7177579365079365,
+   "claude_mrr_flagged": 0.7460795243403939,
+   "model_mrr_rest": 0.2932635847524564,
+   "claude_mrr_rest": 0.25243001080693384,
+   "test_rest": {
+    "n": 1166,
+    "diff": 0.04083357394552261,
+    "ci_cluster": [
+     0.02193027003139836,
+     0.05955008887962079
+    ],
+    "p_cluster": 0.0002
+   }
+  },
+  "nm_max>=0.9": {
+   "events_flagged": 5,
+   "events_with_any_candidate_at_threshold": 8,
+   "model_mrr_flagged": 0.8666666666666668,
+   "claude_mrr_flagged": 0.808695652173913,
+   "model_mrr_rest": 0.3001463461139319,
+   "claude_mrr_rest": 0.2608997320748656,
+   "test_rest": {
+    "n": 1187,
+    "diff": 0.039246614039066305,
+    "ci_cluster": [
+     0.020392346821319986,
+     0.05807898561055475
+    ],
+    "p_cluster": 0.0002
+   }
+  }
+ }
+}

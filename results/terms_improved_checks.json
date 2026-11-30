@@ -1,0 +1,104 @@
+{
+ "leakage_truncation": {
+  "2025Q4": {
+   "rows": 1882,
+   "features_compared": 45,
+   "max_abs_difference": 0.0,
+   "missing_pattern_identical": true
+  },
+  "2026Q1": {
+   "rows": 1089,
+   "features_compared": 45,
+   "max_abs_difference": 0.0,
+   "missing_pattern_identical": true
+  },
+  "2026Q2": {
+   "rows": 1245,
+   "features_compared": 45,
+   "max_abs_difference": 0.0,
+   "missing_pattern_identical": true
+  }
+ },
+ "by_year_quarterly_refit": {
+  "2024": {
+   "rows": 5375,
+   "frozen": 26.28678813803354,
+   "no_added_features": 30.901403008254032,
+   "diff": -4.614614870220486,
+   "ci": [
+    -5.365505210774758,
+    -3.87110314541335
+   ]
+  },
+  "2025": {
+   "rows": 5163,
+   "frozen": 21.345071207299352,
+   "no_added_features": 24.69992628339393,
+   "diff": -3.3548550760945766,
+   "ci": [
+    -3.961724808162228,
+    -2.771140588109054
+   ]
+  },
+  "2026": {
+   "rows": 2237,
+   "frozen": 21.081831229503535,
+   "no_added_features": 23.504945458552978,
+   "diff": -2.423114229049446,
+   "ci": [
+    -3.291593025354803,
+    -1.5082588562195685
+   ]
+  }
+ },
+ "settings_on_test_yearly_refit": {
+  "frozen": 21.48758666939484,
+  "starting settings (31 leaves, min 20, name text kept, residual target)": 22.147087682408912,
+  "31 leaves, min 20": 21.463729139010123,
+  "200 trees": 21.789659875855985,
+  "800 trees, lr 0.015": 21.473593968246277,
+  "name text kept": 21.79523327120942,
+  "1 seed": 21.475352268399195
+ },
+ "single_seed_fit_vs_test": [
+  {
+   "seed": 0,
+   "test": 21.475352268399195,
+   "fitting_rows": 18.989064831043855
+  },
+  {
+   "seed": 1,
+   "test": 21.5609780827766,
+   "fitting_rows": 18.997460336067952
+  },
+  {
+   "seed": 2,
+   "test": 21.56226190091022,
+   "fitting_rows": 18.984527096179452
+  },
+  {
+   "seed": 3,
+   "test": 21.64328594575154,
+   "fitting_rows": 18.977877986697752
+  },
+  {
+   "seed": 4,
+   "test": 21.47035132786197,
+   "fitting_rows": 18.97663165728095
+  }
+ ],
+ "test_by_quarter_quarterly_refit": {
+  "2026Q1": {
+   "rows": 1021,
+   "pinball": 21.401345108139765
+  },
+  "2026Q2": {
+   "rows": 1180,
+   "pinball": 20.72655148686987
+  },
+  "2026Q3": {
+   "rows": 36,
+   "pinball": 23.665343068951678
+  }
+ }
+}

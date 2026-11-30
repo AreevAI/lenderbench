@@ -1,0 +1,89 @@
+{
+  "soi_rows": 2035844,
+  "holdings_rows": 816069,
+  "parse_keys": 260212,
+  "holdings_with_parse": 633000,
+  "debt_holdings_rows": 542135,
+  "spread_filled_from_text": 6325,
+  "rows_dropped_industry_heading": 1130,
+  "rows_dropped_filer_name_or_generic": 853,
+  "keys_separated_by_review": {
+    "lsl industries": 40,
+    "wesco aircraft": 30,
+    "mcafee enterprise": 4,
+    "onpoint industrial services": 78,
+    "media icon": 2,
+    "dragon ncr voyix": 1
+  },
+  "entity_resolution": {
+    "alias": 1600,
+    "alias_skipped_brand": 219,
+    "keys_before": 18492,
+    "label": 267,
+    "spacing": 149,
+    "fuzzy": 237,
+    "subset": 667,
+    "override_separated": 87,
+    "override_merged": 1214,
+    "keys_after": 14379,
+    "largest_cluster": 10,
+    "overrides": {
+      "separate": 291,
+      "never": 3394,
+      "merge": 2902
+    }
+  },
+  "lenders": 189,
+  "managers": 91,
+  "borrowers": 14349,
+  "debt_holdings_clean": 531333,
+  "fill": {
+    "spread_bps": 0.9347,
+    "years_to_maturity": 0.3938,
+    "ref_rate": 0.3638,
+    "industry_text": 0.3953,
+    "principal": 0.9609,
+    "floor": 0.2251
+  },
+  "seniority": {
+    "first_lien": 341477,
+    "unknown": 120296,
+    "unitranche": 54251,
+    "second_lien": 10863,
+    "subordinated": 3398,
+    "unsecured": 1048
+  },
+  "facility": {
+    "term_loan": 316311,
+    "unknown": 111421,
+    "revolver": 57396,
+    "delayed_draw": 42337,
+    "note": 3868
+  },
+  "holding_rows_in_unobservable_fund_quarters": 49454,
+  "terms_rows_dropped_unobservable": 16516,
+  "terms_rows": {
+    "test": 3141,
+    "train": 11484,
+    "val": 6684
+  },
+  "terms_with_spread": {
+    "test": 2766,
+    "train": 10801,
+    "val": 6171
+  },
+  "relationships_unobservable_start": 3587,
+  "relationships_new": 12027,
+  "matching_rows": {
+    "test": 1306,
+    "train": 5018,
+    "val": 2945
+  },
+  "matching_cold": {
+    "test": 764,
+    "train": 2893,
+    "val": 1607
+  },
+  "matching_labels_per_event": 1.298,
+  "candidate_managers": 71
+}

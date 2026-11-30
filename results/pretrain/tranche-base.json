@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "time_utc": "2026-11-28T05:08:45Z",
+  "host": "gpu-box-1",
+  "python": "3.12.3",
+  "git_commit": "d19c549b3d33cec47fea613704aa05fcd3979684",
+  "gpu": "NVIDIA A10G, 23028 MiB",
+  "data_sha": {
+   "matching.parquet": "e2aec3e6fc634e46",
+   "terms.parquet": "0841c4eae67036e4"
+  },
+  "torch": "2.15.0+cu132",
+  "transformers": "5.24.1",
+  "args": {
+   "base": "answerdotai/ModernBERT-base",
+   "out": "runs/pretrain/tranche-base",
+   "exclude_manager": null,
+   "epochs": 3,
+   "lr": 5e-05,
+   "bs": 64,
+   "max_len": 128,
+   "mlm_prob": 0.3,
+   "seed": 0
+  }
+ },
+ "corpus": {
+  "lines_raw": 144804,
+  "lines_record": 27280,
+  "tokens": 6827880,
+  "period_end": "2024-12-31",
+  "excluded_manager": null
+ },
+ "history": [
+  {
+   "epoch": 0,
+   "heldout_mlm_loss": 3.4419875797771273
+  },
+  {
+   "epoch": 1,
+   "train_mlm_loss": 0.9245035429369515,
+   "heldout_mlm_loss": 0.6751436140565645,
+   "elapsed_s": 654.4990503787994
+  },
+  {
+   "epoch": 2,
+   "train_mlm_loss": 0.5883084105718754,
+   "heldout_mlm_loss": 0.5654961076520738,
+   "elapsed_s": 1308.3419768810272
+  },
+  {
+   "epoch": 3,
+   "train_mlm_loss": 0.5122767166592646,
+   "heldout_mlm_loss": 0.5287698365393139,
+   "elapsed_s": 1962.0527045726776
+  }
+ ],
+ "train_seconds": 1962.6698489189148,
+ "peak_gpu_gb": 8.986532211303711,
+ "params": 149655232
+}

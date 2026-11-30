@@ -1,0 +1,480 @@
+{"id": "P02880", "verdict": "different", "a": "octagon investment partners xiv", "b": "octagon investment partners xv", "note": "distinct businesses or vehicles"}
+{"id": "P02881", "verdict": "different", "a": "octagon investment partners xiv", "b": "octagon investment partners xxi", "note": "distinct businesses or vehicles"}
+{"id": "P02882", "verdict": "different", "a": "octagon investment partners xv", "b": "octagon investment partners xxi", "note": "distinct businesses or vehicles"}
+{"id": "P02883", "verdict": "different", "a": "octagon towers", "b": "tarpon towers", "note": "distinct businesses or vehicles"}
+{"id": "P02884", "verdict": "different", "a": "octane", "b": "octane financing", "note": "distinct businesses or vehicles"}
+{"id": "P02885", "verdict": "different", "a": "octane", "b": "octane receivables trust 2025", "note": "distinct businesses or vehicles"}
+{"id": "P02886", "verdict": "different", "a": "octane receivables trust 2025", "b": "sunbit receivables trust", "note": "distinct businesses or vehicles"}
+{"id": "P02887", "verdict": "different", "a": "octane receivables trust 2025", "b": "tpsi receivables", "note": "distinct businesses or vehicles"}
+{"id": "P02888", "verdict": "different", "a": "odyssey", "b": "odyssey behavioral health", "note": "distinct businesses or vehicles"}
+{"id": "P02889", "verdict": "different", "a": "odyssey", "b": "odyssey logistics", "note": "distinct businesses or vehicles"}
+{"id": "P02890", "verdict": "different", "a": "odyssey", "b": "odyssey logistics technology", "note": "distinct businesses or vehicles"}
+{"id": "P02891", "verdict": "different", "a": "odyssey behavioral health", "b": "rep behavioral health", "note": "distinct businesses or vehicles"}
+{"id": "P02892", "verdict": "same", "a": "odyssey logistics", "b": "odyssey logistics technology", "note": "Odyssey Logistics variants"}
+{"id": "P02893", "verdict": "same", "a": "oeconnection", "b": "oeconnection first lien undrawn", "note": "OEConnection same borrower, facility suffix"}
+{"id": "P02894", "verdict": "same", "a": "oeconnection", "b": "oeconnection ll", "note": "OEConnection clipped LLC"}
+{"id": "P02895", "verdict": "same", "a": "oeconnection", "b": "oeconnection none", "note": "OEConnection LLC NONE suffix"}
+{"id": "P02896", "verdict": "same", "a": "oeconnection", "b": "t services oeconnection", "note": "T Services OEConnection LLC, shared Antares, OEConnection holdco layer"}
+{"id": "P02897", "verdict": "same", "a": "oeconnection first lien undrawn", "b": "oeconnection ll", "note": "same OEConnection variants"}
+{"id": "P02898", "verdict": "same", "a": "oeconnection first lien undrawn", "b": "oeconnection none", "note": "same OEConnection variants"}
+{"id": "P02899", "verdict": "same", "a": "oeconnection ll", "b": "oeconnection none", "note": "same OEConnection variants"}
+{"id": "P02900", "verdict": "same", "a": "oeconnection ll", "b": "t services oeconnection", "note": "T Services OEConnection layer"}
+{"id": "P02901", "verdict": "same", "a": "oeconnection none", "b": "t services oeconnection", "note": "T Services OEConnection layer"}
+{"id": "P02902", "verdict": "different", "a": "ohio transmission", "b": "suburban transmission of northern illinois", "note": "distinct businesses or vehicles"}
+{"id": "P02903", "verdict": "different", "a": "ohs body shop", "b": "s auto body shop", "note": "distinct businesses or vehicles"}
+{"id": "P02904", "verdict": "different", "a": "ola netherlands", "b": "rapyd netherlands", "note": "distinct businesses or vehicles"}
+{"id": "P02905", "verdict": "different", "a": "ola netherlands", "b": "teva pharmaceutical finance netherlands", "note": "distinct businesses or vehicles"}
+{"id": "P02906", "verdict": "different", "a": "oliver", "b": "oliver street dermatology", "note": "distinct businesses or vehicles"}
+{"id": "P02907", "verdict": "different", "a": "olympus", "b": "olympus terminals", "note": "distinct businesses or vehicles"}
+{"id": "P02908", "verdict": "different", "a": "olympus", "b": "olympus terminals olympus terminals", "note": "distinct businesses or vehicles"}
+{"id": "P02909", "verdict": "different", "a": "olympus", "b": "olympus water", "note": "distinct businesses or vehicles"}
+{"id": "P02910", "verdict": "different", "a": "olympus", "b": "olympus wtr hldg", "note": "distinct businesses or vehicles"}
+{"id": "P02911", "verdict": "same", "a": "olympus terminals", "b": "olympus terminals olympus terminals", "note": "Olympus Terminals duplicated word variant"}
+{"id": "P02912", "verdict": "different", "a": "omega", "b": "omega express home", "note": "distinct businesses or vehicles"}
+{"id": "P02913", "verdict": "different", "a": "omega", "b": "omega fitness", "note": "distinct businesses or vehicles"}
+{"id": "P02914", "verdict": "different", "a": "omega", "b": "omega funeral", "note": "distinct businesses or vehicles"}
+{"id": "P02915", "verdict": "different", "a": "omega", "b": "omega healthcare omh healthcare", "note": "distinct businesses or vehicles"}
+{"id": "P02916", "verdict": "different", "a": "omega", "b": "omega healthcare omh healthedge", "note": "distinct businesses or vehicles"}
+{"id": "P02917", "verdict": "different", "a": "omega", "b": "omega systems", "note": "distinct businesses or vehicles"}
+{"id": "P02918", "verdict": "different", "a": "omega healthcare omh healthcare", "b": "omega healthcare omh healthedge", "note": "distinct businesses or vehicles"}
+{"id": "P02919", "verdict": "same", "a": "omega healthcare omh healthedge", "b": "omh healthedge", "note": "OMH HealthEdge Holdings same name with prefix"}
+{"id": "P02920", "verdict": "different", "a": "one gi health care providers services", "b": "ptfl cmp invs first lien debt investments health care providers services rcp nats", "note": "distinct businesses or vehicles"}
+{"id": "P02921", "verdict": "different", "a": "one gi health care providers services", "b": "radiology partners health care providers services", "note": "distinct businesses or vehicles"}
+{"id": "P02922", "verdict": "different", "a": "one gi health care providers services", "b": "unfnd ctmt health care providers services prime providers", "note": "distinct businesses or vehicles"}
+{"id": "P02923", "verdict": "different", "a": "one silver serve", "b": "silver", "note": "distinct businesses or vehicles"}
+{"id": "P02924", "verdict": "different", "a": "onesource virtual", "b": "virtual", "note": "distinct businesses or vehicles"}
+{"id": "P02925", "verdict": "different", "a": "onex", "b": "onex ap", "note": "distinct businesses or vehicles"}
+{"id": "P02926", "verdict": "different", "a": "onex", "b": "onex credit partners ocp 2020 19a", "note": "distinct businesses or vehicles"}
+{"id": "P02927", "verdict": "same", "a": "ontario gaming gta", "b": "ontario gaming gta partnership", "note": "Ontario Gaming GTA LP variants"}
+{"id": "P02928", "verdict": "different", "a": "onyx fire protection services", "b": "protection one", "note": "distinct businesses or vehicles"}
+{"id": "P02929", "verdict": "different", "a": "onyx fire protection services", "b": "world fire protection", "note": "distinct businesses or vehicles"}
+{"id": "P02930", "verdict": "different", "a": "opal", "b": "opal fuels", "note": "distinct businesses or vehicles"}
+{"id": "P02931", "verdict": "different", "a": "opal", "b": "opal none", "note": "distinct businesses or vehicles"}
+{"id": "P02932", "verdict": "different", "a": "opal", "b": "opal sas", "note": "distinct businesses or vehicles"}
+{"id": "P02933", "verdict": "different", "a": "opal", "b": "opal u s", "note": "distinct businesses or vehicles"}
+{"id": "P02934", "verdict": "different", "a": "opco aggregator", "b": "pcp cw aggregator", "note": "distinct businesses or vehicles"}
+{"id": "P02935", "verdict": "different", "a": "opco aggregator", "b": "pg aggregator", "note": "distinct businesses or vehicles"}
+{"id": "P02936", "verdict": "different", "a": "opco aggregator", "b": "rvgd aggregator", "note": "distinct businesses or vehicles"}
+{"id": "P02937", "verdict": "different", "a": "opco aggregator", "b": "ta khp aggregator", "note": "distinct businesses or vehicles"}
+{"id": "P02938", "verdict": "different", "a": "opco aggregator", "b": "ta sl cayman aggregator", "note": "distinct businesses or vehicles"}
+{"id": "P02939", "verdict": "different", "a": "open", "b": "open space labs", "note": "distinct businesses or vehicles"}
+{"id": "P02940", "verdict": "different", "a": "open", "b": "open text", "note": "distinct businesses or vehicles"}
+{"id": "P02941", "verdict": "different", "a": "optima", "b": "optima s p a", "note": "distinct businesses or vehicles"}
+{"id": "P02942", "verdict": "same", "a": "options it", "b": "options technology", "note": "Options IT = Options Technology"}
+{"id": "P02943", "verdict": "different", "a": "oq chemicals", "b": "vantage specialty chemicals", "note": "distinct businesses or vehicles"}
+{"id": "P02944", "verdict": "different", "a": "oq chemicals", "b": "vantage specialty chemicals vantage specialty chemicals", "note": "distinct businesses or vehicles"}
+{"id": "P02945", "verdict": "same", "a": "ora orion", "b": "ora tvg orion blocker", "note": "Ora/Orion Buyer/TVG Orion Blocker same deal holding layers, Apollo"}
+{"id": "P02946", "verdict": "same", "a": "ora orion", "b": "orion", "note": "Ora LLC Orion Buyer = Orion Buyer"}
+{"id": "P02947", "verdict": "different", "a": "ora orion", "b": "osttra orion", "note": "distinct businesses or vehicles"}
+{"id": "P02948", "verdict": "same", "a": "ora tvg orion blocker", "b": "orion", "note": "Orion blocker same deal structure"}
+{"id": "P02949", "verdict": "same", "a": "ora tvg orion blocker", "b": "orion tvg orion blocker", "note": "Orion Buyer TVG Orion Blocker layer"}
+{"id": "P02950", "verdict": "same", "a": "ora tvg orion blocker", "b": "tvg orion blocker", "note": "TVG Orion Blocker prefix clipped"}
+{"id": "P02951", "verdict": "different", "a": "oral surgery partners", "b": "surgery partners", "note": "distinct businesses or vehicles"}
+{"id": "P02952", "verdict": "different", "a": "orange", "b": "orange barrel media ike smart city", "note": "distinct businesses or vehicles"}
+{"id": "P02953", "verdict": "different", "a": "orange", "b": "water damage rescue 123 w orange st service magic restoration", "note": "distinct businesses or vehicles"}
+{"id": "P02954", "verdict": "different", "a": "orchid", "b": "orchid underwriters agency", "note": "distinct businesses or vehicles"}
+{"id": "P02955", "verdict": "different", "a": "oregon medical training private career school", "b": "training", "note": "distinct businesses or vehicles"}
+{"id": "P02956", "verdict": "same", "a": "org usme", "b": "usme", "note": "ORG USME Buyer = USME Buyer"}
+{"id": "P02957", "verdict": "different", "a": "orion", "b": "orion advisor solutions", "note": "distinct businesses or vehicles"}
+{"id": "P02958", "verdict": "different", "a": "orion", "b": "orion fm", "note": "distinct businesses or vehicles"}
+{"id": "P02959", "verdict": "different", "a": "orion", "b": "orion services", "note": "distinct businesses or vehicles"}
+{"id": "P02960", "verdict": "same", "a": "orion", "b": "orion tvg orion blocker", "note": "Orion Buyer TVG Orion Blocker layer"}
+{"id": "P02961", "verdict": "same", "a": "orion", "b": "tvg orion blocker", "note": "Orion Buyer / TVG Orion Blocker layer"}
+{"id": "P02962", "verdict": "same", "a": "orion tvg orion blocker", "b": "tvg orion blocker", "note": "TVG Orion Blocker prefix"}
+{"id": "P02963", "verdict": "same", "a": "ors nasco wc ors", "b": "wholesale ors nasco wc ors inwszc", "note": "ORS Nasco WC ORS Buyer variants"}
+{"id": "P02964", "verdict": "different", "a": "orsini pharmaceutical services", "b": "takeda pharmaceutical", "note": "distinct businesses or vehicles"}
+{"id": "P02965", "verdict": "different", "a": "orthopedic care partners management", "b": "orthopedic partners", "note": "distinct businesses or vehicles"}
+{"id": "P02966", "verdict": "different", "a": "osp hamilton", "b": "sierra hamilton", "note": "distinct businesses or vehicles"}
+{"id": "P02967", "verdict": "same", "a": "osp wildcat", "b": "wildcat", "note": "OSP Wildcat Merger Sub = Wildcat Topco deal"}
+{"id": "P02968", "verdict": "different", "a": "osttra", "b": "osttra orion", "note": "distinct businesses or vehicles"}
+{"id": "P02969", "verdict": "different", "a": "outcomes", "b": "paradigm outcomes", "note": "distinct businesses or vehicles"}
+{"id": "P02970", "verdict": "different", "a": "outcomes", "b": "using design to multiply outcomes", "note": "distinct businesses or vehicles"}
+{"id": "P02971", "verdict": "different", "a": "outdoor equipment manufacturer", "b": "ra outdoor", "note": "distinct businesses or vehicles"}
+{"id": "P02972", "verdict": "same", "a": "output services", "b": "output services last out", "note": "Output Services Group loans"}
+{"id": "P02973", "verdict": "unsure", "a": "ovation", "b": "ovation fertility", "note": "Ovation Holdings vs Ovation Fertility lenders differ"}
+{"id": "P02974", "verdict": "unsure", "a": "ovation", "b": "ovation fertility fpg services", "note": "Ovation Holdings vs Ovation Fertility FPG"}
+{"id": "P02975", "verdict": "same", "a": "ovation fertility", "b": "ovation fertility fpg services", "note": "Ovation Fertility variants, Apollo"}
+{"id": "P02976", "verdict": "different", "a": "overland ai", "b": "roam overland vehicles", "note": "distinct businesses or vehicles"}
+{"id": "P02977", "verdict": "same", "a": "owl cyber defense solutions", "b": "owl defense solutions", "note": "Owl Cyber Defense Solutions = Owl Defense Solutions, same lender"}
+{"id": "P02978", "verdict": "unsure", "a": "ozlm", "b": "ozlm xii", "note": "OZLM Ltd vs OZLM XII different lender"}
+{"id": "P02979", "verdict": "different", "a": "pac aviation designated activity com", "b": "selenium designated activity", "note": "distinct businesses or vehicles"}
+{"id": "P02980", "verdict": "different", "a": "pacira biosciences", "b": "yuva biosciences", "note": "distinct businesses or vehicles"}
+{"id": "P02981", "verdict": "different", "a": "pageup people", "b": "people", "note": "distinct businesses or vehicles"}
+{"id": "P02982", "verdict": "same", "a": "pai middle tier", "b": "pai pharm pai middle tier", "note": "PAI Middle Tier variants"}
+{"id": "P02983", "verdict": "same", "a": "painters supply", "b": "painters supply equipment", "note": "Painters Supply variants"}
+{"id": "P02984", "verdict": "same", "a": "painters supply", "b": "pse nasco painters supply", "note": "Painters Supply PSE Nasco layer"}
+{"id": "P02985", "verdict": "same", "a": "painters supply", "b": "trading companies distributors pse painters supply", "note": "Painters Supply with industry prefix"}
+{"id": "P02986", "verdict": "different", "a": "palmetto", "b": "palmetto air", "note": "distinct businesses or vehicles"}
+{"id": "P02987", "verdict": "different", "a": "palmetto", "b": "palmetto exterminators", "note": "distinct businesses or vehicles"}
+{"id": "P02988", "verdict": "different", "a": "palmetto", "b": "palmetto longevity fund", "note": "distinct businesses or vehicles"}
+{"id": "P02989", "verdict": "different", "a": "palmetto", "b": "palmetto solar", "note": "distinct businesses or vehicles"}
+{"id": "P02990", "verdict": "different", "a": "palmetto", "b": "palmetto technology", "note": "distinct businesses or vehicles"}
+{"id": "P02991", "verdict": "different", "a": "palmetto air", "b": "palmetto exterminators", "note": "distinct businesses or vehicles"}
+{"id": "P02992", "verdict": "different", "a": "palmetto air", "b": "palmetto solar", "note": "distinct businesses or vehicles"}
+{"id": "P02993", "verdict": "different", "a": "palmetto air", "b": "palmetto technology", "note": "distinct businesses or vehicles"}
+{"id": "P02994", "verdict": "different", "a": "palmetto solar", "b": "solar", "note": "distinct businesses or vehicles"}
+{"id": "P02995", "verdict": "different", "a": "panther", "b": "panther commercial", "note": "distinct businesses or vehicles"}
+{"id": "P02996", "verdict": "different", "a": "panther", "b": "panther ironworks", "note": "distinct businesses or vehicles"}
+{"id": "P02997", "verdict": "different", "a": "paper plastic packaging products material acp packaging intermediateco", "b": "paper plastic packaging products material bron", "note": "distinct businesses or vehicles"}
+{"id": "P02998", "verdict": "different", "a": "paper plastic packaging products material acp packaging intermediateco", "b": "paper plastic packaging products materials clydesdale", "note": "distinct businesses or vehicles"}
+{"id": "P02999", "verdict": "different", "a": "paper plastic packaging products material bron", "b": "paper plastic packaging products materials clydesdale", "note": "distinct businesses or vehicles"}
+{"id": "P03000", "verdict": "same", "a": "par petroleum", "b": "par petroleum par petroleum finance", "note": "Par Petroleum with finance co-issuer"}
+{"id": "P03001", "verdict": "different", "a": "par petroleum", "b": "petroleum equipment services", "note": "distinct businesses or vehicles"}
+{"id": "P03002", "verdict": "different", "a": "par petroleum", "b": "petroleum partners", "note": "distinct businesses or vehicles"}
+{"id": "P03003", "verdict": "different", "a": "par petroleum", "b": "petroleum service", "note": "distinct businesses or vehicles"}
+{"id": "P03004", "verdict": "different", "a": "par petroleum", "b": "r j petroleum manar", "note": "distinct businesses or vehicles"}
+{"id": "P03005", "verdict": "different", "a": "paradigm", "b": "paradigm dkd", "note": "distinct businesses or vehicles"}
+{"id": "P03006", "verdict": "different", "a": "paradigm", "b": "paradigm management services", "note": "distinct businesses or vehicles"}
+{"id": "P03007", "verdict": "unsure", "a": "paradigm", "b": "paradigm oral health", "note": "Paradigm Acquisition vs Paradigm Oral Health shared Audax"}
+{"id": "P03008", "verdict": "unsure", "a": "paradigm", "b": "paradigm outcomes", "note": "Paradigm Acquisition vs Paradigm Outcomes shared Audax"}
+{"id": "P03009", "verdict": "different", "a": "paradigm dkd", "b": "paradigm oral health", "note": "distinct businesses or vehicles"}
+{"id": "P03010", "verdict": "different", "a": "paradigm dkd", "b": "paradigm outcomes", "note": "distinct businesses or vehicles"}
+{"id": "P03011", "verdict": "different", "a": "paragon", "b": "paragon fabricators paragon field services", "note": "distinct businesses or vehicles"}
+{"id": "P03012", "verdict": "different", "a": "paragon", "b": "paragon films", "note": "distinct businesses or vehicles"}
+{"id": "P03013", "verdict": "different", "a": "paragon", "b": "paragon global", "note": "distinct businesses or vehicles"}
+{"id": "P03014", "verdict": "different", "a": "paragon", "b": "paragon healthcare", "note": "distinct businesses or vehicles"}
+{"id": "P03015", "verdict": "different", "a": "paramount dance studios", "b": "tg studios", "note": "distinct businesses or vehicles"}
+{"id": "P03016", "verdict": "different", "a": "parts town", "b": "town", "note": "distinct businesses or vehicles"}
+{"id": "P03017", "verdict": "different", "a": "party town chico", "b": "town", "note": "distinct businesses or vehicles"}
+{"id": "P03018", "verdict": "different", "a": "pathfinder power", "b": "project pathfinder", "note": "distinct businesses or vehicles"}
+{"id": "P03019", "verdict": "same", "a": "patriot growth", "b": "patriot growth insurance service", "note": "Patriot Growth DDTL variant"}
+{"id": "P03020", "verdict": "same", "a": "pave america", "b": "pave america interco", "note": "Pave America Holding/Interco"}
+{"id": "P03021", "verdict": "same", "a": "pave america", "b": "pave america pavement partners interco", "note": "Pave America Pavement Partners Interco"}
+{"id": "P03022", "verdict": "same", "a": "pave america interco", "b": "pave america pavement partners interco", "note": "Pave America Interco variants"}
+{"id": "P03023", "verdict": "different", "a": "pave america interco", "b": "rb interco", "note": "distinct businesses or vehicles"}
+{"id": "P03024", "verdict": "same", "a": "pave america pavement partners interco", "b": "pavement", "note": "Pave America Pavement Partners vs Pavement America Interco"}
+{"id": "P03025", "verdict": "different", "a": "pave america pavement partners interco", "b": "rb interco", "note": "distinct businesses or vehicles"}
+{"id": "P03026", "verdict": "different", "a": "pavement", "b": "pavement preservation", "note": "distinct businesses or vehicles"}
+{"id": "P03027", "verdict": "different", "a": "paving lessor", "b": "wh lessor", "note": "distinct businesses or vehicles"}
+{"id": "P03028", "verdict": "same", "a": "pcf first lien senior secured loan delayed draw sofr spread 5 50 interest rate 10 35 maturity date 11 1 2028", "b": "pcf first lien senior secured loan delayed draw sofr spread 5 50 interest rate 10 83 maturity date 11 1 2028", "note": "same PCF loan different rate reset"}
+{"id": "P03029", "verdict": "different", "a": "pcp cw aggregator", "b": "pg aggregator", "note": "distinct businesses or vehicles"}
+{"id": "P03030", "verdict": "different", "a": "pcp cw aggregator", "b": "rvgd aggregator", "note": "distinct businesses or vehicles"}
+{"id": "P03031", "verdict": "same", "a": "pd tri state", "b": "tri state", "note": "PD Tri-State Holdco clipped"}
+{"id": "P03032", "verdict": "same", "a": "pdc brands silk", "b": "silk", "note": "PDC Brands Silk Holdings III = Silk Holdings III"}
+{"id": "P03033", "verdict": "same", "a": "peak", "b": "peak dental services", "note": "Peak Investment Holdings likely Peak Dental parent, Twin Brook"}
+{"id": "P03034", "verdict": "different", "a": "peak", "b": "peak exploration production", "note": "distinct businesses or vehicles"}
+{"id": "P03035", "verdict": "different", "a": "peak", "b": "peak technologies", "note": "distinct businesses or vehicles"}
+{"id": "P03036", "verdict": "different", "a": "peak", "b": "peak utility", "note": "distinct businesses or vehicles"}
+{"id": "P03037", "verdict": "different", "a": "peak", "b": "peak utility services", "note": "distinct businesses or vehicles"}
+{"id": "P03038", "verdict": "different", "a": "peak", "b": "signal peak", "note": "distinct businesses or vehicles"}
+{"id": "P03039", "verdict": "unsure", "a": "peak utility", "b": "peak utility services", "note": "Peak Utility vs Peak Utility Services Group"}
+{"id": "P03040", "verdict": "different", "a": "pearl", "b": "pearl health", "note": "distinct businesses or vehicles"}
+{"id": "P03041", "verdict": "different", "a": "pearl", "b": "pearl media", "note": "distinct businesses or vehicles"}
+{"id": "P03042", "verdict": "different", "a": "pearl", "b": "pearl meyer", "note": "distinct businesses or vehicles"}
+{"id": "P03043", "verdict": "same", "a": "pecf uss", "b": "united site services pecf uss", "note": "PECF USS / United Site Services same layer"}
+{"id": "P03044", "verdict": "different", "a": "peer", "b": "peer advisors", "note": "distinct businesses or vehicles"}
+{"id": "P03045", "verdict": "different", "a": "peer", "b": "pkloop peer", "note": "distinct businesses or vehicles"}
+{"id": "P03046", "verdict": "different", "a": "pegasus", "b": "pegasus automotive", "note": "distinct businesses or vehicles"}
+{"id": "P03047", "verdict": "different", "a": "pegasus", "b": "pegasus business intelligence", "note": "distinct businesses or vehicles"}
+{"id": "P03048", "verdict": "different", "a": "pegasus", "b": "pegasus global enterprise", "note": "distinct businesses or vehicles"}
+{"id": "P03049", "verdict": "different", "a": "pegasus", "b": "pegasus steel", "note": "distinct businesses or vehicles"}
+{"id": "P03050", "verdict": "different", "a": "pegasus", "b": "pegasus transtech", "note": "distinct businesses or vehicles"}
+{"id": "P03051", "verdict": "same", "a": "pegasus global enterprise", "b": "pegasus global enterprise mekone blocker", "note": "Pegasus Global Enterprise with blocker co-borrowers, Varagon"}
+{"id": "P03052", "verdict": "different", "a": "penta fine ingredients", "b": "sw ingredients", "note": "distinct businesses or vehicles"}
+{"id": "P03053", "verdict": "different", "a": "people", "b": "people united of louisiana", "note": "distinct businesses or vehicles"}
+{"id": "P03054", "verdict": "different", "a": "periscope cybermaxx", "b": "periscope mas", "note": "distinct businesses or vehicles"}
+{"id": "P03055", "verdict": "same", "a": "permian trust", "b": "permian trust trust claim", "note": "Permian Trust variant"}
+{"id": "P03056", "verdict": "same", "a": "peter c foy", "b": "peter c foy associates insurance services one", "note": "Peter C Foy variants"}
+{"id": "P03057", "verdict": "same", "a": "peter thomas roth labs", "b": "peter thomas roth labs june jacobs labs", "note": "Peter Thomas Roth Labs variants"}
+{"id": "P03058", "verdict": "same", "a": "pf growth partners", "b": "pf growth partners two", "note": "PF Growth Partners tranche suffix, shared AB"}
+{"id": "P03059", "verdict": "different", "a": "pg aggregator", "b": "rvgd aggregator", "note": "distinct businesses or vehicles"}
+{"id": "P03060", "verdict": "different", "a": "pg aggregator", "b": "ta khp aggregator", "note": "distinct businesses or vehicles"}
+{"id": "P03061", "verdict": "different", "a": "pg aggregator", "b": "ta sl cayman aggregator", "note": "distinct businesses or vehicles"}
+{"id": "P03062", "verdict": "different", "a": "pg polaris", "b": "polaris", "note": "distinct businesses or vehicles"}
+{"id": "P03063", "verdict": "different", "a": "pg polaris", "b": "polaris barre", "note": "distinct businesses or vehicles"}
+{"id": "P03064", "verdict": "different", "a": "pg polaris", "b": "polaris labs", "note": "distinct businesses or vehicles"}
+{"id": "P03065", "verdict": "different", "a": "pg polaris", "b": "polaris newco", "note": "distinct businesses or vehicles"}
+{"id": "P03066", "verdict": "different", "a": "pg polaris", "b": "ta polaris", "note": "distinct businesses or vehicles"}
+{"id": "P03067", "verdict": "same", "a": "phase elevator polyphase elevator", "b": "polyphase elevator", "note": "3Phase Elevator Polyphase = Polyphase Elevator"}
+{"id": "P03068", "verdict": "different", "a": "phase elevator polyphase elevator", "b": "tk elevator", "note": "distinct businesses or vehicles"}
+{"id": "P03069", "verdict": "different", "a": "phat patrick tran winfield kenny auto service", "b": "tran", "note": "distinct businesses or vehicles"}
+{"id": "P03070", "verdict": "different", "a": "picon motors", "b": "zion motors", "note": "distinct businesses or vehicles"}
+{"id": "P03071", "verdict": "same", "a": "pike", "b": "pike electric", "note": "Pike Electric renamed Pike Corp"}
+{"id": "P03072", "verdict": "same", "a": "ping identity", "b": "ping identity ping identify", "note": "Ping Identity variants"}
+{"id": "P03073", "verdict": "same", "a": "pinnacle treatment centers", "b": "pinnacle treatment centers one", "note": "Pinnacle Treatment Centers suffix variant, shared AB"}
+{"id": "P03074", "verdict": "different", "a": "pioneer", "b": "pioneer hoa", "note": "distinct businesses or vehicles"}
+{"id": "P03075", "verdict": "different", "a": "pioneer", "b": "pioneer opco", "note": "distinct businesses or vehicles"}
+{"id": "P03076", "verdict": "different", "a": "pioneer", "b": "pioneer welding", "note": "distinct businesses or vehicles"}
+{"id": "P03077", "verdict": "different", "a": "pipe", "b": "professional pipe", "note": "distinct businesses or vehicles"}
+{"id": "P03078", "verdict": "different", "a": "planet", "b": "planet a foods", "note": "distinct businesses or vehicles"}
+{"id": "P03079", "verdict": "different", "a": "planet", "b": "planet bingo", "note": "distinct businesses or vehicles"}
+{"id": "P03080", "verdict": "different", "a": "planet", "b": "planet smoothie", "note": "distinct businesses or vehicles"}
+{"id": "P03081", "verdict": "different", "a": "planet", "b": "treat planet", "note": "distinct businesses or vehicles"}
+{"id": "P03082", "verdict": "different", "a": "pne interco", "b": "rb interco", "note": "distinct businesses or vehicles"}
+{"id": "P03083", "verdict": "different", "a": "point lendingpoint", "b": "point lendingpoint 2018 1 funding trust", "note": "distinct businesses or vehicles"}
+{"id": "P03084", "verdict": "different", "a": "point quest", "b": "quest", "note": "distinct businesses or vehicles"}
+{"id": "P03085", "verdict": "different", "a": "polaris", "b": "polaris barre", "note": "distinct businesses or vehicles"}
+{"id": "P03086", "verdict": "different", "a": "polaris", "b": "polaris labs", "note": "distinct businesses or vehicles"}
+{"id": "P03087", "verdict": "different", "a": "polaris", "b": "polaris newco", "note": "distinct businesses or vehicles"}
+{"id": "P03088", "verdict": "same", "a": "polaris", "b": "ta polaris", "note": "Polaris Buyer / TA Polaris Buyer, Morgan Stanley shared"}
+{"id": "P03089", "verdict": "different", "a": "polaris barre", "b": "ta polaris", "note": "distinct businesses or vehicles"}
+{"id": "P03090", "verdict": "different", "a": "polaris labs", "b": "ta polaris", "note": "distinct businesses or vehicles"}
+{"id": "P03091", "verdict": "different", "a": "polaris newco", "b": "ta polaris", "note": "distinct businesses or vehicles"}
+{"id": "P03092", "verdict": "different", "a": "pollo tropical", "b": "tropical", "note": "distinct businesses or vehicles"}
+{"id": "P03093", "verdict": "different", "a": "polyphase elevator", "b": "tk elevator", "note": "distinct businesses or vehicles"}
+{"id": "P03094", "verdict": "same", "a": "pool service", "b": "pool service partners", "note": "Pool Service Holdings / Partners same business, same lender"}
+{"id": "P03095", "verdict": "different", "a": "port townsend", "b": "the townsend", "note": "distinct businesses or vehicles"}
+{"id": "P03096", "verdict": "different", "a": "port townsend", "b": "townsend", "note": "distinct businesses or vehicles"}
+{"id": "P03097", "verdict": "same", "a": "potter", "b": "project potter", "note": "Project Potter Buyer = Potter Buyer"}
+{"id": "P03098", "verdict": "different", "a": "potter electric signal", "b": "signal", "note": "distinct businesses or vehicles"}
+{"id": "P03099", "verdict": "different", "a": "power grid", "b": "power grid components", "note": "distinct businesses or vehicles"}
+{"id": "P03100", "verdict": "different", "a": "praeder ranch resort", "b": "ranch", "note": "distinct businesses or vehicles"}
+{"id": "P03101", "verdict": "different", "a": "premier produce one", "b": "produce", "note": "distinct businesses or vehicles"}
+{"id": "P03102", "verdict": "different", "a": "premier radiology", "b": "radiology partners", "note": "distinct businesses or vehicles"}
+{"id": "P03103", "verdict": "different", "a": "premier radiology", "b": "the radiology", "note": "distinct businesses or vehicles"}
+{"id": "P03104", "verdict": "different", "a": "premium", "b": "premium credit", "note": "distinct businesses or vehicles"}
+{"id": "P03105", "verdict": "different", "a": "premium", "b": "premium franchise brands", "note": "distinct businesses or vehicles"}
+{"id": "P03106", "verdict": "different", "a": "premium", "b": "premium marketing", "note": "distinct businesses or vehicles"}
+{"id": "P03107", "verdict": "different", "a": "premium", "b": "tequilas premium", "note": "distinct businesses or vehicles"}
+{"id": "P03108", "verdict": "different", "a": "prestige", "b": "prestige backyards", "note": "distinct businesses or vehicles"}
+{"id": "P03109", "verdict": "different", "a": "prestige", "b": "prestige brands", "note": "distinct businesses or vehicles"}
+{"id": "P03110", "verdict": "different", "a": "prestige", "b": "prestige capital finance", "note": "distinct businesses or vehicles"}
+{"id": "P03111", "verdict": "different", "a": "prestige", "b": "prestige construction of florida", "note": "distinct businesses or vehicles"}
+{"id": "P03112", "verdict": "different", "a": "prestige", "b": "prestige employee administrators", "note": "distinct businesses or vehicles"}
+{"id": "P03113", "verdict": "different", "a": "pretium partners p1", "b": "pretium partners p2", "note": "distinct businesses or vehicles"}
+{"id": "P03114", "verdict": "same", "a": "price fx", "b": "service price fx", "note": "Price Fx variants"}
+{"id": "P03115", "verdict": "same", "a": "primary products finance", "b": "tate lyle primary products finance", "note": "Primary Products Finance (Tate & Lyle JV)"}
+{"id": "P03116", "verdict": "same", "a": "prime providers", "b": "unfnd ctmt health care providers services prime providers", "note": "Prime Providers Holdings prefix variant"}
+{"id": "P03117", "verdict": "different", "a": "prime quest software", "b": "quest", "note": "distinct businesses or vehicles"}
+{"id": "P03118", "verdict": "same", "a": "prime quest software", "b": "quest software", "note": "Quest Software US Holdings with Prime prefix, shared Fidus"}
+{"id": "P03119", "verdict": "same", "a": "primeflight", "b": "primeflight acquistion", "note": "PrimeFlight Acquisition typo"}
+{"id": "P03120", "verdict": "same", "a": "primeflight", "b": "primeflight aviation services", "note": "PrimeFlight Acquisition/Aviation Services, Apollo"}
+{"id": "P03121", "verdict": "different", "a": "princeton carbonworks", "b": "ssh princeton", "note": "distinct businesses or vehicles"}
+{"id": "P03122", "verdict": "different", "a": "princeton medspa partners", "b": "ssh princeton", "note": "distinct businesses or vehicles"}
+{"id": "P03123", "verdict": "different", "a": "princeton van service", "b": "ssh princeton", "note": "distinct businesses or vehicles"}
+{"id": "P03124", "verdict": "different", "a": "priority", "b": "priority ambulance l l c", "note": "distinct businesses or vehicles"}
+{"id": "P03125", "verdict": "different", "a": "priority", "b": "priority ondemand", "note": "distinct businesses or vehicles"}
+{"id": "P03126", "verdict": "different", "a": "priority", "b": "priority waste", "note": "distinct businesses or vehicles"}
+{"id": "P03127", "verdict": "different", "a": "priority", "b": "priority waste priority waste indiana", "note": "distinct businesses or vehicles"}
+{"id": "P03128", "verdict": "same", "a": "priority waste", "b": "priority waste priority waste indiana", "note": "Priority Waste Holdings variants"}
+{"id": "P03129", "verdict": "different", "a": "prkcm 2023 afc2 b2", "b": "prkcm 2023 afc3 b2", "note": "distinct businesses or vehicles"}
+{"id": "P03130", "verdict": "different", "a": "prkcm 2023 afc2 b2", "b": "prkcm 2024 afc1 b2", "note": "distinct businesses or vehicles"}
+{"id": "P03131", "verdict": "different", "a": "prkcm 2023 afc3 b2", "b": "prkcm 2024 afc1 b2", "note": "distinct businesses or vehicles"}
+{"id": "P03132", "verdict": "same", "a": "pro mach", "b": "promach pro mach", "note": "Pro Mach Group variants"}
+{"id": "P03133", "verdict": "different", "a": "pro source services", "b": "professional services foundation source", "note": "distinct businesses or vehicles"}
+{"id": "P03134", "verdict": "different", "a": "pro source services", "b": "source energy services", "note": "distinct businesses or vehicles"}
+{"id": "P03135", "verdict": "different", "a": "produce", "b": "worldwide produce", "note": "distinct businesses or vehicles"}
+{"id": "P03136", "verdict": "different", "a": "product quest manufacturing", "b": "quest", "note": "distinct businesses or vehicles"}
+{"id": "P03137", "verdict": "different", "a": "professional services foundation source", "b": "source energy services", "note": "distinct businesses or vehicles"}
+{"id": "P03138", "verdict": "different", "a": "progress residential 2024 sfr4 trust", "b": "progress residential pm", "note": "distinct businesses or vehicles"}
+{"id": "P03139", "verdict": "same", "a": "project castle", "b": "project castle t l", "note": "Project Castle variants"}
+{"id": "P03140", "verdict": "same", "a": "project castle", "b": "project castle t l machinery", "note": "Project Castle variants"}
+{"id": "P03141", "verdict": "same", "a": "project castle t l", "b": "project castle t l machinery", "note": "Project Castle variants"}
+{"id": "P03142", "verdict": "same", "a": "project marron b 575", "b": "project marron b 625", "note": "Project Marron tranche variants"}
+{"id": "P03143", "verdict": "same", "a": "project marron b 575", "b": "project marron c 625", "note": "Project Marron tranche variants"}
+{"id": "P03144", "verdict": "same", "a": "project titan titan luxco", "b": "titan luxco", "note": "Titan Luxco I SARL variants"}
+{"id": "P03145", "verdict": "same", "a": "propulsion", "b": "propulsion newco", "note": "Propulsion (BC) deal entities"}
+{"id": "P03146", "verdict": "different", "a": "pros", "b": "punctual pros", "note": "distinct businesses or vehicles"}
+{"id": "P03147", "verdict": "different", "a": "protection one", "b": "world fire protection", "note": "distinct businesses or vehicles"}
+{"id": "P03148", "verdict": "different", "a": "prpm 2024 rcf4", "b": "prpm 2024 rcf5", "note": "distinct businesses or vehicles"}
+{"id": "P03149", "verdict": "same", "a": "prtfl comp first lien secured debt gauge ete blocker", "b": "prtfl comp flsd gauge ete blocker", "note": "Gauge ETE Blocker wording variant"}
+{"id": "P03150", "verdict": "same", "a": "prtfl comp first lien secured debt rra corporate", "b": "prtfl comp flsd rra corporate", "note": "RRA Corporate wording variant"}
+{"id": "P03151", "verdict": "same", "a": "prtfl comp first lien secured debt rra corporate", "b": "rra corporate", "note": "RRA Corporate"}
+{"id": "P03152", "verdict": "same", "a": "prtfl comp first lien secured debt spendmend", "b": "spendmend", "note": "SpendMend"}
+{"id": "P03153", "verdict": "different", "a": "prtfl comp flsd acp avenu", "b": "prtfl comp flsd c5mi", "note": "distinct businesses or vehicles"}
+{"id": "P03154", "verdict": "different", "a": "prtfl comp flsd acp avenu", "b": "prtfl comp flsd ctc", "note": "distinct businesses or vehicles"}
+{"id": "P03155", "verdict": "different", "a": "prtfl comp flsd acp avenu", "b": "prtfl comp flsd hec", "note": "distinct businesses or vehicles"}
+{"id": "P03156", "verdict": "different", "a": "prtfl comp flsd acp avenu", "b": "prtfl comp flsd nora", "note": "distinct businesses or vehicles"}
+{"id": "P03157", "verdict": "different", "a": "prtfl comp flsd acp avenu", "b": "prtfl comp flsd tpc", "note": "distinct businesses or vehicles"}
+{"id": "P03158", "verdict": "different", "a": "prtfl comp flsd apt opco", "b": "prtfl comp flsd c5mi", "note": "distinct businesses or vehicles"}
+{"id": "P03159", "verdict": "different", "a": "prtfl comp flsd apt opco", "b": "prtfl comp flsd ctc", "note": "distinct businesses or vehicles"}
+{"id": "P03160", "verdict": "different", "a": "prtfl comp flsd apt opco", "b": "prtfl comp flsd galt newco", "note": "distinct businesses or vehicles"}
+{"id": "P03161", "verdict": "different", "a": "prtfl comp flsd apt opco", "b": "prtfl comp flsd hec", "note": "distinct businesses or vehicles"}
+{"id": "P03162", "verdict": "different", "a": "prtfl comp flsd apt opco", "b": "prtfl comp flsd lash opco", "note": "distinct businesses or vehicles"}
+{"id": "P03163", "verdict": "different", "a": "prtfl comp flsd apt opco", "b": "prtfl comp flsd nora", "note": "distinct businesses or vehicles"}
+{"id": "P03164", "verdict": "different", "a": "prtfl comp flsd apt opco", "b": "prtfl comp flsd tpc", "note": "distinct businesses or vehicles"}
+{"id": "P03165", "verdict": "different", "a": "prtfl comp flsd c5mi", "b": "prtfl comp flsd ctc", "note": "distinct businesses or vehicles"}
+{"id": "P03166", "verdict": "different", "a": "prtfl comp flsd c5mi", "b": "prtfl comp flsd galt newco", "note": "distinct businesses or vehicles"}
+{"id": "P03167", "verdict": "different", "a": "prtfl comp flsd c5mi", "b": "prtfl comp flsd gauge ete blocker", "note": "distinct businesses or vehicles"}
+{"id": "P03168", "verdict": "different", "a": "prtfl comp flsd c5mi", "b": "prtfl comp flsd hec", "note": "distinct businesses or vehicles"}
+{"id": "P03169", "verdict": "different", "a": "prtfl comp flsd c5mi", "b": "prtfl comp flsd lash opco", "note": "distinct businesses or vehicles"}
+{"id": "P03170", "verdict": "different", "a": "prtfl comp flsd c5mi", "b": "prtfl comp flsd nora", "note": "distinct businesses or vehicles"}
+{"id": "P03171", "verdict": "different", "a": "prtfl comp flsd c5mi", "b": "prtfl comp flsd rra corporate", "note": "distinct businesses or vehicles"}
+{"id": "P03172", "verdict": "different", "a": "prtfl comp flsd c5mi", "b": "prtfl comp flsd tpc", "note": "distinct businesses or vehicles"}
+{"id": "P03173", "verdict": "different", "a": "prtfl comp flsd ctc", "b": "prtfl comp flsd galt newco", "note": "distinct businesses or vehicles"}
+{"id": "P03174", "verdict": "different", "a": "prtfl comp flsd ctc", "b": "prtfl comp flsd gauge ete blocker", "note": "distinct businesses or vehicles"}
+{"id": "P03175", "verdict": "different", "a": "prtfl comp flsd ctc", "b": "prtfl comp flsd hec", "note": "distinct businesses or vehicles"}
+{"id": "P03176", "verdict": "different", "a": "prtfl comp flsd ctc", "b": "prtfl comp flsd lash opco", "note": "distinct businesses or vehicles"}
+{"id": "P03177", "verdict": "different", "a": "prtfl comp flsd ctc", "b": "prtfl comp flsd nora", "note": "distinct businesses or vehicles"}
+{"id": "P03178", "verdict": "different", "a": "prtfl comp flsd ctc", "b": "prtfl comp flsd rra corporate", "note": "distinct businesses or vehicles"}
+{"id": "P03179", "verdict": "different", "a": "prtfl comp flsd galt newco", "b": "prtfl comp flsd hec", "note": "distinct businesses or vehicles"}
+{"id": "P03180", "verdict": "different", "a": "prtfl comp flsd galt newco", "b": "prtfl comp flsd nora", "note": "distinct businesses or vehicles"}
+{"id": "P03181", "verdict": "different", "a": "prtfl comp flsd galt newco", "b": "prtfl comp flsd tpc", "note": "distinct businesses or vehicles"}
+{"id": "P03182", "verdict": "different", "a": "prtfl comp flsd gauge ete blocker", "b": "prtfl comp flsd hec", "note": "distinct businesses or vehicles"}
+{"id": "P03183", "verdict": "different", "a": "prtfl comp flsd gauge ete blocker", "b": "prtfl comp flsd nora", "note": "distinct businesses or vehicles"}
+{"id": "P03184", "verdict": "different", "a": "prtfl comp flsd gauge ete blocker", "b": "prtfl comp flsd tpc", "note": "distinct businesses or vehicles"}
+{"id": "P03185", "verdict": "different", "a": "prtfl comp flsd hec", "b": "prtfl comp flsd lash opco", "note": "distinct businesses or vehicles"}
+{"id": "P03186", "verdict": "different", "a": "prtfl comp flsd hec", "b": "prtfl comp flsd nora", "note": "distinct businesses or vehicles"}
+{"id": "P03187", "verdict": "different", "a": "prtfl comp flsd hec", "b": "prtfl comp flsd rra corporate", "note": "distinct businesses or vehicles"}
+{"id": "P03188", "verdict": "different", "a": "prtfl comp flsd hec", "b": "prtfl comp flsd tpc", "note": "distinct businesses or vehicles"}
+{"id": "P03189", "verdict": "different", "a": "prtfl comp flsd lash opco", "b": "prtfl comp flsd nora", "note": "distinct businesses or vehicles"}
+{"id": "P03190", "verdict": "different", "a": "prtfl comp flsd lash opco", "b": "prtfl comp flsd tpc", "note": "distinct businesses or vehicles"}
+{"id": "P03191", "verdict": "different", "a": "prtfl comp flsd nora", "b": "prtfl comp flsd rra corporate", "note": "distinct businesses or vehicles"}
+{"id": "P03192", "verdict": "different", "a": "prtfl comp flsd nora", "b": "prtfl comp flsd tpc", "note": "distinct businesses or vehicles"}
+{"id": "P03193", "verdict": "different", "a": "prtfl comp flsd rra corporate", "b": "prtfl comp flsd tpc", "note": "distinct businesses or vehicles"}
+{"id": "P03194", "verdict": "same", "a": "prtfl comp flsd rra corporate", "b": "rra corporate", "note": "RRA Corporate"}
+{"id": "P03195", "verdict": "same", "a": "pse nasco painters supply", "b": "trading companies distributors pse painters supply", "note": "PSE Painters Supply variants"}
+{"id": "P03196", "verdict": "different", "a": "ptfl cmp invs first lien debt investments health care providers services rcp nats", "b": "ptfl cmp invs first lien debt investments it services 365rm", "note": "distinct businesses or vehicles"}
+{"id": "P03197", "verdict": "different", "a": "ptfl cmp invs first lien debt investments health care providers services rcp nats", "b": "ptfl cmp invs first lien debt investments media icr", "note": "distinct businesses or vehicles"}
+{"id": "P03198", "verdict": "different", "a": "ptfl cmp invs first lien debt investments health care providers services rcp nats", "b": "ptfl cmp invs first lien debt investments professional services ig investments", "note": "distinct businesses or vehicles"}
+{"id": "P03199", "verdict": "same", "a": "ptfl cmp invs first lien debt investments health care providers services rcp nats", "b": "rcp nats", "note": "RCP Nats Purchaser"}
+{"id": "P03200", "verdict": "different", "a": "ptfl cmp invs first lien debt investments it services 365rm", "b": "ptfl cmp invs first lien debt investments media icr", "note": "distinct businesses or vehicles"}
+{"id": "P03201", "verdict": "different", "a": "ptfl cmp invs first lien debt investments it services 365rm", "b": "ptfl cmp invs first lien debt investments professional services ig investments", "note": "distinct businesses or vehicles"}
+{"id": "P03202", "verdict": "different", "a": "ptfl cmp invs first lien debt investments media icr", "b": "ptfl cmp invs first lien debt investments professional services ig investments", "note": "distinct businesses or vehicles"}
+{"id": "P03203", "verdict": "different", "a": "pumpkin patch child care", "b": "pumpkin patch child care of southington", "note": "distinct businesses or vehicles"}
+{"id": "P03204", "verdict": "same", "a": "purchasing power funding", "b": "purchasing power purchasing power funding", "note": "Purchasing Power Funding I variants"}
+{"id": "P03205", "verdict": "same", "a": "pye barker", "b": "pye barker fire", "note": "Pye-Barker variants"}
+{"id": "P03206", "verdict": "same", "a": "pyramid healthcare", "b": "pyramid healthcare one stop", "note": "Pyramid Healthcare Acquisition Corp variants"}
+{"id": "P03207", "verdict": "same", "a": "qlik", "b": "qlik project alpha", "note": "Project Alpha Intermediate = Qlik"}
+{"id": "P03208", "verdict": "same", "a": "qlik", "b": "qlik technologies", "note": "Qlik / Project Alpha"}
+{"id": "P03209", "verdict": "different", "a": "qnity electronics", "b": "quantic electronics", "note": "distinct businesses or vehicles"}
+{"id": "P03210", "verdict": "different", "a": "quantum", "b": "quantum circuits", "note": "distinct businesses or vehicles"}
+{"id": "P03211", "verdict": "different", "a": "quantum", "b": "quantum health", "note": "distinct businesses or vehicles"}
+{"id": "P03212", "verdict": "different", "a": "quest", "b": "quest analytics", "note": "distinct businesses or vehicles"}
+{"id": "P03213", "verdict": "different", "a": "quest", "b": "quest events", "note": "distinct businesses or vehicles"}
+{"id": "P03214", "verdict": "different", "a": "quest", "b": "quest products", "note": "distinct businesses or vehicles"}
+{"id": "P03215", "verdict": "different", "a": "quest", "b": "quest resource management", "note": "distinct businesses or vehicles"}
+{"id": "P03216", "verdict": "same", "a": "quest resource management", "b": "quest resource management l l c", "note": "Quest Resource Management Group variants"}
+{"id": "P03217", "verdict": "different", "a": "quinn da matta productions", "b": "rg productions", "note": "distinct businesses or vehicles"}
+{"id": "P03218", "verdict": "same", "a": "quorum health resources", "b": "quorum health resources region", "note": "Quorum Health Resources clipped Region, shared First Eagle"}
+{"id": "P03219", "verdict": "different", "a": "r k contracting", "b": "rory james contracting", "note": "distinct businesses or vehicles"}
+{"id": "P03220", "verdict": "different", "a": "r k contracting", "b": "sound contracting", "note": "distinct businesses or vehicles"}
+{"id": "P03221", "verdict": "different", "a": "race", "b": "race winning brands", "note": "distinct businesses or vehicles"}
+{"id": "P03222", "verdict": "different", "a": "radar", "b": "radar labs", "note": "distinct businesses or vehicles"}
+{"id": "P03223", "verdict": "different", "a": "radar", "b": "swissport radar", "note": "distinct businesses or vehicles"}
+{"id": "P03224", "verdict": "same", "a": "radiology partners", "b": "radiology partners health care providers services", "note": "Radiology Partners industry suffix"}
+{"id": "P03225", "verdict": "different", "a": "radiology partners", "b": "the radiology", "note": "distinct businesses or vehicles"}
+{"id": "P03226", "verdict": "different", "a": "radiology partners health care providers services", "b": "the radiology", "note": "distinct businesses or vehicles"}
+{"id": "P03227", "verdict": "different", "a": "radiology specialists", "b": "the radiology", "note": "distinct businesses or vehicles"}
+{"id": "P03228", "verdict": "same", "a": "rampart exterior services", "b": "rarampart exterior services", "note": "Rampart Exterior Services parser typo"}
+{"id": "P03229", "verdict": "different", "a": "ranch", "b": "ricochet ridge ranch", "note": "distinct businesses or vehicles"}
+{"id": "P03230", "verdict": "different", "a": "ranch", "b": "the four star ranch", "note": "distinct businesses or vehicles"}
+{"id": "P03231", "verdict": "different", "a": "ranger", "b": "ranger oil", "note": "distinct businesses or vehicles"}
+{"id": "P03232", "verdict": "different", "a": "ranger", "b": "ranger spe", "note": "distinct businesses or vehicles"}
+{"id": "P03233", "verdict": "different", "a": "rapid", "b": "rapid data unternehmensberatun", "note": "distinct businesses or vehicles"}
+{"id": "P03234", "verdict": "different", "a": "rapid", "b": "rapid express car wash", "note": "distinct businesses or vehicles"}
+{"id": "P03235", "verdict": "different", "a": "rapid", "b": "rapid fire safety", "note": "distinct businesses or vehicles"}
+{"id": "P03236", "verdict": "different", "a": "rapid", "b": "rapid micro biosystems", "note": "distinct businesses or vehicles"}
+{"id": "P03237", "verdict": "different", "a": "rapid", "b": "rapid pump", "note": "distinct businesses or vehicles"}
+{"id": "P03238", "verdict": "different", "a": "raptor", "b": "raptor debt", "note": "distinct businesses or vehicles"}
+{"id": "P03239", "verdict": "same", "a": "raptor", "b": "sep raptor", "note": "Raptor Acquisition (Loopio) variants"}
+{"id": "P03240", "verdict": "different", "a": "rarebreed veterinary partners", "b": "southern veterinary partners", "note": "distinct businesses or vehicles"}
+{"id": "P03241", "verdict": "different", "a": "rasa floors carpet cleaning", "b": "tk cleaning", "note": "distinct businesses or vehicles"}
+{"id": "P03242", "verdict": "different", "a": "raven", "b": "raven engineered films", "note": "distinct businesses or vehicles"}
+{"id": "P03243", "verdict": "different", "a": "raven", "b": "raven s place", "note": "distinct businesses or vehicles"}
+{"id": "P03244", "verdict": "different", "a": "rayus radiology", "b": "the radiology", "note": "distinct businesses or vehicles"}
+{"id": "P03245", "verdict": "different", "a": "rb interco", "b": "riser interco", "note": "distinct businesses or vehicles"}
+{"id": "P03246", "verdict": "same", "a": "rc blue chip", "b": "rc blue chip 2nd", "note": "3RC Blue Chip loan tranche"}
+{"id": "P03247", "verdict": "different", "a": "recover together", "b": "together", "note": "distinct businesses or vehicles"}
+{"id": "P03248", "verdict": "different", "a": "recycling revolution", "b": "wpn recycling", "note": "distinct businesses or vehicles"}
+{"id": "P03249", "verdict": "different", "a": "red planet", "b": "treat planet", "note": "distinct businesses or vehicles"}
+{"id": "P03250", "verdict": "different", "a": "redwood", "b": "redwood family care network", "note": "distinct businesses or vehicles"}
+{"id": "P03251", "verdict": "different", "a": "redwood", "b": "redwood runway", "note": "distinct businesses or vehicles"}
+{"id": "P03252", "verdict": "different", "a": "redwood", "b": "redwood services", "note": "distinct businesses or vehicles"}
+{"id": "P03253", "verdict": "different", "a": "redwood", "b": "redwood trust", "note": "distinct businesses or vehicles"}
+{"id": "P03254", "verdict": "same", "a": "redwood runway", "b": "runway", "note": "Redwood Runway Bidco = Runway Bidco (Redwood Software)"}
+{"id": "P03255", "verdict": "different", "a": "regatta 30 funding", "b": "regatta funding", "note": "distinct businesses or vehicles"}
+{"id": "P03256", "verdict": "different", "a": "regatta 30 funding", "b": "regatta ix funding", "note": "distinct businesses or vehicles"}
+{"id": "P03257", "verdict": "different", "a": "regatta 30 funding", "b": "regatta xxi funding", "note": "distinct businesses or vehicles"}
+{"id": "P03258", "verdict": "different", "a": "regatta 30 funding", "b": "regatta xxii funding", "note": "distinct businesses or vehicles"}
+{"id": "P03259", "verdict": "different", "a": "regatta 30 funding", "b": "regatta xxiv funding", "note": "distinct businesses or vehicles"}
+{"id": "P03260", "verdict": "different", "a": "regatta 30 funding", "b": "regatta xxix funding", "note": "distinct businesses or vehicles"}
+{"id": "P03261", "verdict": "different", "a": "regatta funding", "b": "regatta ix funding", "note": "distinct businesses or vehicles"}
+{"id": "P03262", "verdict": "different", "a": "regatta funding", "b": "regatta xxi funding", "note": "distinct businesses or vehicles"}
+{"id": "P03263", "verdict": "different", "a": "regatta funding", "b": "regatta xxii funding", "note": "distinct businesses or vehicles"}
+{"id": "P03264", "verdict": "different", "a": "regatta funding", "b": "regatta xxiv funding", "note": "distinct businesses or vehicles"}
+{"id": "P03265", "verdict": "different", "a": "regatta funding", "b": "regatta xxix funding", "note": "distinct businesses or vehicles"}
+{"id": "P03266", "verdict": "different", "a": "regatta ix funding", "b": "regatta xxii funding", "note": "distinct businesses or vehicles"}
+{"id": "P03267", "verdict": "different", "a": "regatta ix funding", "b": "regatta xxiv funding", "note": "distinct businesses or vehicles"}
+{"id": "P03268", "verdict": "different", "a": "regatta ix funding", "b": "regatta xxix funding", "note": "distinct businesses or vehicles"}
+{"id": "P03269", "verdict": "different", "a": "regatta xxi funding", "b": "regatta xxii funding", "note": "distinct businesses or vehicles"}
+{"id": "P03270", "verdict": "different", "a": "regatta xxi funding", "b": "regatta xxiv funding", "note": "distinct businesses or vehicles"}
+{"id": "P03271", "verdict": "different", "a": "regatta xxi funding", "b": "regatta xxix funding", "note": "distinct businesses or vehicles"}
+{"id": "P03272", "verdict": "different", "a": "regatta xxii funding", "b": "regatta xxiv funding", "note": "distinct businesses or vehicles"}
+{"id": "P03273", "verdict": "different", "a": "regatta xxii funding", "b": "regatta xxix funding", "note": "distinct businesses or vehicles"}
+{"id": "P03274", "verdict": "different", "a": "regent surgical health", "b": "rti surgical", "note": "distinct businesses or vehicles"}
+{"id": "P03275", "verdict": "same", "a": "relativity", "b": "relativity o d a l l c", "note": "Relativity ODA variants"}
+{"id": "P03276", "verdict": "same", "a": "relativity", "b": "relativity oda ll", "note": "Relativity ODA clipped LLC"}
+{"id": "P03277", "verdict": "different", "a": "renaissance", "b": "renaissance financiere", "note": "distinct businesses or vehicles"}
+{"id": "P03278", "verdict": "different", "a": "renaissance", "b": "renaissance learning", "note": "distinct businesses or vehicles"}
+{"id": "P03279", "verdict": "different", "a": "renaissance", "b": "renaissance restoration", "note": "distinct businesses or vehicles"}
+{"id": "P03280", "verdict": "different", "a": "renovation", "b": "renovation systems", "note": "distinct businesses or vehicles"}
+{"id": "P03281", "verdict": "different", "a": "renovation", "b": "ridge renovation", "note": "distinct businesses or vehicles"}
+{"id": "P03282", "verdict": "same", "a": "resonetics", "b": "resonetics medline resonetics", "note": "Resonetics variants"}
+{"id": "P03283", "verdict": "same", "a": "retail animal", "b": "united states distributors retail animal", "note": "Retail & Animal Intermediate"}
+{"id": "P03284", "verdict": "different", "a": "retained vantage data centers", "b": "vantage", "note": "distinct businesses or vehicles"}
+{"id": "P03285", "verdict": "same", "a": "retained vantage data centers", "b": "vantage data centers", "note": "Retained Vantage Data Centers = Vantage Data Centers Intermediate Holdco, Ares"}
+{"id": "P03286", "verdict": "unsure", "a": "retained vantage data centers", "b": "vantage data centers europe r l", "note": "Vantage Data Centers Europe entity vs retained US holdco"}
+{"id": "P03287", "verdict": "different", "a": "revelle aesthetics", "b": "revive aesthetics wellness", "note": "distinct businesses or vehicles"}
+{"id": "P03288", "verdict": "different", "a": "rg productions", "b": "smoove move productions", "note": "distinct businesses or vehicles"}
+{"id": "P03289", "verdict": "different", "a": "rg productions", "b": "sterling light productions", "note": "distinct businesses or vehicles"}
+{"id": "P03290", "verdict": "different", "a": "rhino", "b": "rhino assembly", "note": "distinct businesses or vehicles"}
+{"id": "P03291", "verdict": "different", "a": "rhino", "b": "rhino labs", "note": "distinct businesses or vehicles"}
+{"id": "P03292", "verdict": "different", "a": "rhino", "b": "the hungry rhino", "note": "distinct businesses or vehicles"}
+{"id": "P03293", "verdict": "same", "a": "ridge trail", "b": "t services ridge trail", "note": "Ridge Trail US Bidco with T Services prefix"}
+{"id": "P03294", "verdict": "same", "a": "rise and brill baked goods", "b": "rise baking baked goods", "note": "Rise and Brill Baked Goods = Rise Baking Midco"}
+{"id": "P03295", "verdict": "different", "a": "rise and brill baked goods", "b": "scp baked goods", "note": "distinct businesses or vehicles"}
+{"id": "P03296", "verdict": "same", "a": "rise baking", "b": "rise baking baked goods", "note": "Rise Baking company and Midco"}
+{"id": "P03297", "verdict": "same", "a": "rise baking", "b": "rise baking viking baked goods", "note": "Rise Baking and Viking Baked Goods Acquisition vehicle"}
+{"id": "P03298", "verdict": "same", "a": "rise baking baked goods", "b": "rise baking viking baked goods", "note": "Rise Baking Midco/Viking acquisition vehicle, Apollo"}
+{"id": "P03299", "verdict": "different", "a": "rise baking baked goods", "b": "scp baked goods", "note": "distinct businesses or vehicles"}
+{"id": "P03300", "verdict": "different", "a": "rise baking viking baked goods", "b": "scp baked goods", "note": "distinct businesses or vehicles"}
+{"id": "P03301", "verdict": "different", "a": "rise baking viking baked goods", "b": "viking", "note": "distinct businesses or vehicles"}
+{"id": "P03302", "verdict": "unsure", "a": "rise baking viking baked goods", "b": "viking baked goods", "note": "Viking Baked Goods vs Rise Baking Viking acquisition"}
+{"id": "P03303", "verdict": "different", "a": "riser", "b": "riser fitness", "note": "distinct businesses or vehicles"}
+{"id": "P03304", "verdict": "different", "a": "riser", "b": "riser interco", "note": "distinct businesses or vehicles"}
+{"id": "P03305", "verdict": "different", "a": "rising pharma", "b": "tj rising", "note": "distinct businesses or vehicles"}
+{"id": "P03306", "verdict": "different", "a": "rising tide", "b": "tj rising", "note": "distinct businesses or vehicles"}
+{"id": "P03307", "verdict": "different", "a": "rl investor", "b": "signature investor", "note": "distinct businesses or vehicles"}
+{"id": "P03308", "verdict": "different", "a": "rl investor", "b": "westlands power investor", "note": "distinct businesses or vehicles"}
+{"id": "P03309", "verdict": "different", "a": "rm interiors", "b": "superior coach interiors", "note": "distinct businesses or vehicles"}
+{"id": "P03310", "verdict": "same", "a": "rmc rochester midland", "b": "rochester midland", "note": "Rochester Midland variants"}
+{"id": "P03311", "verdict": "same", "a": "roadone", "b": "roadone intermodalogistics", "note": "RoadOne variants"}
+{"id": "P03312", "verdict": "same", "a": "roc skincare", "b": "roc skincare roc", "note": "RoC Skincare holdco layer"}
+{"id": "P03313", "verdict": "different", "a": "rocket", "b": "rocket lab", "note": "distinct businesses or vehicles"}
+{"id": "P03314", "verdict": "different", "a": "rocket", "b": "rocket lab global services", "note": "distinct businesses or vehicles"}
+{"id": "P03315", "verdict": "different", "a": "rocket", "b": "rocket pharmaceuticals", "note": "distinct businesses or vehicles"}
+{"id": "P03316", "verdict": "different", "a": "rocket", "b": "rocket software", "note": "distinct businesses or vehicles"}
+{"id": "P03317", "verdict": "different", "a": "rocket", "b": "rocket youth brands", "note": "distinct businesses or vehicles"}
+{"id": "P03318", "verdict": "different", "a": "rocket lab", "b": "rocket lab global services", "note": "distinct businesses or vehicles"}
+{"id": "P03319", "verdict": "different", "a": "rocky mountain concrete", "b": "sdc concrete", "note": "distinct businesses or vehicles"}
+{"id": "P03320", "verdict": "different", "a": "rocky mountain concrete", "b": "the concrete", "note": "distinct businesses or vehicles"}
+{"id": "P03321", "verdict": "different", "a": "rocky mountain concrete", "b": "tsr concrete", "note": "distinct businesses or vehicles"}
+{"id": "P03322", "verdict": "same", "a": "rodeo", "b": "rodeo one stop", "note": "Rodeo Buyer Company variants"}
+{"id": "P03323", "verdict": "different", "a": "round", "b": "round pooler", "note": "distinct businesses or vehicles"}
+{"id": "P03324", "verdict": "same", "a": "route 130 scpi route 130 scpi operations", "b": "route 130 scpi route 130 scpi operations d", "note": "Route 130 SCPI variants"}
+{"id": "P03325", "verdict": "different", "a": "royal", "b": "royal anvil", "note": "distinct businesses or vehicles"}
+{"id": "P03326", "verdict": "different", "a": "royal", "b": "royal blue investments", "note": "distinct businesses or vehicles"}
+{"id": "P03327", "verdict": "different", "a": "royal", "b": "royal capital", "note": "distinct businesses or vehicles"}
+{"id": "P03328", "verdict": "different", "a": "royal", "b": "royal coach lines", "note": "distinct businesses or vehicles"}
+{"id": "P03329", "verdict": "different", "a": "royal", "b": "royal crest motors", "note": "distinct businesses or vehicles"}
+{"id": "P03330", "verdict": "different", "a": "royal", "b": "royal cup", "note": "distinct businesses or vehicles"}
+{"id": "P03331", "verdict": "different", "a": "royal", "b": "royal express", "note": "distinct businesses or vehicles"}
+{"id": "P03332", "verdict": "different", "a": "royal", "b": "royal frenchel", "note": "distinct businesses or vehicles"}
+{"id": "P03333", "verdict": "different", "a": "royal", "b": "royal home care", "note": "distinct businesses or vehicles"}
+{"id": "P03334", "verdict": "different", "a": "royal", "b": "royal property", "note": "distinct businesses or vehicles"}
+{"id": "P03335", "verdict": "different", "a": "royal", "b": "royal restaurants", "note": "distinct businesses or vehicles"}
+{"id": "P03336", "verdict": "same", "a": "rr series 2021 19a", "b": "rr series 2021 19a structured credit", "note": "RR Ltd Series 2021-19A variants"}
+{"id": "P03337", "verdict": "different", "a": "rra corporate", "b": "silver corporate", "note": "distinct businesses or vehicles"}
+{"id": "P03338", "verdict": "different", "a": "rra corporate", "b": "tsyl corporate", "note": "distinct businesses or vehicles"}
+{"id": "P03339", "verdict": "different", "a": "rra corporate", "b": "zinnia corporate", "note": "distinct businesses or vehicles"}
+{"id": "P03340", "verdict": "different", "a": "rti surgical", "b": "surgical center solutions", "note": "distinct businesses or vehicles"}
+{"id": "P03341", "verdict": "different", "a": "rti surgical", "b": "surgical republic", "note": "distinct businesses or vehicles"}
+{"id": "P03342", "verdict": "different", "a": "rtsp union", "b": "union", "note": "distinct businesses or vehicles"}
+{"id": "P03343", "verdict": "different", "a": "ruby", "b": "ruby slipper cafe the", "note": "distinct businesses or vehicles"}
+{"id": "P03344", "verdict": "different", "a": "runway", "b": "runway financial", "note": "distinct businesses or vehicles"}
+{"id": "P03345", "verdict": "unsure", "a": "runway", "b": "runway saturn", "note": "Runway Bidco Saturn Borrower hybrid name"}
+{"id": "P03346", "verdict": "unsure", "a": "runway saturn", "b": "saturn", "note": "Saturn Borrower vs hybrid Runway Bidco Saturn Borrower"}
+{"id": "P03347", "verdict": "same", "a": "russell investments", "b": "russell investments financials", "note": "Russell Investments variants"}
+{"id": "P03348", "verdict": "same", "a": "russell investments", "b": "russell investments institutional", "note": "Russell Investments holdco layer"}
+{"id": "P03349", "verdict": "different", "a": "rv solar", "b": "solar", "note": "distinct businesses or vehicles"}
+{"id": "P03350", "verdict": "different", "a": "rvgd aggregator", "b": "ta khp aggregator", "note": "distinct businesses or vehicles"}
+{"id": "P03351", "verdict": "different", "a": "rvgd aggregator", "b": "ta sl cayman aggregator", "note": "distinct businesses or vehicles"}
+{"id": "P03352", "verdict": "same", "a": "rwa wealth partners", "b": "wealth partners", "note": "RWA Wealth Partners clipped, shared Crescent"}
+{"id": "P03353", "verdict": "different", "a": "rws crane rigging", "b": "u s crane rigging", "note": "distinct businesses or vehicles"}
+{"id": "P03354", "verdict": "different", "a": "ryan", "b": "ryan crick", "note": "distinct businesses or vehicles"}
+{"id": "P03355", "verdict": "different", "a": "ryan", "b": "ryan doyle enterprises", "note": "distinct businesses or vehicles"}
+{"id": "P03356", "verdict": "different", "a": "ryan", "b": "ryan m white", "note": "distinct businesses or vehicles"}
+{"id": "P03357", "verdict": "different", "a": "ryan", "b": "ryan selena", "note": "distinct businesses or vehicles"}
+{"id": "P03358", "verdict": "different", "a": "ryan", "b": "ryan spataro", "note": "distinct businesses or vehicles"}
+{"id": "P03359", "verdict": "different", "a": "ryan", "b": "ryan specialty", "note": "distinct businesses or vehicles"}

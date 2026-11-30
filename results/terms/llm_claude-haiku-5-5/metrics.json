@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "time_utc": "2026-11-28T03:39:24Z",
+  "host": "local-machine",
+  "python": "3.11.14",
+  "git_commit": "d19c549b3d33cec47fea613704aa05fcd3979684",
+  "gpu": null,
+  "data_sha": {
+   "matching.parquet": "e2aec3e6fc634e46",
+   "terms.parquet": "0841c4eae67036e4"
+  },
+  "torch": "2.15.0",
+  "transformers": "5.24.1",
+  "args": {
+   "cmd": "collect",
+   "task": "terms",
+   "name": "claude-haiku-5-5",
+   "model": "claude-haiku-5-5",
+   "effort": "low",
+   "config": null,
+   "limit": 0,
+   "max_tokens": 4000,
+   "fewshot": 0,
+   "concurrency": null,
+   "pricing_note": "batch API at 50% of list (0.1/0.5 USD per M tokens); latency not measured (asynchronous batch)"
+  }
+ },
+ "test_sample": {
+  "spread_bps": {
+   "n": 945,
+   "mae": [
+    98.93809523809524,
+    92.4259126984127,
+    105.71623015873016
+   ],
+   "rmse": 145.33993086088043,
+   "r2": 0.07292680528954354,
+   "coverage_80": 0.6158730158730159,
+   "width_80": 157.71428571428572,
+   "pinball_mean": [
+    37.275925925925925,
+    34.34867724867724,
+    40.32029982363316
+   ],
+   "pinball@0.1": 36.28968253968254,
+   "pinball@0.5": 49.46904761904762,
+   "pinball@0.9": 26.06904761904762
+  },
+  "years_to_maturity": {
+   "n": 686,
+   "mae": [
+    1.3245525050736047,
+    1.2518850387030729,
+    1.4018322871829871
+   ],
+   "rmse": 1.650709406049227,
+   "r2": -0.00413428424404616,
+   "coverage_80": 0.4446064139941691,
+   "width_80": 2.0543002915451893,
+   "pinball_mean": [
+    0.48615015674794415,
+    0.4555047956040732,
+    0.519152540893154
+   ],
+   "pinball@0.1": 0.4423086747165865,
+   "pinball@0.5": 0.6622762525368023,
+   "pinball@0.9": 0.3538655429904434
+  },
+  "pik": {
+   "n": 1000,
+   "positive_rate": 0.036,
+   "auroc": 0.6520141770401107,
+   "avg_precision": 0.09623608401000758,
+   "f1": 0.0,
+   "brier": 0.03449169999999999,
+   "ece": 0.023530000000000006
+  }
+ },
+ "usage": {
+  "pricing_note": "batch API at 50% of list (0.1/0.5 USD per M tokens); latency not measured (asynchronous batch)",
+  "n": 1000,
+  "invalid_replies": 0,
+  "errors": 0,
+  "tokens_in": 268662,
+  "tokens_out": 164338,
+  "wall_seconds": 394.9158489704132,
+  "rows_per_s": 2.5321850277903617,
+  "latency_ms": {
+   "median": null,
+   "p95": null
+  },
+  "tokens_cache_read": 0,
+  "tokens_cache_write": 0,
+  "usd_total": 0.054517599999999965,
+  "config": "full",
+  "note": "invalid replies fall back to the train-popularity order (matching) or train quantiles (terms)"
+ }
+}

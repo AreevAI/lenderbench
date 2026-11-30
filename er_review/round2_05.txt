@@ -1,0 +1,1440 @@
+P01920
+   A: gulf publishing :: Gulf Publishing Holdings, LLC :: lenders=[Main Street]
+   B: xanedu publishing :: XanEdu Publishing, Inc. || Xan Edu Publishing, Inc. :: lenders=[Monroe]
+P01921
+   A: guy chemical :: Guy Chemical Company, LLC || Guy Chemical Company LLC :: lenders=[Stepstone Private Credit Fund Llc]
+   B: m f g chemical l l c :: M F G Chemical, L L C :: lenders=[Monroe]
+P01922
+   A: guy chemical :: Guy Chemical Company, LLC || Guy Chemical Company LLC :: lenders=[Stepstone Private Credit Fund Llc]
+   B: phoenix chemical :: Polymer Solutions Group Holdings, LLC || Phoenix Chemical Holding Company LLC :: lenders=[Ares; Barings; Monroe]
+P01923
+   A: guy chemical :: Guy Chemical Company, LLC || Guy Chemical Company LLC :: lenders=[Stepstone Private Credit Fund Llc]
+   B: reagent chemical :: Reagent Chemical & Research, LLC || Reagent Chemical and Research, LLC :: lenders=[Ares; Benefit Street]
+P01924
+   A: guy chemical :: Guy Chemical Company, LLC || Guy Chemical Company LLC :: lenders=[Stepstone Private Credit Fund Llc]
+   B: shrieve chemical :: Shrieve Chemical Co LLC || Shrieve Chemical Company, LLC :: lenders=[Audax; Fortress Private Lending Fund; Silver Point]
+P01925
+   A: guy chemical :: Guy Chemical Company, LLC || Guy Chemical Company LLC :: lenders=[Stepstone Private Credit Fund Llc]
+   B: smart chemical solutions :: Smart Chemical Solutions, LLC :: lenders=[Gladstone]
+P01926
+   A: h and k dry cleaning :: H and K Dry Cleaning LLC :: lenders=[Newtek Business Services Corp.]
+   B: tk cleaning :: TK Cleaning and Lawn Service LLC :: lenders=[Newtek Business Services Corp.]
+P01927
+   A: h p minds assembly :: H&P Minds + Assembly :: lenders=[Audax]
+   B: minds :: Minds Buyer, LLC :: lenders=[Stepstone Private Credit Fund Llc]
+P01928
+   A: h p minds assembly :: H&P Minds + Assembly :: lenders=[Audax]
+   B: minds assembly :: Minds + Assembly || Minds + Assembly Investment :: lenders=[Audax]
+P01929
+   A: hadrian automation :: Hadrian Automation Inc. || Hadrian Automation, Inc. :: lenders=[Eagle Point Trinity Senior Secured Lending Co; Venture Lending & Leasing Ix, Inc.]
+   B: iris automation :: Iris Automation, Inc. :: lenders=[TriplePoint]
+P01930
+   A: halo :: Halo Buyer, Inc. || Halo Buyer Inc :: lenders=[Antares; Apollo; Churchill]
+   B: halo branded solutions :: HALO Branded Solutions HALO Buyer, Inc || Halo Branded Solutions, Inc. :: lenders=[Apollo; Goldman Sachs]
+P01931
+   A: halo :: Halo Buyer, Inc. || Halo Buyer Inc :: lenders=[Antares; Apollo; Churchill]
+   B: health safety institute hsi halo :: Health & Safety Institute HSI HALO Acquisition, Inc. || Health & Safety Institute HSI Halo Holdings, LLC :: lenders=[Apollo]
+P01932
+   A: halo :: Halo Buyer, Inc. || Halo Buyer Inc :: lenders=[Antares; Apollo; Churchill]
+   B: hsi halo :: HSI Halo Acquisition, Inc. || HSI Halo Acquisition, Inc :: lenders=[Antares; Apollo; Golub]
+P01933
+   A: halo :: Halo Buyer, Inc. || Halo Buyer Inc :: lenders=[Antares; Apollo; Churchill]
+   B: hsi halo acquisitions :: HSI Halo Acquisitions, Inc. :: lenders=[BlackRock]
+P01934
+   A: hamilton associates real estate :: Hamilton & Associates Real Estate and Investments Firm LLC :: lenders=[Newtek Business Services Corp.]
+   B: hamilton associates real estate firm :: Hamilton & Associates Real Estate Firm :: lenders=[Newtek Business Services Corp.]
+P01935
+   A: hamilton associates real estate :: Hamilton & Associates Real Estate and Investments Firm LLC :: lenders=[Newtek Business Services Corp.]
+   B: osp hamilton :: OSP Hamilton Purchaser, LLC || OSP Hamilton Purchaser, LLC. :: lenders=[Barings; Golub]
+P01936
+   A: hamilton associates real estate firm :: Hamilton & Associates Real Estate Firm :: lenders=[Newtek Business Services Corp.]
+   B: osp hamilton :: OSP Hamilton Purchaser, LLC || OSP Hamilton Purchaser, LLC. :: lenders=[Barings; Golub]
+P01937
+   A: hamilton projects acquiror :: Hamilton Projects Acquiror, LLC || Hamilton Projects Acquiror LLC :: lenders=[Ares; Benefit Street; HPS]
+   B: osp hamilton :: OSP Hamilton Purchaser, LLC || OSP Hamilton Purchaser, LLC. :: lenders=[Barings; Golub]
+P01938
+   A: hamilton technology services :: Hamilton Technology Services :: lenders=[Newtek Business Services Corp.]
+   B: osp hamilton :: OSP Hamilton Purchaser, LLC || OSP Hamilton Purchaser, LLC. :: lenders=[Barings; Golub]
+P01939
+   A: hamilton thorne :: Hamilton Thorne, Inc. :: lenders=[Goldman Sachs]
+   B: osp hamilton :: OSP Hamilton Purchaser, LLC || OSP Hamilton Purchaser, LLC. :: lenders=[Barings; Golub]
+P01940
+   A: hammer intermediateco :: Hammer IntermediateCo LLC :: lenders=[Silver Point]
+   B: ig intermediateco :: IG IntermediateCo LLC :: lenders=[New Mountain]
+P01941
+   A: hammer intermediateco :: Hammer IntermediateCo LLC :: lenders=[Silver Point]
+   B: intermediateco :: Intermediateco LLC || IntermediateCo LLC :: lenders=[New Mountain]
+P01942
+   A: hammer intermediateco :: Hammer IntermediateCo LLC :: lenders=[Silver Point]
+   B: nike intermediateco :: Nike IntermediateCo Ltd :: lenders=[Bain Capital]
+P01943
+   A: hammer intermediateco :: Hammer IntermediateCo LLC :: lenders=[Silver Point]
+   B: paper plastic packaging products material acp packaging intermediateco :: Paper & Plastic Packaging Products & Materials ACP Packaging IntermediateCo, LLC || Paper & Plastic Packaging Products & Material ACP Packaging IntermediateCo, LLC :: lenders=[Fidelity]
+P01944
+   A: hammer intermediateco :: Hammer IntermediateCo LLC :: lenders=[Silver Point]
+   B: pyramid bmc intermediateco :: Pyramid-BMC IntermediateCo I, LLC and Pyramid Investors, LLC || Pyramid-BMC IntermediateCo I, LLC  and Pyramid Investors, LLC :: lenders=[Ares]
+P01945
+   A: happy wheels charter :: Happy Wheels Charter LLC :: lenders=[Newtek Business Services Corp.]
+   B: wheels :: Wheels Bidco, Inc. || Wheels Bidco, Inc :: lenders=[Agl Private Credit Income Fund; Aps Bdc, Llc; OHA]
+P01946
+   A: harbor :: Harbor Purchaser Inc. || Harbor Purchaser Inc :: lenders=[Oaktree; Stone Point]
+   B: harbor freight tools :: Harbor Freight Tools USA, Inc. || Harbor Freight Tools USA Inc :: lenders=[Ares; Crescent; Goldman Sachs]
+P01947
+   A: harbor :: Harbor Purchaser Inc. || Harbor Purchaser Inc :: lenders=[Oaktree; Stone Point]
+   B: harbor it :: Harbor IT, LLC :: lenders=[Bain Capital]
+P01948
+   A: harbor :: Harbor Purchaser Inc. || Harbor Purchaser Inc :: lenders=[Oaktree; Stone Point]
+   B: harbor management :: Harbor Management Company Inc dba Jamba Juice :: lenders=[Newtek Business Services Corp.]
+P01949
+   A: harbor :: Harbor Purchaser Inc. || Harbor Purchaser Inc :: lenders=[Oaktree; Stone Point]
+   B: harbor ventilation :: Harbor Ventilation Inc and Estes Investment, LLC :: lenders=[Newtek Business Services Corp.]
+P01950
+   A: harbor :: Harbor Purchaser Inc. || Harbor Purchaser Inc :: lenders=[Oaktree; Stone Point]
+   B: rh land construction harbor dredging la :: RH Land Construction, LLC & Harbor Dredging LA, Inc || RH Land Construction, LLC & Harbor Dredging LA, Inc. :: lenders=[SLR]
+P01951
+   A: harbor freight tools :: Harbor Freight Tools USA, Inc. || Harbor Freight Tools USA Inc :: lenders=[Ares; Crescent; Goldman Sachs]
+   B: harbor it :: Harbor IT, LLC :: lenders=[Bain Capital]
+P01952
+   A: harbor it :: Harbor IT, LLC :: lenders=[Bain Capital]
+   B: harbor management :: Harbor Management Company Inc dba Jamba Juice :: lenders=[Newtek Business Services Corp.]
+P01953
+   A: harbor it :: Harbor IT, LLC :: lenders=[Bain Capital]
+   B: harbor ventilation :: Harbor Ventilation Inc and Estes Investment, LLC :: lenders=[Newtek Business Services Corp.]
+P01954
+   A: harbor it :: Harbor IT, LLC :: lenders=[Bain Capital]
+   B: rh land construction harbor dredging la :: RH Land Construction, LLC & Harbor Dredging LA, Inc || RH Land Construction, LLC & Harbor Dredging LA, Inc. :: lenders=[SLR]
+P01955
+   A: harmoni towers :: Thor FinanceCo LLC (dba Harmoni Towers) :: lenders=[Goldman Sachs]
+   B: k2 towers :: K2 Towers III, LLC || K2 Towers II, LLC :: lenders=[Goldman Sachs; Silver Capital Holdings Llc]
+P01956
+   A: harmoni towers :: Thor FinanceCo LLC (dba Harmoni Towers) :: lenders=[Goldman Sachs]
+   B: tarpon towers :: Tarpon Towers II LLC || Tarpon Towers II, LLC :: lenders=[Goldman Sachs]
+P01957
+   A: harris :: Harris & Co. LLC || Harris & Co, LLC :: lenders=[PennantPark; Stepstone Private Credit Fund Llc]
+   B: harris computer germany :: Harris Computer Germany HoldCo GmbH :: lenders=[Kennedy Lewis Capital Co]
+P01958
+   A: hartwood hospitality labs :: Hartwood Hospitality Labs, Inc. :: lenders=[Newtek Business Services Corp.]
+   B: hartwood inn :: Hartwood Inn :: lenders=[Newtek Business Services Corp.]
+P01959
+   A: harvest :: Harvest Group Topco Buyer, LLC || Harvest Acquisitionco, LLC :: lenders=[Fidelity; PennantPark]
+   B: harvest hill beverage :: Harvest Hill Beverage Company :: lenders=[Churchill]
+P01960
+   A: harvest :: Harvest Group Topco Buyer, LLC || Harvest Acquisitionco, LLC :: lenders=[Fidelity; PennantPark]
+   B: harvest midstream :: Harvest Midstream I Lp :: lenders=[Muzinich Corporate Lending Income Fund, Inc.]
+P01961
+   A: harvest hill beverage :: Harvest Hill Beverage Company :: lenders=[Churchill]
+   B: scp beverage :: SCP Beverage Buyer, LLC :: lenders=[Twin Brook]
+P01962
+   A: harvey gulf :: Harvey Gulf Holdings LLC || Harvey Gulf Holdings, LLC :: lenders=[Great Elm Capital Corp.; TCW]
+   B: harvey gulf ll :: Harvey Gulf Holdings, LL :: lenders=[TCW]
+P01963
+   A: haus analytics :: Haus Analytics Inc. :: lenders=[TriplePoint]
+   B: quest analytics :: Quest Analytics Inc. :: lenders=[AB]
+P01964
+   A: havam anderson :: HAVAM LLC & Anderson and Mason LLC dba Foxes Bar & Grill :: lenders=[Newtek Business Services Corp.]
+   B: pro anderson :: Pro Anderson, LLC :: lenders=[Newtek Business Services Corp.]
+P01965
+   A: hawk :: Hawk Parent Holdings LLC :: lenders=[Silver Point]
+   B: hawk management :: Hawk Management LLC :: lenders=[Newtek Business Services Corp.]
+P01966
+   A: hawk :: Hawk Parent Holdings LLC :: lenders=[Silver Point]
+   B: hawk ridge systems :: Hawk Ridge Systems, LLC :: lenders=[Main Street]
+P01967
+   A: hawk :: Hawk Parent Holdings LLC :: lenders=[Silver Point]
+   B: tmk hawk :: TMK Hawk Parent, Corp. || TMK Hawk Parent, Corp :: lenders=[Cion Investment Corp; New Mountain]
+P01968
+   A: hawk :: Hawk Parent Holdings LLC :: lenders=[Silver Point]
+   B: white hawk :: White Hawk Inc. :: lenders=[Newtek Business Services Corp.]
+P01969
+   A: hawkeye contracting :: Hawkeye Contracting Company, LLC || Hawkeye Contracting Company LLC :: lenders=[SLR]
+   B: r k contracting :: R & K Contracting Inc :: lenders=[Newtek Business Services Corp.]
+P01970
+   A: health care providers services affordable care new aci :: Health Care Providers & Services Affordable Care New ACI Buyer LLC || Health Care Providers & Services Affordable Care New ACI Intermediate I LLC :: lenders=[Apollo]
+   B: health care providers services r1 rcm r1 rcm :: Health Care Providers & Services R1 RCM R1 RCM Inc. :: lenders=[Apollo]
+P01971
+   A: health care providers services affordable care new aci :: Health Care Providers & Services Affordable Care New ACI Buyer LLC || Health Care Providers & Services Affordable Care New ACI Intermediate I LLC :: lenders=[Apollo]
+   B: healthcare care providers services :: Healthcare Care Providers & Services :: lenders=[Audax]
+P01972
+   A: health care providers services affordable care new aci :: Health Care Providers & Services Affordable Care New ACI Buyer LLC || Health Care Providers & Services Affordable Care New ACI Intermediate I LLC :: lenders=[Apollo]
+   B: inv health care providers services :: NCNA Inv Health Care Providers & Services :: lenders=[Audax]
+P01973
+   A: health care providers services affordable care new aci :: Health Care Providers & Services Affordable Care New ACI Buyer LLC || Health Care Providers & Services Affordable Care New ACI Intermediate I LLC :: lenders=[Apollo]
+   B: one gi health care providers services :: One GI LLC Health Care Providers & Services :: lenders=[Goldman Sachs]
+P01974
+   A: health care providers services r1 rcm r1 rcm :: Health Care Providers & Services R1 RCM R1 RCM Inc. :: lenders=[Apollo]
+   B: healthcare care providers services :: Healthcare Care Providers & Services :: lenders=[Audax]
+P01975
+   A: health care providers services r1 rcm r1 rcm :: Health Care Providers & Services R1 RCM R1 RCM Inc. :: lenders=[Apollo]
+   B: inv health care providers services :: NCNA Inv Health Care Providers & Services :: lenders=[Audax]
+P01976
+   A: health care providers services r1 rcm r1 rcm :: Health Care Providers & Services R1 RCM R1 RCM Inc. :: lenders=[Apollo]
+   B: inv healthcare care providers services :: NCNA Inv Healthcare Care Providers & Services :: lenders=[Audax]
+P01977
+   A: health care providers services r1 rcm r1 rcm :: Health Care Providers & Services R1 RCM R1 RCM Inc. :: lenders=[Apollo]
+   B: one gi health care providers services :: One GI LLC Health Care Providers & Services :: lenders=[Goldman Sachs]
+P01978
+   A: health care providers services r1 rcm r1 rcm :: Health Care Providers & Services R1 RCM R1 RCM Inc. :: lenders=[Apollo]
+   B: ptfl cmp invs first lien debt investments health care providers services rcp nats :: NCNA Ptfl Cmp Invs First Lien Debt Investments Health Care Providers & Services RCP Nats Purchaser, LLC :: lenders=[Jefferies Credit Partners Bdc Inc.]
+P01979
+   A: health care providers services r1 rcm r1 rcm :: Health Care Providers & Services R1 RCM R1 RCM Inc. :: lenders=[Apollo]
+   B: radiology partners health care providers services :: Radiology Partners Health Care Providers & Services :: lenders=[BC Partners]
+P01980
+   A: health care providers services r1 rcm r1 rcm :: Health Care Providers & Services R1 RCM R1 RCM Inc. :: lenders=[Apollo]
+   B: unfnd ctmt health care providers services prime providers :: NCNA Unfnd Ctmt Health Care Providers & Services Prime Providers Holdings, LLC :: lenders=[Cifc Direct Lending Evergreen Fund]
+P01981
+   A: health safety institute hsi halo :: Health & Safety Institute HSI HALO Acquisition, Inc. || Health & Safety Institute HSI Halo Holdings, LLC :: lenders=[Apollo]
+   B: hsi halo :: HSI Halo Acquisition, Inc. || HSI Halo Acquisition, Inc :: lenders=[Antares; Apollo; Golub]
+P01982
+   A: healthcare care providers services :: Healthcare Care Providers & Services :: lenders=[Audax]
+   B: healthcare providers :: Healthcare Providers and Services Opco Borrower, LLC :: lenders=[BlackRock]
+P01983
+   A: healthcare care providers services :: Healthcare Care Providers & Services :: lenders=[Audax]
+   B: inv health care providers services :: NCNA Inv Health Care Providers & Services :: lenders=[Audax]
+P01984
+   A: healthcare care providers services :: Healthcare Care Providers & Services :: lenders=[Audax]
+   B: inv healthcare care providers services :: NCNA Inv Healthcare Care Providers & Services :: lenders=[Audax]
+P01985
+   A: healthcare care providers services :: Healthcare Care Providers & Services :: lenders=[Audax]
+   B: inv healthcare care providers services specialized dental :: NCNA Inv Healthcare Care Providers & Services Specialized Dental :: lenders=[Audax]
+P01986
+   A: healthcare care providers services :: Healthcare Care Providers & Services :: lenders=[Audax]
+   B: one gi health care providers services :: One GI LLC Health Care Providers & Services :: lenders=[Goldman Sachs]
+P01987
+   A: healthcare care providers services :: Healthcare Care Providers & Services :: lenders=[Audax]
+   B: ptfl cmp invs first lien debt investments health care providers services rcp nats :: NCNA Ptfl Cmp Invs First Lien Debt Investments Health Care Providers & Services RCP Nats Purchaser, LLC :: lenders=[Jefferies Credit Partners Bdc Inc.]
+P01988
+   A: healthcare care providers services :: Healthcare Care Providers & Services :: lenders=[Audax]
+   B: radiology partners health care providers services :: Radiology Partners Health Care Providers & Services :: lenders=[BC Partners]
+P01989
+   A: healthcare care providers services :: Healthcare Care Providers & Services :: lenders=[Audax]
+   B: unfnd ctmt health care providers services prime providers :: NCNA Unfnd Ctmt Health Care Providers & Services Prime Providers Holdings, LLC :: lenders=[Cifc Direct Lending Evergreen Fund]
+P01990
+   A: healthcare linen service :: Healthcare Linen Service Group || Healthcare Linen Services Group :: lenders=[Audax]
+   B: inv commercial services supplies healthcare linen services :: NCNA Inv Commercial Services & Supplies Healthcare Linen Services Group :: lenders=[Audax]
+P01991
+   A: healthcare providers :: Healthcare Providers and Services Opco Borrower, LLC :: lenders=[BlackRock]
+   B: inv healthcare care providers services :: NCNA Inv Healthcare Care Providers & Services :: lenders=[Audax]
+P01992
+   A: healthcare providers :: Healthcare Providers and Services Opco Borrower, LLC :: lenders=[BlackRock]
+   B: inv healthcare care providers services specialized dental :: NCNA Inv Healthcare Care Providers & Services Specialized Dental :: lenders=[Audax]
+P01993
+   A: heartland business systems :: Heartland Business Systems, LLC || Heartland Business Systems LLC :: lenders=[Stellus]
+   B: heartland ppc :: Heartland PPC Buyer LLC || HeartLand PPC Buyer, LLC :: lenders=[AB; Antares]
+P01994
+   A: heartland dental :: Heartland Dental, LLC || Heartland Dental LLC :: lenders=[Apollo; Benefit Street; Blackstone]
+   B: heartland ppc :: Heartland PPC Buyer LLC || HeartLand PPC Buyer, LLC :: lenders=[AB; Antares]
+P01995
+   A: heartland paving partners :: Heartland Paving Partners, LLC || Heartland Paving Partners (Delayed Draw) :: lenders=[Churchill]
+   B: heartland ppc :: Heartland PPC Buyer LLC || HeartLand PPC Buyer, LLC :: lenders=[AB; Antares]
+P01996
+   A: heartland paving partners :: Heartland Paving Partners, LLC || Heartland Paving Partners (Delayed Draw) :: lenders=[Churchill]
+   B: heartland veterinary partners :: Heartland Veterinary Partners, LLC || Heartland Veterinary Partners LLC :: lenders=[Churchill; Golub; Morgan Stanley]
+P01997
+   A: heartland ppc :: Heartland PPC Buyer LLC || HeartLand PPC Buyer, LLC :: lenders=[AB; Antares]
+   B: heartland veterinary partners :: Heartland Veterinary Partners, LLC || Heartland Veterinary Partners LLC :: lenders=[Churchill; Golub; Morgan Stanley]
+P01998
+   A: heartland veterinary partners :: Heartland Veterinary Partners, LLC || Heartland Veterinary Partners LLC :: lenders=[Churchill; Golub; Morgan Stanley]
+   B: midwest veterinary partners :: Midwest Veterinary Partners, LLC || Midwest Veterinary Partners LLC :: lenders=[Antares; Golub; Msd Investment Corp.]
+P01999
+   A: heartland veterinary partners :: Heartland Veterinary Partners, LLC || Heartland Veterinary Partners LLC :: lenders=[Churchill; Golub; Morgan Stanley]
+   B: western veterinary partners :: Western Veterinary Partners LLC || Western Veterinary Partners, LLC :: lenders=[SLR; Twin Brook]
+P02000
+   A: heat trak :: HEAT TRAK, LLC :: lenders=[Capital Southwest Corp]
+   B: o trak :: I/O Trak Inc :: lenders=[Newtek Business Services Corp.]
+P02001
+   A: heat trak :: HEAT TRAK, LLC :: lenders=[Capital Southwest Corp]
+   B: trak :: TRAK Purchaser, Inc || TRAK Purchaser, Inc. :: lenders=[Stepstone Private Credit Fund Llc; Stone Point]
+P02002
+   A: helios :: Heartland Home Services, Inc. || Helios Buyer, Inc. (dba Heartland) :: lenders=[Audax; Barings; Carlyle]
+   B: helios service partners :: Helios Service Partners, LLC || Helios Service Partners, LLC and Astra Service Partners, LLC :: lenders=[Ares; Morgan Stanley; Stepstone Private Credit Fund Llc]
+P02003
+   A: helios :: Heartland Home Services, Inc. || Helios Buyer, Inc. (dba Heartland) :: lenders=[Audax; Barings; Carlyle]
+   B: helios service partnersthird amendement :: Helios Service PartnersThird Amendement Incremental Delayed Draw Term Loan :: lenders=[Stepstone Private Credit Fund Llc]
+P02004
+   A: helios :: Heartland Home Services, Inc. || Helios Buyer, Inc. (dba Heartland) :: lenders=[Audax; Barings; Carlyle]
+   B: helios uk :: Helios UK Bidco Limited :: lenders=[Msd Investment Corp.]
+P02005
+   A: helios service partners :: Helios Service Partners, LLC || Helios Service Partners, LLC and Astra Service Partners, LLC :: lenders=[Ares; Morgan Stanley; Stepstone Private Credit Fund Llc]
+   B: helios uk :: Helios UK Bidco Limited :: lenders=[Msd Investment Corp.]
+P02006
+   A: helios service partnersthird amendement :: Helios Service PartnersThird Amendement Incremental Delayed Draw Term Loan :: lenders=[Stepstone Private Credit Fund Llc]
+   B: helios uk :: Helios UK Bidco Limited :: lenders=[Msd Investment Corp.]
+P02007
+   A: helix :: Helix Acquisition Holdings, Inc. || Helix Acquisition Holdings, Inc. (dba MW Industries) :: lenders=[Ares; Audax; BlackRock]
+   B: helix ts :: Helix TS, LLC :: lenders=[Ares; Blackstone]
+P02008
+   A: helix :: Helix Acquisition Holdings, Inc. || Helix Acquisition Holdings, Inc. (dba MW Industries) :: lenders=[Ares; Audax; BlackRock]
+   B: lsf12 helix :: Lsf12 Helix Parent LLC || LSF12 Helix Parent LLC :: lenders=[Barings; HPS]
+P02009
+   A: hercules :: Hercules Borrower LLC || Hercules Borrower, LLC (dba The Vincit Group) :: lenders=[Antares; Blue Owl; Carlyle]
+   B: hercules blocker :: Hercules Blocker LLC :: lenders=[Antares]
+P02010
+   A: hercules :: Hercules Borrower LLC || Hercules Borrower, LLC (dba The Vincit Group) :: lenders=[Antares; Blue Owl; Carlyle]
+   B: hercules environmental industries :: Hercules Borrower LLC - Environmental Industries :: lenders=[Carlyle]
+P02011
+   A: hercules :: Hercules Borrower LLC || Hercules Borrower, LLC (dba The Vincit Group) :: lenders=[Antares; Blue Owl; Carlyle]
+   B: nes hercules class b member :: NES Hercules Class B Member, LLC :: lenders=[Fs Energy & Power Fund; Fs Specialty Lending Fund]
+P02012
+   A: heritage foodservice :: Heritage Foodservice Investment, LLC :: lenders=[Stepstone Private Credit Fund Llc]
+   B: vesta foodservice :: L.A. Specialty Produce Co., LLC || LA Specialty Produce Co LLC(dba Vesta Foodservice) :: lenders=[Apollo; Barings; Churchill]
+P02013
+   A: hermes germany :: Hermes BidCo Germany GmbH :: lenders=[Carlyle]
+   B: hermes uk :: Hermes UK Ltd :: lenders=[FS KKR]
+P02014
+   A: hernando beach motel :: Hernando Beach Motel Inc.,The Purple Cow House of Pancake Inc. || The Purple Cow House of Pancake Inc :: lenders=[Newtek Business Services Corp.]
+   B: motel :: My Sainath Inc dba Motel 6 :: lenders=[Newtek Business Services Corp.]
+P02015
+   A: hernando beach motel (separate) :: Hernando Beach Motel LLC :: lenders=[Newtek Business Services Corp.]
+   B: motel :: My Sainath Inc dba Motel 6 :: lenders=[Newtek Business Services Corp.]
+P02016
+   A: hertz :: The Hertz Corporation || Hertz Corp. :: lenders=[Benefit Street; Monroe]
+   B: hertz vehicle financing :: Hertz Vehicle Financing III :: lenders=[Oaktree]
+P02017
+   A: hess :: Hess Corp :: lenders=[Blackstone]
+   B: hess midstream operations :: Hess Midstream Operations LP :: lenders=[Blackstone]
+P02018
+   A: hg genesis 8 sumoco :: Hg Genesis 8 Sumoco Limited :: lenders=[Blue Owl; Owl Rock Capital Corp; Owl Rock Technology Finance Corp.]
+   B: sumoco :: SumoCo Limited || Sumoco Limited :: lenders=[Blue Owl; Owl Rock Capital Corp; Owl Rock Technology Finance Corp.]
+P02019
+   A: hg insights :: HG Insights, Inc. || HG Insights, Inc :: lenders=[Bain Capital]
+   B: process insights :: Process Insights Acquisition, Inc. || Process Insights Acquisition, Inc :: lenders=[Antares; Barings]
+P02020
+   A: hg insights :: HG Insights, Inc. || HG Insights, Inc :: lenders=[Bain Capital]
+   B: riverside insights :: Riverside Insights :: lenders=[Andalusian Credit Company, Llc]
+P02021
+   A: hg insights :: HG Insights, Inc. || HG Insights, Inc :: lenders=[Bain Capital]
+   B: summit insights :: Summit Insights Group LLC :: lenders=[Newtek Business Services Corp.]
+P02022
+   A: hg saturn luchaco :: Hg Saturn Luchaco Limited || Hg Saturn LuchaCo Limited :: lenders=[Ares; Owl Rock Capital Corp; Owl Rock Technology Finance Corp.]
+   B: saturn :: Saturn Borrower Inc || Saturn Borrower, Inc. :: lenders=[Antares; Ares; Bain Capital]
+P02023
+   A: hh inspire :: HH-INSPIRE ACQUISITION, INC. || HH-Inspire Acquisition, Inc. :: lenders=[Capital Southwest Corp; Gladstone]
+   B: inspire aesthetics management :: Inspire Aesthetics Management, LLC :: lenders=[Main Street]
+P02024
+   A: hh inspire :: HH-INSPIRE ACQUISITION, INC. || HH-Inspire Acquisition, Inc. :: lenders=[Capital Southwest Corp; Gladstone]
+   B: inspire international :: Inspire International, Inc. || Inspire International, Inc :: lenders=[Golub]
+P02025
+   A: hh masterwork :: HH Masterwork Intermediate, Inc. :: lenders=[Star Mountain Lower Middle-Market Capital Corp]
+   B: masterwork electronics :: Masterwork Electronics, Inc. || Masterwork Electronics :: lenders=[Star Mountain Lower Middle-Market Capital Corp]
+P02026
+   A: hh stella :: HH-Stella, Inc. and Bedrock Parent Holdings, LP :: lenders=[Ares]
+   B: stella chewy s :: Stella & Chewy's LLC || Stella & Chewy's, LLC :: lenders=[SLR; Whitehorse Finance, Inc.]
+P02027
+   A: hh stella :: HH-Stella, Inc. and Bedrock Parent Holdings, LP :: lenders=[Ares]
+   B: stella del mare :: Stella del Mare, LLC :: lenders=[Newtek Business Services Corp.]
+P02028
+   A: hh stella :: HH-Stella, Inc. and Bedrock Parent Holdings, LP :: lenders=[Ares]
+   B: stella on the park :: Stella on the Park :: lenders=[Blackstone]
+P02029
+   A: hhaexchange homecare software solutions :: HHAeXchange Homecare Software Solutions LLC :: lenders=[Apollo]
+   B: homecare software solutions :: Homecare Software Solutions, LLC || Homecare Software Solutions LLC :: lenders=[26North Bdc, Inc.; Blackstone; Sixth Street]
+P02030
+   A: higginbotham :: HIG Operations Holdings, Inc. || HIG Operations Holdings, INC :: lenders=[AB; Antares; Blue Owl]
+   B: higginbotham hig :: Higginbotham HIG Intermediate, Inc. :: lenders=[Apollo]
+P02031
+   A: higginbotham :: HIG Operations Holdings, Inc. || HIG Operations Holdings, INC :: lenders=[AB; Antares; Blue Owl]
+   B: higginbotham insurance agency :: Higginbotham Insurance Agency, Inc. || Higginbotham Insurance Agency Inc :: lenders=[AB; Antares; Apollo]
+P02032
+   A: higginbotham hig :: Higginbotham HIG Intermediate, Inc. :: lenders=[Apollo]
+   B: higginbotham insurance agency :: Higginbotham Insurance Agency, Inc. || Higginbotham Insurance Agency Inc :: lenders=[AB; Antares; Apollo]
+P02033
+   A: high bar brands :: High Bar Brands (Delayed Draw) || High Bar Brands :: lenders=[Churchill]
+   B: high bar brands operating :: High Bar Brands Operating, LLC :: lenders=[Antares; Churchill; Golub]
+P02034
+   A: high definition vehicle insurance :: High Definition Vehicle Insurance, Inc. :: lenders=[Wti Fund X, Inc.]
+   B: high street insurance high street :: High Street Insurance High Street Buyer, Inc. || High Street Insurance High Street Buyer, Inc :: lenders=[Apollo]
+P02035
+   A: high street :: High Street Buyer, Inc. || High Street Buyer, Inc. and High Street Holdco LLC :: lenders=[5C Lending Partners Corp.; Apollo; Ares]
+   B: high street insurance high street :: High Street Insurance High Street Buyer, Inc. || High Street Insurance High Street Buyer, Inc :: lenders=[Apollo]
+P02036
+   A: higher logic :: Higher Logic, LLC :: lenders=[Antares; Sixth Street]
+   B: logic :: Logic Acquisition, Inc. || Logic Acquisition Inc. :: lenders=[BlackRock; Crescent]
+P02037
+   A: highland :: Highland Acquisition, Inc || Highland Acquisition, Inc. :: lenders=[Twin Brook]
+   B: highland all about people :: Highland All About People Holdings, Inc. :: lenders=[Rand Capital Corp]
+P02038
+   A: highland :: Highland Acquisition, Inc || Highland Acquisition, Inc. :: lenders=[Twin Brook]
+   B: north highland :: North Highland Company LLC || North Highland Company :: lenders=[Apollo]
+P02039
+   A: highland :: Highland Acquisition, Inc || Highland Acquisition, Inc. :: lenders=[Twin Brook]
+   B: north highland the north highland :: North Highland The North Highland Company LLC :: lenders=[Apollo]
+P02040
+   A: highland :: Highland Acquisition, Inc || Highland Acquisition, Inc. :: lenders=[Twin Brook]
+   B: the north highland :: The North Highland Co, LLC || The North Highland Co LLC :: lenders=[Blackstone]
+P02041
+   A: highland all about people :: Highland All About People Holdings, Inc. :: lenders=[Rand Capital Corp]
+   B: people :: People Corporation || People 2.0, Inc :: lenders=[Ares; Golub; Stone Point]
+P02042
+   A: highline :: Highline LLC || Highline Investment :: lenders=[Audax; Silver Point]
+   B: highline aftermarket :: Highline Aftermarket Acquisition, LLC, Highline Aftermarket SC Acquisition, Inc. and Highline PPC Blocker LLC || Highline Aftermarket Acquisition, LLC :: lenders=[Antares; Ares; Barings]
+P02043
+   A: highline :: Highline LLC || Highline Investment :: lenders=[Audax; Silver Point]
+   B: sp creh 19 highline :: SP-CREH 19 Highline LLC :: lenders=[Silver Point]
+P02044
+   A: hilb thg :: Hilb Group Thg Acquisition, LLC || Insurance Hilb Group Thg Acquisition, LLC :: lenders=[Apollo]
+   B: the hilb :: The Hilb Group, LLC :: lenders=[Barings; Crescent]
+P02045
+   A: hills distribution :: Hills Distribution, Inc. || Hills Distribution, Inc :: lenders=[PennantPark; Stepstone Private Credit Fund Llc]
+   B: hills distribution hills ft :: Hills Distribution, Inc., Hills Intermediate FT Holdings, LLC and GMP Hills, LP || Hills Distribution, Inc., Hills Intermediate FT Holdings, LLC and GMP Hills, LP. :: lenders=[Ares]
+P02046
+   A: hmg strategy :: HMG Strategy, LLC :: lenders=[Newtek Business Services Corp.]
+   B: phoenix strategy r l :: Phoenix Strategy S.a r.l. :: lenders=[Blackstone]
+P02047
+   A: hmn acquirer :: HMN Acquirer Corp. :: lenders=[Churchill; Fs Specialty Lending Fund; Manulife Private Credit Fund]
+   B: meadowlark acquirer :: Meadowlark Acquirer, LLC || FLSD Meadowlark Acquirer, LLC :: lenders=[PennantPark]
+P02048
+   A: hmn acquirer :: HMN Acquirer Corp. :: lenders=[Churchill; Fs Specialty Lending Fund; Manulife Private Credit Fund]
+   B: sun acquirer :: Sun Acquirer Corp. || Sun Acquirer Corp. and Sun TopCo, LP :: lenders=[Ares; Crescent; New Mountain]
+P02049
+   A: hmn acquirer :: HMN Acquirer Corp. :: lenders=[Churchill; Fs Specialty Lending Fund; Manulife Private Credit Fund]
+   B: sun acquirer first lien drawn :: Sun Acquirer Corp., First lien  - Drawn :: lenders=[New Mountain]
+P02050
+   A: hmn acquirer :: HMN Acquirer Corp. :: lenders=[Churchill; Fs Specialty Lending Fund; Manulife Private Credit Fund]
+   B: touchdown acquirer :: Touchdown Acquirer Inc. || Touchdown Acquirer Inc. (Tencate) :: lenders=[Ares; Blackstone; Churchill]
+P02051
+   A: hobbs and associates :: Hobbs & Associates, LLC || Hobbs & Associates LLC :: lenders=[Audax; BlackRock; Blackstone]
+   B: hobbs associates va :: Hobbs & Associates LLC/VA :: lenders=[Apollo]
+P02052
+   A: holliston asphalt concrete :: Holliston Asphalt & Concrete Inc. :: lenders=[Newtek Business Services Corp.]
+   B: sdc concrete :: Start UP Dreams, Inc dba SDC Concrete :: lenders=[Newtek Business Services Corp.]
+P02053
+   A: holliston asphalt concrete :: Holliston Asphalt & Concrete Inc. :: lenders=[Newtek Business Services Corp.]
+   B: the concrete :: The Concrete Company, LLC and Cabriales Holding LLC :: lenders=[Newtek Business Services Corp.]
+P02054
+   A: holliston asphalt concrete :: Holliston Asphalt & Concrete Inc. :: lenders=[Newtek Business Services Corp.]
+   B: tsr concrete :: TSR Concrete Intermediate, LLC :: lenders=[Twin Brook]
+P02055
+   A: homes 2024 afc1 b1 :: HOMES 2024-AFC1 B1 :: lenders=[Blackstone]
+   B: homes 2024 afc1 trust :: HOMES 2024-AFC1 Trust :: lenders=[FS KKR]
+P02056
+   A: hometown branding :: Hometown Branding LLC :: lenders=[Newtek Business Services Corp.]
+   B: hometown suburban vending :: Hometown Suburban Vending, Inc. :: lenders=[Newtek Business Services Corp.]
+P02057
+   A: hometown food :: Hometown Food Company || Hometown Food :: lenders=[Amg Comvest Senior Lending Fund; Ares; Audax]
+   B: inv financial services hometown food :: NCNA Inv Financial Services Hometown Food Company :: lenders=[Audax]
+P02058
+   A: hometown suburban vending :: Hometown Suburban Vending, Inc. :: lenders=[Newtek Business Services Corp.]
+   B: vending :: 207 Vending LLC :: lenders=[Newtek Business Services Corp.]
+P02059
+   A: homeward opportunities fund trust 2024 rrtl2 :: Homeward Opportunities Fund Trust 2024-RRTL2 :: lenders=[FS KKR]
+   B: origami opportunities fund :: Origami Opportunities Fund III, L.P. :: lenders=[Apollo]
+P02060
+   A: honeyspot investors llp :: Honeyspot Investors LLP and Pace Motor Lines Inc :: lenders=[Newtek Business Services Corp.]
+   B: ts investors :: TS Investors, LLC :: lenders=[Apollo]
+P02061
+   A: hope restored counseling services pllc :: Hope Restored Counseling Services, PLLC :: lenders=[Newtek Business Services Corp.]
+   B: nextstep counseling services :: Nextstep Counseling Services, LLC :: lenders=[Newtek Business Services Corp.]
+P02062
+   A: horizon :: Horizon US Finco LP || Horizon US FinCo, L.P. :: lenders=[Ares; Fidelity]
+   B: horizon aircraft finance :: Horizon Aircraft Finance I :: lenders=[Oaktree]
+P02063
+   A: horizon :: Horizon US Finco LP || Horizon US FinCo, L.P. :: lenders=[Ares; Fidelity]
+   B: horizon cts :: Horizon CTS Buyer LLC || Horizon CTS Buyer, LLC :: lenders=[Blackstone; FS KKR]
+P02064
+   A: horizon :: Horizon US Finco LP || Horizon US FinCo, L.P. :: lenders=[Ares; Fidelity]
+   B: horizon facilities services :: Horizon Facilities Services, Inc. :: lenders=[Gladstone]
+P02065
+   A: horizon :: Horizon US Finco LP || Horizon US FinCo, L.P. :: lenders=[Ares; Fidelity]
+   B: horizon freight :: Horizon Freight Holdings, Inc. :: lenders=[Varagon Capital Corp]
+P02066
+   A: horizon :: Horizon US Finco LP || Horizon US FinCo, L.P. :: lenders=[Ares; Fidelity]
+   B: horizon investments :: Horizon Investments, LLC :: lenders=[Stepstone Private Credit Fund Llc]
+P02067
+   A: horizon :: Horizon US Finco LP || Horizon US FinCo, L.P. :: lenders=[Ares; Fidelity]
+   B: horizon telcom :: Horizon Telcom, Inc. :: lenders=[Bain Capital]
+P02068
+   A: horizon facilities services :: Horizon Facilities Services, Inc. :: lenders=[Gladstone]
+   B: leo facilities :: Leo Facilities (Delayed Draw) || Leo Facilities :: lenders=[Churchill]
+P02069
+   A: horne chiropractic center p a :: Horne Chiropractic Center, P.A || Moore Chiropractic Center, P.A. :: lenders=[Newtek Business Services Corp.]
+   B: howell chiropractic center pllc :: Howell Chiropractic Center, PLLC :: lenders=[Newtek Business Services Corp.]
+P02070
+   A: hotel gaming :: Hotel, Gaming and Leisure Sport Alliance GmbH || Hotel, Gaming, and Leisure QSR Acquisition Co. :: lenders=[Sixth Street]
+   B: msg national properties hotel gaming leisure :: MSG National Properties, Hotel, Gaming, & Leisure :: lenders=[Barings]
+P02071
+   A: hotels restaurants :: Hotels, Restaurants and Leisure Motion Acquisition (Merlin Finco) :: lenders=[BlackRock]
+   B: inv hotels restaurants leisure taymax :: NCNA Inv Hotels, Restaurants & Leisure Taymax Group :: lenders=[Audax]
+P02072
+   A: howden :: Howden Group Holdings Limited || Howden Group Holdings Ltd :: lenders=[Apollo; Blackstone; Blue Owl]
+   B: howden hig finance :: Howden UK Refinance PLC || Howden Group HIG Finance 2 Limited :: lenders=[Apollo; Stone Point]
+P02073
+   A: howden :: Howden Group Holdings Limited || Howden Group Holdings Ltd :: lenders=[Apollo; Blackstone; Blue Owl]
+   B: howden hyperion refinance :: Hyperion Refinance S.a r.l (dba Howden Group) || Howden Group Hyperion Refinance Sarl :: lenders=[Apollo; Ares; Blackstone]
+P02074
+   A: howden hyperion refinance :: Hyperion Refinance S.a r.l (dba Howden Group) || Howden Group Hyperion Refinance Sarl :: lenders=[Apollo; Ares; Blackstone]
+   B: hyperion refinance :: Hyperion Refinance S.a.r.l (dba Howden Group) || Hyperion Refinance S.a.r.l. :: lenders=[Ares; Benefit Street; Blue Owl]
+P02075
+   A: hp phrg :: HP PHRG Borrower, LLC || HP PHRG Borrower LLC :: lenders=[AB; BlackRock; Crescent]
+   B: phrg :: PHRG Intermediate LLC || PHRG Intermediate, LLC :: lenders=[AB; Kennedy Lewis Capital Co; Morgan Stanley]
+P02076
+   A: hsi halo :: HSI Halo Acquisition, Inc. || HSI Halo Acquisition, Inc :: lenders=[Antares; Apollo; Golub]
+   B: hsi halo acquisitions :: HSI Halo Acquisitions, Inc. :: lenders=[BlackRock]
+P02077
+   A: hsl compliance :: HSL Compliance :: lenders=[Barings]
+   B: sargas pharmaceutical adherence compliance intl :: Sargas Pharmaceutical Adherence & Compliance Intl, LLC :: lenders=[Newtek Business Services Corp.]
+P02078
+   A: hsl compliance :: HSL Compliance :: lenders=[Barings]
+   B: star compliance mid l l c :: Star Compliance Mid Co, L L C :: lenders=[Monroe]
+P02079
+   A: ht intermediary :: HT Intermediary III, Inc. :: lenders=[Antares; HPS]
+   B: sbi intermediary :: SBI Intermediary, Inc. :: lenders=[Pgim Private Credit Fund]
+P02080
+   A: ht intermediary :: HT Intermediary III, Inc. :: lenders=[Antares; HPS]
+   B: vb spine intermediary :: VB Spine Intermediary II LLC :: lenders=[Barings]
+P02081
+   A: hudson hospital opco :: Hudson Hospital OpCo, LLC || Hudson Hospital Opco, LLC :: lenders=[BC Partners; Cion Investment Corp]
+   B: ob hospital :: OB Hospital Group, Inc. :: lenders=[New Mountain]
+P02082
+   A: humc :: HUMC Holdco, LLC. :: lenders=[Cion Investment Corp]
+   B: humc opco :: HUMC Opco, LLC :: lenders=[BC Partners]
+P02083
+   A: hunter :: Hunter Holdco 3 Limited :: lenders=[New Mountain]
+   B: hunter communications :: Hunter Communications & Technologies LLC || Hunter Communications & Technologies, LLC :: lenders=[AB; Benefit Street]
+P02084
+   A: hunter :: Hunter Holdco 3 Limited :: lenders=[New Mountain]
+   B: hunter douglas :: Hunter Douglas, Inc. || Hunter Douglas Inc :: lenders=[Benefit Street; BlackRock; Blackstone]
+P02085
+   A: hunter :: Hunter Holdco 3 Limited :: lenders=[New Mountain]
+   B: hunter douglas uk :: Hunter Douglas Holdings UK Limited :: lenders=[Crescent]
+P02086
+   A: hunter :: Hunter Holdco 3 Limited :: lenders=[New Mountain]
+   B: hunter fan :: Hunter Fan Company :: lenders=[OFS]
+P02087
+   A: hunter communications :: Hunter Communications & Technologies LLC || Hunter Communications & Technologies, LLC :: lenders=[AB; Benefit Street]
+   B: hunter uk :: Hunter UK Bidco, Ltd. || Hunter UK Bidco Ltd :: lenders=[Blackstone]
+P02088
+   A: hunter douglas :: Hunter Douglas, Inc. || Hunter Douglas Inc :: lenders=[Benefit Street; BlackRock; Blackstone]
+   B: hunter douglas uk :: Hunter Douglas Holdings UK Limited :: lenders=[Crescent]
+P02089
+   A: hunter douglas uk :: Hunter Douglas Holdings UK Limited :: lenders=[Crescent]
+   B: hunter uk :: Hunter UK Bidco, Ltd. || Hunter UK Bidco Ltd :: lenders=[Blackstone]
+P02090
+   A: hurricane :: Hurricane Group, Inc. || Hurricane Group, Inc.dba Crate Club Group :: lenders=[Newtek Business Services Corp.]
+   B: hurricane beauty :: Hurricane Beauty LLC :: lenders=[Newtek Business Services Corp.]
+P02091
+   A: husky :: Husky Holdings LLC :: lenders=[Apollo; Barings]
+   B: husky injection molding sys :: Husky Injection Molding Systems Ltd. || Husky Injection Molding Sys LTD :: lenders=[Apollo; Ares; BlackRock]
+P02092
+   A: husky :: Husky Holdings LLC :: lenders=[Apollo; Barings]
+   B: husky technologies titan of canada :: Husky Technologies Titan Acquisition Ltd of Canada :: lenders=[Apollo]
+P02093
+   A: husky :: Husky Holdings LLC :: lenders=[Apollo; Barings]
+   B: sk neptune husky finance :: SK Neptune Husky Finance SARL :: lenders=[Benefit Street]
+P02094
+   A: hv watterson :: HV Watterson Holdings, LLC || HV Watterson Holdings LLC :: lenders=[PennantPark; Stellus]
+   B: watterson brands :: Watterson Brands, LLC :: lenders=[Main Street]
+P02095
+   A: hv watterson :: HV Watterson Holdings, LLC || HV Watterson Holdings LLC :: lenders=[PennantPark; Stellus]
+   B: watterson renewalco :: Watterson Renewalco Holdings, LLC :: lenders=[PennantPark; Stellus]
+P02096
+   A: hw lochner :: H.W. Lochner, Inc. || HW Lochner :: lenders=[BC Partners; Cion Investment Corp; Lafayette Square Usa, Inc.]
+   B: hw lochner industrials :: HW Lochner Industrials One || HW Lochner Industrials :: lenders=[BC Partners]
+P02097
+   A: hw lochner :: H.W. Lochner, Inc. || HW Lochner :: lenders=[BC Partners; Cion Investment Corp; Lafayette Square Usa, Inc.]
+   B: hw lochner t l :: H.W. Lochner T/L (Elysium Infrastructure) || HW Lochner T/L Incremental (Elysium Infrastructure) :: lenders=[BC Partners]
+P02098
+   A: hw lochner industrials :: HW Lochner Industrials One || HW Lochner Industrials :: lenders=[BC Partners]
+   B: hw lochner t l :: H.W. Lochner T/L (Elysium Infrastructure) || HW Lochner T/L Incremental (Elysium Infrastructure) :: lenders=[BC Partners]
+P02099
+   A: hwh unlimited :: HWH Unlimited, Inc. :: lenders=[Newtek Business Services Corp.]
+   B: led unlimited :: LED UNLIMITED LLC || LED Unlimited, LLC :: lenders=[Newtek Business Services Corp.]
+P02100
+   A: hwh unlimited :: HWH Unlimited, Inc. :: lenders=[Newtek Business Services Corp.]
+   B: millwork unlimited :: Millwork Unlimited, Incorporated :: lenders=[Newtek Business Services Corp.]
+P02101
+   A: hwh unlimited :: HWH Unlimited, Inc. :: lenders=[Newtek Business Services Corp.]
+   B: radiator fans unlimited :: Radiator Fans Unlimited LLC and Gros Holdings Unlimited Inc || Radiator Fans Unlimited LLC and Gros Holdings Unlimited, Inc :: lenders=[Newtek Business Services Corp.]
+P02102
+   A: hwh unlimited :: HWH Unlimited, Inc. :: lenders=[Newtek Business Services Corp.]
+   B: reservations unlimited :: Reservations Unlimited LLC :: lenders=[Newtek Business Services Corp.]
+P02103
+   A: hwh unlimited :: HWH Unlimited, Inc. :: lenders=[Newtek Business Services Corp.]
+   B: unlimited communication :: Unlimited Communication, Inc. :: lenders=[Newtek Business Services Corp.]
+P02104
+   A: hwh unlimited :: HWH Unlimited, Inc. :: lenders=[Newtek Business Services Corp.]
+   B: unlimited technology :: Unlimited Technology Holdings, LLC || Health Care Technology Unlimited Technology Holdings, LLC :: lenders=[26North Bdc, Inc.; AB; Antares]
+P02105
+   A: hwy 55 of wallace :: Rich's Food Stores LLC dba Hwy 55 of Wallace :: lenders=[Newtek Business Services Corp.]
+   B: k wallace :: K Wallace, LLC dba Fit Learning Columbus :: lenders=[Newtek Business Services Corp.]
+P02106
+   A: hybrid apparel :: HYBRID APPAREL, LLC :: lenders=[Capital Southwest Corp]
+   B: tr apparel :: TR Apparel, LLC || TR Apparel LLC :: lenders=[First Eagle Private Credit Fund]
+P02107
+   A: hybrid promotions :: Hybrid Promotions, LLC || HYBRID PROMOTIONS, LLC :: lenders=[Capital Southwest Corp; Main Street]
+   B: suha promotions :: Suha Promotions LLC dba Fully Promoted || Suha Promotions LLC :: lenders=[Newtek Business Services Corp.]
+P02108
+   A: ibis :: Ibis Intermediate Co. || Ibis Intermediate Co. Investment :: lenders=[Sixth Street]
+   B: ibis blocker :: Ibis US Blocker Co. Investment || Ibis US Blocker Co. :: lenders=[Sixth Street]
+P02109
+   A: icat :: ICAT Intermediate Holdings, LLC || ICAT Intermediate Holdings LLC :: lenders=[Benefit Street; Diameter Credit Co; Lord Abbett Private Credit Fund]
+   B: icat logistics :: ICAT Logistics, Inc. || ICAT Logistics, Inc :: lenders=[Bain Capital]
+P02110
+   A: icon :: Instructure Holdings Inc || Instructure Holdings, Inc. :: lenders=[AB; Antares; Ares]
+   B: icon luxembourg :: ICON LUXEMBOURG SARL :: lenders=[Churchill]
+P02111
+   A: icon :: Instructure Holdings Inc || Instructure Holdings, Inc. :: lenders=[AB; Antares; Ares]
+   B: icon partners :: Icon Partners III, LP :: lenders=[PennantPark]
+P02112
+   A: icon :: Instructure Holdings Inc || Instructure Holdings, Inc. :: lenders=[AB; Antares; Ares]
+   B: icon publishing :: ICON Publishing Ltd :: lenders=[Churchill]
+P02113
+   A: icon publishing :: ICON Publishing Ltd :: lenders=[Churchill]
+   B: morey publishing :: Morey Publishing LLC :: lenders=[Newtek Business Services Corp.]
+P02114
+   A: icon publishing :: ICON Publishing Ltd :: lenders=[Churchill]
+   B: src publishing :: SRC Publishing LLC :: lenders=[Newtek Business Services Corp.]
+P02115
+   A: idc infusion services :: IDC Infusion Services LLC || IDC Infusion Services, Inc. :: lenders=[BC Partners; PennantPark; Portman Ridge Finance Corp]
+   B: infusion services :: Infusion Services, Inc. || Infusion Services, Inc :: lenders=[PennantPark]
+P02116
+   A: idc infusion services :: IDC Infusion Services LLC || IDC Infusion Services, Inc. :: lenders=[BC Partners; PennantPark; Portman Ridge Finance Corp]
+   B: infusion services management :: Infusion Services Management, LLC || Infusion Services Management LLC :: lenders=[Fidelity]
+P02117
+   A: ig intermediateco :: IG IntermediateCo LLC :: lenders=[New Mountain]
+   B: intermediateco :: Intermediateco LLC || IntermediateCo LLC :: lenders=[New Mountain]
+P02118
+   A: ig intermediateco :: IG IntermediateCo LLC :: lenders=[New Mountain]
+   B: nike intermediateco :: Nike IntermediateCo Ltd :: lenders=[Bain Capital]
+P02119
+   A: ig intermediateco :: IG IntermediateCo LLC :: lenders=[New Mountain]
+   B: paper plastic packaging products material acp packaging intermediateco :: Paper & Plastic Packaging Products & Materials ACP Packaging IntermediateCo, LLC || Paper & Plastic Packaging Products & Material ACP Packaging IntermediateCo, LLC :: lenders=[Fidelity]
+P02120
+   A: ig intermediateco :: IG IntermediateCo LLC :: lenders=[New Mountain]
+   B: pyramid bmc intermediateco :: Pyramid-BMC IntermediateCo I, LLC and Pyramid Investors, LLC || Pyramid-BMC IntermediateCo I, LLC  and Pyramid Investors, LLC :: lenders=[Ares]
+P02121
+   A: ig investor :: IG Investor, LLC :: lenders=[Main Street]
+   B: imo investor :: IMO Investor Holdings, Inc. || Intelligent Medical Objects, Inc. :: lenders=[Antares; Blue Owl; Goldman Sachs]
+P02122
+   A: ig investor :: IG Investor, LLC :: lenders=[Main Street]
+   B: investor services :: Investor Group Services LLC :: lenders=[Lord Abbett Private Credit Fund; Lord Abbett Private Credit Fund S]
+P02123
+   A: ig investor :: IG Investor, LLC :: lenders=[Main Street]
+   B: rl investor :: RL Investor Holdings LLC (fka Red Lobster Management, LLC) || Red Lobster Management, LLC :: lenders=[TCW]
+P02124
+   A: ig investor :: IG Investor, LLC :: lenders=[Main Street]
+   B: signature investor :: Signature Investor LLC :: lenders=[Stepstone Private Credit Fund Llc]
+P02125
+   A: im square :: IM Square :: lenders=[Barings]
+   B: juniper square :: Juniper Square, Inc. :: lenders=[AB; Blue Owl; Owl Rock Technology Finance Corp. Ii]
+P02126
+   A: im square :: IM Square :: lenders=[Barings]
+   B: lafayette square mortgage solutions :: Lafayette Square Mortgage Solutions, LLC :: lenders=[Lafayette Square Usa, Inc.]
+P02127
+   A: im square :: IM Square :: lenders=[Barings]
+   B: lincoln square north :: Lincoln Square North :: lenders=[Blackstone]
+P02128
+   A: im square :: IM Square :: lenders=[Barings]
+   B: square german :: Square German BidCo GmbH :: lenders=[Kennedy Lewis Capital Co]
+P02129
+   A: im square :: IM Square :: lenders=[Barings]
+   B: square one step :: Square One Step LLC :: lenders=[Newtek Business Services Corp.]
+P02130
+   A: imagine :: Imagine Acquisitionco, LLC || Imagine Acquisitionco, Inc. :: lenders=[PennantPark; Stone Point]
+   B: imagine 360 :: Imagine 360, LLC || Imagine 360 LLC :: lenders=[Antares; Blackstone; Morgan Stanley]
+P02131
+   A: imagine :: Imagine Acquisitionco, LLC || Imagine Acquisitionco, Inc. :: lenders=[PennantPark; Stone Point]
+   B: imagine by carleen :: Imagine By Carleen, Inc. :: lenders=[Newtek Business Services Corp.]
+P02132
+   A: imagine :: Imagine Acquisitionco, LLC || Imagine Acquisitionco, Inc. :: lenders=[PennantPark; Stone Point]
+   B: imagine learning :: Imagine Learning, LLC || Imagine Learning LLC :: lenders=[Antares; Ares; Blackstone]
+P02133
+   A: imagine :: Imagine Acquisitionco, LLC || Imagine Acquisitionco, Inc. :: lenders=[PennantPark; Stone Point]
+   B: ts imagine :: TS Imagine, Inc. || TS Imagine Intermediate Inc. :: lenders=[Carlyle; Morgan Stanley; Sixth Street]
+P02134
+   A: imagine 360 :: Imagine 360, LLC || Imagine 360 LLC :: lenders=[Antares; Blackstone; Morgan Stanley]
+   B: ts imagine :: TS Imagine, Inc. || TS Imagine Intermediate Inc. :: lenders=[Carlyle; Morgan Stanley; Sixth Street]
+P02135
+   A: imagine by carleen :: Imagine By Carleen, Inc. :: lenders=[Newtek Business Services Corp.]
+   B: ts imagine :: TS Imagine, Inc. || TS Imagine Intermediate Inc. :: lenders=[Carlyle; Morgan Stanley; Sixth Street]
+P02136
+   A: imagine learning :: Imagine Learning, LLC || Imagine Learning LLC :: lenders=[Antares; Ares; Blackstone]
+   B: ts imagine :: TS Imagine, Inc. || TS Imagine Intermediate Inc. :: lenders=[Carlyle; Morgan Stanley; Sixth Street]
+P02137
+   A: imo investor :: IMO Investor Holdings, Inc. || Intelligent Medical Objects, Inc. :: lenders=[Antares; Blue Owl; Goldman Sachs]
+   B: investor services :: Investor Group Services LLC :: lenders=[Lord Abbett Private Credit Fund; Lord Abbett Private Credit Fund S]
+P02138
+   A: imo investor :: IMO Investor Holdings, Inc. || Intelligent Medical Objects, Inc. :: lenders=[Antares; Blue Owl; Goldman Sachs]
+   B: rl investor :: RL Investor Holdings LLC (fka Red Lobster Management, LLC) || Red Lobster Management, LLC :: lenders=[TCW]
+P02139
+   A: imo investor :: IMO Investor Holdings, Inc. || Intelligent Medical Objects, Inc. :: lenders=[Antares; Blue Owl; Goldman Sachs]
+   B: signature investor :: Signature Investor LLC :: lenders=[Stepstone Private Credit Fund Llc]
+P02140
+   A: imo keng :: IMO KENG Acquisition, Inc. :: lenders=[New Mountain]
+   B: keng :: KENG Acquisition, Inc. || KENG Acquisition, Inc. (Engage PEO) :: lenders=[Antares; Churchill; Morgan Stanley]
+P02141
+   A: impact :: Impact Parent Corporation (Impact Environmental Group) || Impact Environmental Group :: lenders=[Churchill]
+   B: impact advisors :: Impact Advisors, LLC || FLSD Impact Advisors, LLC :: lenders=[Churchill; PennantPark; Stepstone Private Credit Fund Llc]
+P02142
+   A: impact :: Impact Parent Corporation (Impact Environmental Group) || Impact Environmental Group :: lenders=[Churchill]
+   B: impact climate technologies :: Impact Climate Technologies LLC :: lenders=[Manulife Private Credit Fund]
+P02143
+   A: impact :: Impact Parent Corporation (Impact Environmental Group) || Impact Environmental Group :: lenders=[Churchill]
+   B: impact home services :: Impact Home Services LLC :: lenders=[Stellus]
+P02144
+   A: impact :: Impact Parent Corporation (Impact Environmental Group) || Impact Environmental Group :: lenders=[Churchill]
+   B: mgt impact :: MGT Impact Holdings, LLC :: lenders=[Stepstone Private Credit Fund Llc]
+P02145
+   A: impact :: Impact Parent Corporation (Impact Environmental Group) || Impact Environmental Group :: lenders=[Churchill]
+   B: sse supply source enterprises impact products the safety zone :: SSE Buyer, Inc., Supply Source Enterprises, Inc., Impact Products LLC, The Safety Zone, LLC and SSE Parent, LP :: lenders=[Ares]
+P02146
+   A: implus footcare :: Implus Footcare, LLC || IMPLUS Footcare, LLC :: lenders=[Ares; Golub; Main Street]
+   B: implus footwear :: IMPLUS Footwear, LLC :: lenders=[Golub]
+P02147
+   A: improving :: Improving Holdco, Inc. || Improving Acquisition LLC :: lenders=[Kayne Anderson; Stepstone Private Credit Fund Llc]
+   B: improving enterprises :: Improving Enterprises :: lenders=[Stepstone Private Credit Fund Llc]
+P02148
+   A: improving :: Improving Holdco, Inc. || Improving Acquisition LLC :: lenders=[Kayne Anderson; Stepstone Private Credit Fund Llc]
+   B: improving enterprises one :: Improving Enterprises One :: lenders=[Stepstone Private Credit Fund Llc]
+P02149
+   A: improving enterprises :: Improving Enterprises :: lenders=[Stepstone Private Credit Fund Llc]
+   B: improving enterprises one :: Improving Enterprises One :: lenders=[Stepstone Private Credit Fund Llc]
+P02150
+   A: income contingent student loans 1 2002 2006 :: Income Contingent Student Loans 1 2002-2006 PLC, ABS || Income Contingent Student Loans 1 2002-2006 PLC :: lenders=[FS KKR]
+   B: income contingent student loans 2 2007 2009 :: Income Contingent Student Loans 2 2007-2009 PLC :: lenders=[FS KKR]
+P02151
+   A: independent alpha generation :: Independent Alpha Generation LLC :: lenders=[Antares]
+   B: independent life :: Independent Life LLC :: lenders=[Newtek Business Services Corp.]
+P02152
+   A: independent life :: Independent Life LLC :: lenders=[Newtek Business Services Corp.]
+   B: independent pet partners :: Independent Pet Partners Intermediate Holdings, LLC || Independent Pet Partners Intermediate Holdings, LLC. :: lenders=[Cion Investment Corp; Main Street]
+P02153
+   A: indigo :: Indigo Buyer, Inc. (dba Inovar Packaging Group) || Indigo Buyer, Inc. :: lenders=[Ares; Benefit Street; Blue Owl]
+   B: mh sub indigo webmd health :: MH Sub I/Indigo/WebMD Health :: lenders=[First Eagle Private Credit Fund]
+P02154
+   A: inductivehealth informatics :: Inductive Health Informatics, LLC || InductiveHealth Informatics, LLC :: lenders=[Fidus Investment Corp]
+   B: informatics :: Informatics Holdings, Inc. (dba Wasp Barcode Technologies) :: lenders=[Fidus Investment Corp]
+P02155
+   A: inductivehealth informatics :: Inductive Health Informatics, LLC || InductiveHealth Informatics, LLC :: lenders=[Fidus Investment Corp]
+   B: inv informatics :: NCNA Inv Informatics Holdings, Inc. (dba Wasp Barcode Technologies) :: lenders=[Fidus Investment Corp]
+P02156
+   A: indy :: Indy US Bidco, LLC :: lenders=[Kennedy Lewis Capital Co]
+   B: nielseniq indy :: NielsenIQ Indy US Holdco LLC :: lenders=[Apollo]
+P02157
+   A: ineos :: Ineos AG :: lenders=[Oaktree]
+   B: ineos composites :: Ineos Composites (Fortis 333 Inc) || INEOS Composites International Holdings LLC :: lenders=[BlackRock; Churchill]
+P02158
+   A: ineos :: Ineos AG :: lenders=[Oaktree]
+   B: ineos enterprises :: INEOS Enterprises Holdings US Finco, LLC || INEOS Enterprises Holdings US Finco LLC :: lenders=[Ares; Goldman Sachs]
+P02159
+   A: ineos :: Ineos AG :: lenders=[Oaktree]
+   B: ineos finance :: Ineos US Finance LLC || INEOS US Finance LLC and INEOS Finance PLC :: lenders=[Ares; Benefit Street; Blue Owl]
+P02160
+   A: ineos :: Ineos AG :: lenders=[Oaktree]
+   B: ineos petrochem :: INEOS US Petrochem LLC || Ineos US Petrochem LLC :: lenders=[Bain Capital; Blue Owl; Churchill]
+P02161
+   A: ineos :: Ineos AG :: lenders=[Oaktree]
+   B: ineos quattro :: Ineos Quattro Holdings UK Limited || INEOS Quattro Holdings UK Ltd :: lenders=[Bain Capital; Crescent; Goldman Sachs]
+P02162
+   A: infinite :: Infinite Bidco, LLC || Infinite Bidco LLC :: lenders=[Antares; Blackstone; Blue Owl]
+   B: infinite athlete :: Tempus Ex Machina, Inc. || Infinite Athlete, Inc. (f/k/a Tempus Ex Machina, Inc.) :: lenders=[TriplePoint]
+P02163
+   A: infinite :: Infinite Bidco, LLC || Infinite Bidco LLC :: lenders=[Antares; Blackstone; Blue Owl]
+   B: infinite commerce :: Infinite Commerce Holdings LLC || Infinite Commerce Holdings LLC (Razor) :: lenders=[BlackRock]
+P02164
+   A: infinite :: Infinite Bidco, LLC || Infinite Bidco LLC :: lenders=[Antares; Blackstone; Blue Owl]
+   B: infinite electronics :: Infinite Electronics || Infinite Electronics (Incremental) :: lenders=[Audax; Churchill]
+P02165
+   A: infinite :: Infinite Bidco, LLC || Infinite Bidco LLC :: lenders=[Antares; Blackstone; Blue Owl]
+   B: virgin infinite :: Virgin Infinite Bidco LLC :: lenders=[Antares]
+P02166
+   A: infinite electronics :: Infinite Electronics || Infinite Electronics (Incremental) :: lenders=[Audax; Churchill]
+   B: qnity electronics :: Qnity Electronics, Inc. || Qnity Electronics Inc :: lenders=[Apollo; Churchill]
+P02167
+   A: infinity home services :: Infinity Home Services Holdco, Inc. || Infinity Home Services HoldCo, Inc., D&S Amalco and IHS Parent Holdings, L.P. :: lenders=[Ares; PennantPark]
+   B: infinity home services d angelo sons construction :: Infinity Home Services Holdco, Inc., D'Angelo & Sons Construction Limited and IHS Parent Holdings, L.P. :: lenders=[Ares]
+P02168
+   A: infinity home services :: Infinity Home Services Holdco, Inc. || Infinity Home Services HoldCo, Inc., D&S Amalco and IHS Parent Holdings, L.P. :: lenders=[Ares; PennantPark]
+   B: infinity home services one :: Infinity Home Services Holdco, Inc. One :: lenders=[PennantPark]
+P02169
+   A: infinity home services :: Infinity Home Services Holdco, Inc. || Infinity Home Services HoldCo, Inc., D&S Amalco and IHS Parent Holdings, L.P. :: lenders=[Ares; PennantPark]
+   B: infinity x1 :: Infinity X1 Holdings, LLC :: lenders=[Main Street]
+P02170
+   A: infinity home services d angelo sons construction :: Infinity Home Services Holdco, Inc., D'Angelo & Sons Construction Limited and IHS Parent Holdings, L.P. :: lenders=[Ares]
+   B: infinity home services one :: Infinity Home Services Holdco, Inc. One :: lenders=[PennantPark]
+P02171
+   A: infinity home services d angelo sons construction :: Infinity Home Services Holdco, Inc., D'Angelo & Sons Construction Limited and IHS Parent Holdings, L.P. :: lenders=[Ares]
+   B: infinity x1 :: Infinity X1 Holdings, LLC :: lenders=[Main Street]
+P02172
+   A: infinity home services one :: Infinity Home Services Holdco, Inc. One :: lenders=[PennantPark]
+   B: infinity x1 :: Infinity X1 Holdings, LLC :: lenders=[Main Street]
+P02173
+   A: infinity x1 :: Infinity X1 Holdings, LLC :: lenders=[Main Street]
+   B: iron infinity sub :: Iron Infinity Buyer Sub, Inc. :: lenders=[Carlyle]
+P02174
+   A: info tech operating :: Info Tech Operating, LLC (dba infotech) :: lenders=[Fidus Investment Corp]
+   B: inv info tech operating :: NCNA Inv Info Tech Operating, LLC (dba infotech) :: lenders=[Fidus Investment Corp]
+P02175
+   A: informatics :: Informatics Holdings, Inc. (dba Wasp Barcode Technologies) :: lenders=[Fidus Investment Corp]
+   B: inv informatics :: NCNA Inv Informatics Holdings, Inc. (dba Wasp Barcode Technologies) :: lenders=[Fidus Investment Corp]
+P02176
+   A: infusion services :: Infusion Services, Inc. || Infusion Services, Inc :: lenders=[PennantPark]
+   B: infusion services management :: Infusion Services Management, LLC || Infusion Services Management LLC :: lenders=[Fidelity]
+P02177
+   A: ingram micro :: Ingram Micro, Inc. || Ingram Micro Inc :: lenders=[Blackstone; Churchill; Goldman Sachs]
+   B: micro :: Micro Holding Corp. || Micro Holdings :: lenders=[Crescent; Palmer Square Capital Bdc Inc.]
+P02178
+   A: inmar :: Inmar, Inc. || Inmar Inc. :: lenders=[Ares; Audax; BC Partners]
+   B: inmar intelligence commercial services supplies :: Inmar Intelligence Commercial Services & Supplies :: lenders=[BC Partners]
+P02179
+   A: inmar :: Inmar, Inc. || Inmar Inc. :: lenders=[Ares; Audax; BC Partners]
+   B: inmar intelligence healthcare :: Inmar Intelligence Healthcare :: lenders=[BC Partners]
+P02180
+   A: inmar intelligence commercial services supplies :: Inmar Intelligence Commercial Services & Supplies :: lenders=[BC Partners]
+   B: k2 intelligence :: K2 Intelligence Holdings, Inc. :: lenders=[Benefit Street]
+P02181
+   A: inmar intelligence healthcare :: Inmar Intelligence Healthcare :: lenders=[BC Partners]
+   B: k2 intelligence :: K2 Intelligence Holdings, Inc. :: lenders=[Benefit Street]
+P02182
+   A: insight :: Insight Borrower Corporation || Insight, LLC :: lenders=[Apollo; Barings; Crescent]
+   B: insight investments :: Insight Investments Holdings, LLC :: lenders=[SLR]
+P02183
+   A: insight :: Insight Borrower Corporation || Insight, LLC :: lenders=[Apollo; Barings; Crescent]
+   B: insight recovery services :: Insight Recovery Services, LLC :: lenders=[Newtek Business Services Corp.]
+P02184
+   A: insight :: Insight Borrower Corporation || Insight, LLC :: lenders=[Apollo; Barings; Crescent]
+   B: insight software :: Insight Software || Insight Software, Inc. :: lenders=[Audax]
+P02185
+   A: insight :: Insight Borrower Corporation || Insight, LLC :: lenders=[Apollo; Barings; Crescent]
+   B: insight technology operation :: Insight Technology Operation LLC :: lenders=[Fidelity]
+P02186
+   A: insight :: Insight Borrower Corporation || Insight, LLC :: lenders=[Apollo; Barings; Crescent]
+   B: insight vision care pc crmod lubbock p c vielm vision eyecare :: Insight Vision Care, PC, CRMOD Lubbock, P.C.,Vielm Vision Eyecare Inc :: lenders=[Newtek Business Services Corp.]
+P02187
+   A: insight :: Insight Borrower Corporation || Insight, LLC :: lenders=[Apollo; Barings; Crescent]
+   B: insight xi aggregator :: Insight XI Aggregator, L.P. :: lenders=[Apollo]
+P02188
+   A: insight xi aggregator :: Insight XI Aggregator, L.P. :: lenders=[Apollo]
+   B: opco aggregator :: OpCo Aggregator, LLC :: lenders=[Stellus]
+P02189
+   A: insight xi aggregator :: Insight XI Aggregator, L.P. :: lenders=[Apollo]
+   B: pg aggregator :: PG Aggregator, LLC :: lenders=[Churchill]
+P02190
+   A: insight xi aggregator :: Insight XI Aggregator, L.P. :: lenders=[Apollo]
+   B: rvgd aggregator :: RVGD Aggregator LP (Revision Skincare) :: lenders=[Churchill]
+P02191
+   A: insightsoftware (separate) :: GS Acquisitionco, Inc. (dba insightsoftware) || GS AcquisitionCo, Inc. (dba Insightsoftware) :: lenders=[Audax; Blue Owl; Goldman Sachs]
+   B: insightsoftware com :: Insightsoftware.Com Inc :: lenders=[FS KKR]
+P02192
+   A: inspired entertainment :: Inspired Entertainment Inc :: lenders=[Silver Point]
+   B: inspired entertainment financing :: Inspired Entertainment Financing PLC :: lenders=[Silver Point]
+P02193
+   A: insurance brokers :: Insurance Brokers :: lenders=[Stepstone Private Credit Fund Llc]
+   B: liberty insurance brokers :: Liberty Company Insurance Brokers LLC :: lenders=[Barings]
+P02194
+   A: insurance brokers :: Insurance Brokers :: lenders=[Stepstone Private Credit Fund Llc]
+   B: the liberty insurance brokers :: The Liberty Company Insurance Brokers, LLC :: lenders=[Blue Owl]
+P02195
+   A: insurance distribution platform payco :: 1251 Insurance Distribution Platform Payco, LP || Insurance Distribution Platform Payco, LP :: lenders=[Carlyle]
+   B: payco :: Bayco Enterprises, Inc. || Payco, LP :: lenders=[Carlyle; Newtek Business Services Corp.]
+P02196
+   A: insurance isc iris specialty :: Insurance ISC IRIS Specialty Acquisition LLC :: lenders=[Apollo]
+   B: iris :: Iris Buyer, LLC || Iris Holding, Inc. :: lenders=[Antares; Bain Capital; Blackstone]
+P02197
+   A: insurance isc iris specialty :: Insurance ISC IRIS Specialty Acquisition LLC :: lenders=[Apollo]
+   B: iris specialty :: Integrated Specialty Coverages, LLC || Iris Specialty Acquisition LLC (dba Integrated Specialty Coverages) :: lenders=[Antares; Blue Owl; Goldman Sachs]
+P02198
+   A: integral delivery ser :: Edgar E. Herrera Garcia, Rocio L. D. Herrera dba Integral Delivery Ser :: lenders=[Newtek Business Services Corp.]
+   B: jnp delivery :: JNP Delivery Inc :: lenders=[Newtek Business Services Corp.]
+P02199
+   A: integrity health :: Integrity Health Purchaser, LLC || FLSD Integrity Health Purchaser, LLC :: lenders=[PennantPark]
+   B: integrity tax :: Hany and Associates LLC dba Integrity Tax Group :: lenders=[Newtek Business Services Corp.]
+P02200
+   A: integrity marketing :: Integrity Marketing Acquisition, LLC || Integrity Marketing Group LLC :: lenders=[Agl Private Credit Income Fund; Amg Comvest Senior Lending Fund; Andalusian Credit Company, Llc]
+   B: integrity marketing diversified financial servicescorp :: Integrity Marketing Acquisition, LLC - Diversified Financial ServicesCorp. :: lenders=[Carlyle]
+P02201
+   A: integrity marketing :: Integrity Marketing Acquisition, LLC || Integrity Marketing Group LLC :: lenders=[Agl Private Credit Income Fund; Amg Comvest Senior Lending Fund; Andalusian Credit Company, Llc]
+   B: integrity tax :: Hany and Associates LLC dba Integrity Tax Group :: lenders=[Newtek Business Services Corp.]
+P02202
+   A: integrity marketing diversified financial servicescorp :: Integrity Marketing Acquisition, LLC - Diversified Financial ServicesCorp. :: lenders=[Carlyle]
+   B: integrity tax :: Hany and Associates LLC dba Integrity Tax Group :: lenders=[Newtek Business Services Corp.]
+P02203
+   A: integrity tax :: Hany and Associates LLC dba Integrity Tax Group :: lenders=[Newtek Business Services Corp.]
+   B: intero integrity services :: Intero Integrity Services Group B.V. :: lenders=[Ares]
+P02204
+   A: integrity tax :: Hany and Associates LLC dba Integrity Tax Group :: lenders=[Newtek Business Services Corp.]
+   B: linestar integrity services :: LineStar Integrity Services LLC :: lenders=[Blue Owl; Owl Rock Capital Corp; Owl Rock Capital Corp Ii]
+P02205
+   A: integrity tax :: Hany and Associates LLC dba Integrity Tax Group :: lenders=[Newtek Business Services Corp.]
+   B: moore integrity engineering :: Moore Integrity Engineering LLC :: lenders=[Newtek Business Services Corp.]
+P02206
+   A: interco :: InterCo LLC || InterCo, LLC :: lenders=[PennantPark]
+   B: pave america interco :: Pave America Interco, LLC :: lenders=[Fidelity]
+P02207
+   A: interco :: InterCo LLC || InterCo, LLC :: lenders=[PennantPark]
+   B: pave america pavement partners interco :: Pave America Pavement Partners Interco, LLC :: lenders=[Apollo]
+P02208
+   A: interco :: InterCo LLC || InterCo, LLC :: lenders=[PennantPark]
+   B: pne interco :: PNE Interco LLC :: lenders=[Monroe]
+P02209
+   A: interco :: InterCo LLC || InterCo, LLC :: lenders=[PennantPark]
+   B: rb interco :: RB Holdings InterCo, LLC || RB Holdings Interco, LLC :: lenders=[Antares; Ares]
+P02210
+   A: interco :: InterCo LLC || InterCo, LLC :: lenders=[PennantPark]
+   B: riser interco :: Insurance Riser Interco, LLC || Insurance Riser Interco LLC :: lenders=[Antares; Ares]
+P02211
+   A: intermedia :: Intermedia Holdings, Inc. || INTERMEDIA HOLDINGS, INC. :: lenders=[Audax; Capital Southwest Corp; Fortress Private Lending Fund]
+   B: intermedia net :: Intermedia Cloud Communications, Inc. (d/b/a Intermedia.net, Inc.) :: lenders=[Whitehorse Finance, Inc.]
+P02212
+   A: intermediateco :: Intermediateco LLC || IntermediateCo LLC :: lenders=[New Mountain]
+   B: nike intermediateco :: Nike IntermediateCo Ltd :: lenders=[Bain Capital]
+P02213
+   A: intermediateco :: Intermediateco LLC || IntermediateCo LLC :: lenders=[New Mountain]
+   B: paper plastic packaging products material acp packaging intermediateco :: Paper & Plastic Packaging Products & Materials ACP Packaging IntermediateCo, LLC || Paper & Plastic Packaging Products & Material ACP Packaging IntermediateCo, LLC :: lenders=[Fidelity]
+P02214
+   A: intermediateco :: Intermediateco LLC || IntermediateCo LLC :: lenders=[New Mountain]
+   B: pyramid bmc intermediateco :: Pyramid-BMC IntermediateCo I, LLC and Pyramid Investors, LLC || Pyramid-BMC IntermediateCo I, LLC  and Pyramid Investors, LLC :: lenders=[Ares]
+P02215
+   A: international cruise excursion gallery :: International Cruise & Excursion Gallery, Inc. || High Tech Industries International Cruise & Excursion Gallery, Inc. :: lenders=[Apollo; Benefit Street]
+   B: international cruise excursions :: International Cruise & Excursions, Inc. || Excursions Buyer, LLC :: lenders=[Benefit Street; Lord Abbett Private Credit Fund; Lord Abbett Private Credit Fund S]
+P02216
+   A: international protection :: International Protection Group, LLC :: lenders=[Newtek Business Services Corp.]
+   B: protection one :: Protection One (aka Prime Security Services) :: lenders=[Churchill]
+P02217
+   A: international senior loan program :: International Senior Loan Program, LLC :: lenders=[Bain Capital]
+   B: vehicles international senior loan program :: Investment Vehicles International Senior Loan Program, LLC :: lenders=[Bain Capital]
+P02218
+   A: intero integrity services :: Intero Integrity Services Group B.V. :: lenders=[Ares]
+   B: linestar integrity services :: LineStar Integrity Services LLC :: lenders=[Blue Owl; Owl Rock Capital Corp; Owl Rock Capital Corp Ii]
+P02219
+   A: inv chemicals :: NCNA Inv Chemicals :: lenders=[Audax]
+   B: inv chemicals plastics rubber :: NCNA Inv Chemicals, Plastics & Rubber :: lenders=[Audax]
+P02220
+   A: inv chemicals :: NCNA Inv Chemicals :: lenders=[Audax]
+   B: oq chemicals :: OQ Chemicals Corp :: lenders=[Blackstone]
+P02221
+   A: inv chemicals :: NCNA Inv Chemicals :: lenders=[Audax]
+   B: vantage specialty chemicals :: Vantage Specialty Chemicals Inc || Vantage Specialty Chemicals :: lenders=[Apollo; Audax; FS KKR]
+P02222
+   A: inv chemicals :: NCNA Inv Chemicals :: lenders=[Audax]
+   B: vantage specialty chemicals vantage specialty chemicals :: Vantage Specialty Chemicals Vantage Specialty Chemicals Holdings, Inc. :: lenders=[Apollo]
+P02223
+   A: inv chemicals plastics rubber :: NCNA Inv Chemicals, Plastics & Rubber :: lenders=[Audax]
+   B: oq chemicals :: OQ Chemicals Corp :: lenders=[Blackstone]
+P02224
+   A: inv health care providers services :: NCNA Inv Health Care Providers & Services :: lenders=[Audax]
+   B: inv healthcare care providers services :: NCNA Inv Healthcare Care Providers & Services :: lenders=[Audax]
+P02225
+   A: inv health care providers services :: NCNA Inv Health Care Providers & Services :: lenders=[Audax]
+   B: inv healthcare care providers services specialized dental :: NCNA Inv Healthcare Care Providers & Services Specialized Dental :: lenders=[Audax]
+P02226
+   A: inv health care providers services :: NCNA Inv Health Care Providers & Services :: lenders=[Audax]
+   B: one gi health care providers services :: One GI LLC Health Care Providers & Services :: lenders=[Goldman Sachs]
+P02227
+   A: inv health care providers services :: NCNA Inv Health Care Providers & Services :: lenders=[Audax]
+   B: ptfl cmp invs first lien debt investments health care providers services rcp nats :: NCNA Ptfl Cmp Invs First Lien Debt Investments Health Care Providers & Services RCP Nats Purchaser, LLC :: lenders=[Jefferies Credit Partners Bdc Inc.]
+P02228
+   A: inv health care providers services :: NCNA Inv Health Care Providers & Services :: lenders=[Audax]
+   B: radiology partners health care providers services :: Radiology Partners Health Care Providers & Services :: lenders=[BC Partners]
+P02229
+   A: inv health care providers services :: NCNA Inv Health Care Providers & Services :: lenders=[Audax]
+   B: unfnd ctmt health care providers services prime providers :: NCNA Unfnd Ctmt Health Care Providers & Services Prime Providers Holdings, LLC :: lenders=[Cifc Direct Lending Evergreen Fund]
+P02230
+   A: inv healthcare care providers services :: NCNA Inv Healthcare Care Providers & Services :: lenders=[Audax]
+   B: inv healthcare care providers services specialized dental :: NCNA Inv Healthcare Care Providers & Services Specialized Dental :: lenders=[Audax]
+P02231
+   A: inv healthcare care providers services :: NCNA Inv Healthcare Care Providers & Services :: lenders=[Audax]
+   B: one gi health care providers services :: One GI LLC Health Care Providers & Services :: lenders=[Goldman Sachs]
+P02232
+   A: inv healthcare care providers services :: NCNA Inv Healthcare Care Providers & Services :: lenders=[Audax]
+   B: radiology partners health care providers services :: Radiology Partners Health Care Providers & Services :: lenders=[BC Partners]
+P02233
+   A: inv healthcare care providers services :: NCNA Inv Healthcare Care Providers & Services :: lenders=[Audax]
+   B: unfnd ctmt health care providers services prime providers :: NCNA Unfnd Ctmt Health Care Providers & Services Prime Providers Holdings, LLC :: lenders=[Cifc Direct Lending Evergreen Fund]
+P02234
+   A: inv healthcare care providers services specialized dental :: NCNA Inv Healthcare Care Providers & Services Specialized Dental :: lenders=[Audax]
+   B: specialized dental :: Specialized Dental Holdings II, LLC || Specialized Dental :: lenders=[Antares; Audax]
+P02235
+   A: inv hotels restaurants leisure taymax :: NCNA Inv Hotels, Restaurants & Leisure Taymax Group :: lenders=[Audax]
+   B: taymax :: Taymax Group Acquisition, LLC || Taymax Group, L.P. :: lenders=[Antares; Audax; Varagon Capital Corp]
+P02236
+   A: inv kg lawn care :: NCNA Inv KG Lawn Care, Inc. (dba King Green) :: lenders=[Fidus Investment Corp]
+   B: kg lawn care :: KG Lawn Care, Inc. (dba King Green) :: lenders=[Fidus Investment Corp]
+P02237
+   A: inv kg lawn care :: NCNA Inv KG Lawn Care, Inc. (dba King Green) :: lenders=[Fidus Investment Corp]
+   B: lawn care :: Lawn Care Holdings Purchaser, Inc :: lenders=[Twin Brook]
+P02238
+   A: invest sports :: Invest Sports Holdings Ltd. :: lenders=[Apollo]
+   B: sports invest :: Sports Invest Holdings Ltd. :: lenders=[Apollo]
+P02239
+   A: investor services :: Investor Group Services LLC :: lenders=[Lord Abbett Private Credit Fund; Lord Abbett Private Credit Fund S]
+   B: rl investor :: RL Investor Holdings LLC (fka Red Lobster Management, LLC) || Red Lobster Management, LLC :: lenders=[TCW]
+P02240
+   A: ipc pain :: IPC Pain Acquisition, LLC :: lenders=[Stepstone Private Credit Fund Llc; Twin Brook]
+   B: ipc pain acquistion :: IPC Pain Acquistion, LLC :: lenders=[Twin Brook]
+P02241
+   A: ipc pain acquistion :: IPC Pain Acquistion, LLC :: lenders=[Twin Brook]
+   B: ivc acquistion :: IVC Acquistion, Ltd. :: lenders=[Palmer Square Capital Bdc Inc.]
+P02242
+   A: ipc pain acquistion :: IPC Pain Acquistion, LLC :: lenders=[Twin Brook]
+   B: lhs acquistion :: LHS Acquistion, LLC (Summit Hill Foods) :: lenders=[Churchill]
+P02243
+   A: ips cp iris :: IPS/CP Iris Holdco :: lenders=[OHA]
+   B: iris :: Iris Buyer, LLC || Iris Holding, Inc. :: lenders=[Antares; Bain Capital; Blackstone]
+P02244
+   A: iris :: Iris Buyer, LLC || Iris Holding, Inc. :: lenders=[Antares; Bain Capital; Blackstone]
+   B: iris automation :: Iris Automation, Inc. :: lenders=[TriplePoint]
+P02245
+   A: iris :: Iris Buyer, LLC || Iris Holding, Inc. :: lenders=[Antares; Bain Capital; Blackstone]
+   B: iris capital :: Iris Capital Holdings Pty Ltd :: lenders=[HPS]
+P02246
+   A: iris :: Iris Buyer, LLC || Iris Holding, Inc. :: lenders=[Antares; Bain Capital; Blackstone]
+   B: iris specialty :: Integrated Specialty Coverages, LLC || Iris Specialty Acquisition LLC (dba Integrated Specialty Coverages) :: lenders=[Antares; Blue Owl; Goldman Sachs]
+P02247
+   A: iris :: Iris Buyer, LLC || Iris Holding, Inc. :: lenders=[Antares; Bain Capital; Blackstone]
+   B: iris specialty acquisiton :: Iris Specialty Acquisiton, LLC :: lenders=[Morgan Stanley]
+P02248
+   A: iris :: Iris Buyer, LLC || Iris Holding, Inc. :: lenders=[Antares; Bain Capital; Blackstone]
+   B: iris tinc :: Iris Holdings TInc :: lenders=[Bain Capital]
+P02249
+   A: iris automation :: Iris Automation, Inc. :: lenders=[TriplePoint]
+   B: surety automation :: Exclusive Automation, LLC dba Surety Automation :: lenders=[Newtek Business Services Corp.]
+P02250
+   A: iris automation :: Iris Automation, Inc. :: lenders=[TriplePoint]
+   B: thoughtful automation :: Thoughtful Automation Inc. :: lenders=[TriplePoint]
+P02251
+   A: iris automation :: Iris Automation, Inc. :: lenders=[TriplePoint]
+   B: tquila automation :: Tquila Automation, Inc :: lenders=[Eagle Point Trinity Senior Secured Lending Co]
+P02252
+   A: iris specialty :: Integrated Specialty Coverages, LLC || Iris Specialty Acquisition LLC (dba Integrated Specialty Coverages) :: lenders=[Antares; Blue Owl; Goldman Sachs]
+   B: iris specialty acquisiton :: Iris Specialty Acquisiton, LLC :: lenders=[Morgan Stanley]
+P02253
+   A: iron mountain :: Iron Mountain Inc :: lenders=[Blackstone; Crescent]
+   B: iron mountain information management :: Iron Mountain Information Management, LLC || Iron Mountain Information Management LLC :: lenders=[Ares; Blackstone]
+P02254
+   A: irp precision refrigeration air conditioning :: IRP Precision Refrigeration & Air Conditioning LLC :: lenders=[Apollo]
+   B: precision refrigeration air conditioning :: Precision Refrigeration & Air Conditioning LLC :: lenders=[Apollo]
+P02255
+   A: island :: Island Bidco AB :: lenders=[Golub]
+   B: island energy services :: Island Energy Services, LLC :: lenders=[Redwood Enhanced Income Corp.; Whitehorse Finance, Inc.]
+P02256
+   A: island :: Island Bidco AB :: lenders=[Golub]
+   B: island eye :: Sherae A Thompson dba Island Eye :: lenders=[Newtek Business Services Corp.]
+P02257
+   A: island :: Island Bidco AB :: lenders=[Golub]
+   B: island kaii :: Island Kaii & Company dba Island Kaii :: lenders=[Newtek Business Services Corp.]
+P02258
+   A: island :: Island Bidco AB :: lenders=[Golub]
+   B: island life graphics :: Island Life Graphics Inc dba FASTSIGNS :: lenders=[Newtek Business Services Corp.]
+P02259
+   A: island :: Island Bidco AB :: lenders=[Golub]
+   B: island pump :: Island Pump and Tank, LLC || ISLAND PUMP AND TANK, LLC :: lenders=[Capital Southwest Corp; Main Street]
+P02260
+   A: island :: Island Bidco AB :: lenders=[Golub]
+   B: island refrigeration ac :: Island Refrigeration & AC Inc :: lenders=[Newtek Business Services Corp.]
+P02261
+   A: island :: Island Bidco AB :: lenders=[Golub]
+   B: vacation link of florida island vacation :: Vacation Link of Florida, Inc., Island Vacation and Cruises, Inc :: lenders=[Newtek Business Services Corp.]
+P02262
+   A: island medical management :: Island Medical Management Holdings, LLC || Island Medical Management Holdings, LLC. :: lenders=[Bain Capital; Cion Investment Corp]
+   B: rhode island tennis management :: Rhode Island Tennis Management LLC :: lenders=[Newtek Business Services Corp.]
+P02263
+   A: isto :: Isto Group, Inc. :: lenders=[Golub]
+   B: isto technologies :: ISTO Technologies II, LLC :: lenders=[Barings]
+P02264
+   A: itp aero propulsion bc newco :: Propulsion BC Newco LLC || ITP Aero Propulsion BC Newco LLC :: lenders=[Apollo]
+   B: propulsion :: Propulsion (BC) Finco S.a.r.l. || Propulsion Acquisition, LLC :: lenders=[FS KKR; Goldman Sachs; TCW]
+P02265
+   A: itp aero propulsion bc newco :: Propulsion BC Newco LLC || ITP Aero Propulsion BC Newco LLC :: lenders=[Apollo]
+   B: propulsion newco :: Propulsion (BC) Newco LLC || Propulsion Newco LLC :: lenders=[Ares; Golub]
+P02266
+   A: itp live production :: ITP Live Production Group :: lenders=[Great Elm Capital Corp.]
+   B: jjb production :: JJB Production LLC :: lenders=[Newtek Business Services Corp.]
+P02267
+   A: ivanti software :: Ivanti Software, Inc. || Ivanti Software Inc :: lenders=[Audax; BC Partners; Barings]
+   B: ivanti software newco :: Ivanti Software, Inc. - NewCo :: lenders=[BC Partners]
+P02268
+   A: ivanti software :: Ivanti Software, Inc. || Ivanti Software Inc :: lenders=[Audax; BC Partners; Barings]
+   B: ivanti software newco software :: Ivanti Software, Inc. - NewCo Software :: lenders=[BC Partners]
+P02269
+   A: ivanti software newco :: Ivanti Software, Inc. - NewCo :: lenders=[BC Partners]
+   B: ivanti software newco software :: Ivanti Software, Inc. - NewCo Software :: lenders=[BC Partners]
+P02270
+   A: ivc acquistion :: IVC Acquistion, Ltd. :: lenders=[Palmer Square Capital Bdc Inc.]
+   B: lhs acquistion :: LHS Acquistion, LLC (Summit Hill Foods) :: lenders=[Churchill]
+P02271
+   A: ivc acquistion :: IVC Acquistion, Ltd. :: lenders=[Palmer Square Capital Bdc Inc.]
+   B: ls opco acquistion :: LS Group OpCo Acquistion LLC :: lenders=[Overland Advantage]
+P02272
+   A: ivc acquistion :: IVC Acquistion, Ltd. :: lenders=[Palmer Square Capital Bdc Inc.]
+   B: primeflight acquistion :: PrimeFlight Acquistion, LLC :: lenders=[Apollo]
+P02273
+   A: ivy hill middle market credit fund :: Ivy Hill Middle Market Credit Fund, Ltd :: lenders=[New Mountain]
+   B: ivy hill middle market credit fund xii :: Ivy Hill Middle Market Credit Fund XII Ltd :: lenders=[Stone Point]
+P02274
+   A: ivy hill middle market credit fund :: Ivy Hill Middle Market Credit Fund, Ltd :: lenders=[New Mountain]
+   B: middle market credit fund :: Middle Market Credit Fund, LLC :: lenders=[Carlyle]
+P02275
+   A: ivy hill middle market credit fund xii :: Ivy Hill Middle Market Credit Fund XII Ltd :: lenders=[Stone Point]
+   B: middle market credit fund :: Middle Market Credit Fund, LLC :: lenders=[Carlyle]
+P02276
+   A: j k ingredients :: J&K Ingredients, LLC :: lenders=[Benefit Street; Kayne Anderson]
+   B: penta fine ingredients :: Penta Fine Ingredients, Inc. :: lenders=[Fidelity]
+P02277
+   A: j k ingredients :: J&K Ingredients, LLC :: lenders=[Benefit Street; Kayne Anderson]
+   B: s w ingredients l l c :: S W Ingredients Holdings, L L C :: lenders=[Monroe]
+P02278
+   A: j k ingredients :: J&K Ingredients, LLC :: lenders=[Benefit Street; Kayne Anderson]
+   B: specialty ingredients :: Specialty Ingredients, LLC :: lenders=[HPS]
+P02279
+   A: j michelle s :: J Michelle's LLC :: lenders=[Newtek Business Services Corp.]
+   B: michelle rianne turney :: Michelle Rianne Turney dba The Collective Salon Suites :: lenders=[Newtek Business Services Corp.]
+P02280
+   A: j r wholesale tires auto center :: J R Wholesale Tires & Auto Center, LLC :: lenders=[Newtek Business Services Corp.]
+   B: mr wholesale :: Mr.Wholesale Inc :: lenders=[Newtek Business Services Corp.]
+P02281
+   A: j r wholesale tires auto center :: J R Wholesale Tires & Auto Center, LLC :: lenders=[Newtek Business Services Corp.]
+   B: wholesale lbm lbm :: Wholesale US LBM LBM Acquisition, LLC :: lenders=[Apollo]
+P02282
+   A: j r wholesale tires auto center :: J R Wholesale Tires & Auto Center, LLC :: lenders=[Newtek Business Services Corp.]
+   B: wholesale pt :: Wholesale PT Intermediate Holdings III, LLC :: lenders=[Jefferies Credit Partners Bdc Inc.]
+P02283
+   A: j rocket fizz general partnership :: J & J Rocket Fizz General Partnership :: lenders=[Newtek Business Services Corp.]
+   B: rocket :: Recochem, Inc || Rocket Bidco, Inc. (dba Recochem) :: lenders=[Antares; Ares; Blackstone]
+P02284
+   A: jagex janus :: Jagex Janus Bidco Limited :: lenders=[Apollo]
+   B: janus :: Janus Bidco Limited :: lenders=[Oaktree]
+P02285
+   A: jane street :: Jane Street Group, LLC || Jane Street First Lien Senior Secured Loan :: lenders=[AB; Apollo; Bain Capital]
+   B: jane street jsg finance :: Jane Street Group / JSG Finance Inc :: lenders=[Crescent]
+P02286
+   A: janus :: Janus Bidco Limited :: lenders=[Oaktree]
+   B: janus henderson :: Janus Henderson (Jupiter Borrower Inc) :: lenders=[Crescent]
+P02287
+   A: jason watt pictures :: Jason Watt Pictures, LLC || Jason Watt Pictures, LLC. :: lenders=[Newtek Business Services Corp.]
+   B: watt :: Watt Holdco Limited || Watt Acquisition, LLC :: lenders=[Ares; Star Mountain Lower Middle-Market Capital Corp]
+P02288
+   A: jazz :: Jazz Acquisition, Inc. || Jazz Acquisition Inc :: lenders=[Carlyle; Oaktree]
+   B: jazz pharmaceuticals :: Jazz Pharmaceuticals (AKA  FINANCING LUX SARL) || Jazz Pharmaceuticals plc :: lenders=[Blackstone; Churchill; Kayne Anderson]
+P02289
+   A: jazz :: Jazz Acquisition, Inc. || Jazz Acquisition Inc :: lenders=[Carlyle; Oaktree]
+   B: jazz securities dac :: Jazz Securities, DAC :: lenders=[Benefit Street]
+P02290
+   A: jazz securities dac :: Jazz Securities, DAC :: lenders=[Benefit Street]
+   B: safe securities :: Safe Securities Inc. :: lenders=[Venture Lending & Leasing Ix, Inc.; Venture Lending & Leasing Viii, Inc.; Wti Fund X, Inc.]
+P02291
+   A: jcf kestrel uk :: JCF Kestrel UK Bidco LTD || JJCF Kestrel UK Bidco LTD :: lenders=[Pgim Private Credit Fund]
+   B: kestrel :: Kestrel Acquisition, LLC || Kestrel Acquisition LLC :: lenders=[Kennedy Lewis Capital Co; Palmer Square Capital Bdc Inc.]
+P02292
+   A: jd power autodata project boost :: JD Power / Autodata Project Boost Purchaser, LLC :: lenders=[Apollo]
+   B: jd power project boost :: JD Power Project Boost Purchaser, LLC || JD Power / Project Boost Purchaser, LLC :: lenders=[Apollo]
+P02293
+   A: jdm2 water station :: JDM2 Water Station LLC :: lenders=[Newtek Business Services Corp.]
+   B: water station :: Water Station Holdings LLC :: lenders=[Newtek Business Services Corp.]
+P02294
+   A: jefferies finance :: Jefferies Finance LLC :: lenders=[Ares; Crescent; Goldman Sachs]
+   B: jefferies financial :: Jefferies Financial Group Inc. :: lenders=[Blackstone]
+P02295
+   A: jensen jewelers of idaho :: Jensen Jewelers of Idaho, LLC :: lenders=[Main Street]
+   B: the jewelers :: The Jewelers Inc. dba The Jewelers of Las Vegas :: lenders=[Newtek Business Services Corp.]
+P02296
+   A: jersey shore marina boat sales :: Jersey Shore Marina & Boat Sales, Inc. :: lenders=[Newtek Business Services Corp.]
+   B: marina :: Marina Acquisition, Inc. :: lenders=[Antares]
+P02297
+   A: jesse studio mezz :: Jesse Studio Mezz, LLC :: lenders=[Monroe]
+   B: mezz :: 1375 Mezz LLC :: lenders=[Bain Capital]
+P02298
+   A: jesus and son s landscape contractors :: Jesus and Son's Landscape Contractors, LLC :: lenders=[Newtek Business Services Corp.]
+   B: mvt contractors :: MVT Contractors LLC :: lenders=[Newtek Business Services Corp.]
+P02299
+   A: jet equipment tools :: Jet Equipment & Tools Ltd. :: lenders=[Golub]
+   B: surewerx jet equipment tools :: Surewerx Purchaser III, Inc. & Jet Equipment & Tools Ltd. || Surewerx Purchaser III, Inc. Jet Equipment Tools Ltd. :: lenders=[Golub]
+P02300
+   A: jet equipment tools :: Jet Equipment & Tools Ltd. :: lenders=[Golub]
+   B: surewerx jet equipment tools one stop :: Surewerx Purchaser III, Inc. & Jet Equipment & Tools Ltd, One Stop :: lenders=[Golub]
+P02301
+   A: jfl tiger :: JFL-Tiger Acquisition Co Inc :: lenders=[Great Elm Capital Corp.]
+   B: tiger :: Tiger 21, LLC || Tiger Acquisition, LLC :: lenders=[Ares; Barings; Blackstone]
+P02302
+   A: jjb production :: JJB Production LLC :: lenders=[Newtek Business Services Corp.]
+   B: moonlight multi media production :: Moonlight Multi Media Production, Inc. :: lenders=[Newtek Business Services Corp.]
+P02303
+   A: jjb production :: JJB Production LLC :: lenders=[Newtek Business Services Corp.]
+   B: peak exploration production :: Peak Exploration & Production, LLC :: lenders=[Fs Energy & Power Fund]
+P02304
+   A: jjb production :: JJB Production LLC :: lenders=[Newtek Business Services Corp.]
+   B: permian production :: Permian Production Holdings, LLC :: lenders=[Fs Energy & Power Fund; Fs Specialty Lending Fund]
+P02305
+   A: jjb production :: JJB Production LLC :: lenders=[Newtek Business Services Corp.]
+   B: production resource :: Production Resource Group, L.L.C. and PRG III, LLC || Production Resource Group LLC :: lenders=[Ares; FS KKR]
+P02306
+   A: jjd vending :: JJD Vending LLC :: lenders=[Newtek Business Services Corp.]
+   B: vending :: 207 Vending LLC :: lenders=[Newtek Business Services Corp.]
+P02307
+   A: jnp delivery :: JNP Delivery Inc :: lenders=[Newtek Business Services Corp.]
+   B: kindeva drug delivery :: Kindeva Drug Delivery L.P. :: lenders=[Apollo]
+P02308
+   A: joe s auto repair :: Joe's Auto Repair :: lenders=[Newtek Business Services Corp.]
+   B: michael risoldi s auto repair :: Michael Risoldi's Auto Repair Inc. :: lenders=[Newtek Business Services Corp.]
+P02309
+   A: johnson :: Johnson & Johnson :: lenders=[Blackstone]
+   B: johnson downie opco :: Johnson Downie Opco, LLC :: lenders=[Main Street]
+P02310
+   A: johnson :: Johnson & Johnson :: lenders=[Blackstone]
+   B: johnson oral surgery :: Iredell Oral & Facial Surgery, P.C. dba Johnson Oral Surgery :: lenders=[Newtek Business Services Corp.]
+P02311
+   A: johnson :: Johnson & Johnson :: lenders=[Blackstone]
+   B: johnson racing suspension :: Johnson Racing Suspension :: lenders=[Newtek Business Services Corp.]
+P02312
+   A: johnson :: Johnson & Johnson :: lenders=[Blackstone]
+   B: lt johnson dds pllc :: LT Johnson DDS PLLC dba Brueggen Dental Implant Center :: lenders=[Newtek Business Services Corp.]
+P02313
+   A: johnson :: Johnson & Johnson :: lenders=[Blackstone]
+   B: r johnson craftsmanship :: R. JOHNSON CRAFTSMANSHIP :: lenders=[Newtek Business Services Corp.]
+P02314
+   A: jokr :: JOKR S.a.r.l. :: lenders=[TriplePoint]
+   B: jokr r l :: JOKR S.a r.l. :: lenders=[TriplePoint]
+P02315
+   A: jonas collections :: Jonas Collections and Recovery, Inc. :: lenders=[Sixth Street]
+   B: necb collections :: NECB Collections, LLC :: lenders=[Monroe]
+P02316
+   A: jonathan :: Jonathan Acquisition Company || Jonathan Acquisition Company Investment :: lenders=[Apollo; Bain Capital; Morgan Stanley]
+   B: jonathan d pratt :: Jon Pratt Carpentry || Jonathan D. Pratt dba Jon Pratt Carpentry :: lenders=[Newtek Business Services Corp.]
+P02317
+   A: jonathan :: Jonathan Acquisition Company || Jonathan Acquisition Company Investment :: lenders=[Apollo; Bain Capital; Morgan Stanley]
+   B: jonathan e nichols :: Jonathan E Nichols and Nichols Fire and Security LLC :: lenders=[Newtek Business Services Corp.]
+P02318
+   A: jones frank jf :: Jones & Frank JF Acquisition, LLC :: lenders=[Apollo]
+   B: jones jf :: Jones JF Acquisition, LLC :: lenders=[Apollo]
+P02319
+   A: jordan s liquor :: Marvic Enterprises Inc dba Jordan's Liquor :: lenders=[Newtek Business Services Corp.]
+   B: liquor :: AB Liquor LLC :: lenders=[Newtek Business Services Corp.]
+P02320
+   A: joyce outdoor advertising chicago :: Joyce Outdoor Advertising Chicago LLC :: lenders=[Newtek Business Services Corp.]
+   B: joyce outdoor advertising nj :: Joyce Outdoor Advertising NJ LLC and Joyce Outdoor Advertising LLC :: lenders=[Newtek Business Services Corp.]
+P02321
+   A: joyce outdoor advertising chicago :: Joyce Outdoor Advertising Chicago LLC :: lenders=[Newtek Business Services Corp.]
+   B: ra outdoor :: RA Outdoors LLC || RA Outdoors, LLC :: lenders=[Barings; Cion Investment Corp; Main Street]
+P02322
+   A: joyce outdoor advertising nj :: Joyce Outdoor Advertising NJ LLC and Joyce Outdoor Advertising LLC :: lenders=[Newtek Business Services Corp.]
+   B: ra outdoor :: RA Outdoors LLC || RA Outdoors, LLC :: lenders=[Barings; Cion Investment Corp; Main Street]
+P02323
+   A: jump :: Jump Jump LLC :: lenders=[Newtek Business Services Corp.]
+   B: jump auto :: Jump Auto Holdings LLC :: lenders=[Kennedy Lewis Capital Co]
+P02324
+   A: jump :: Jump Jump LLC :: lenders=[Newtek Business Services Corp.]
+   B: jump financial :: Jump Financial, LLC || Jump Financial LLC :: lenders=[Benefit Street; Blackstone; Crescent]
+P02325
+   A: june :: June Purchaser LLC || June Purchaser, LLC :: lenders=[Blackstone; HPS]
+   B: peter thomas roth labs june jacobs labs :: Peter Thomas Roth Labs LLC, & June Jacobs Labs, LLC :: lenders=[Newtek Business Services Corp.]
+P02326
+   A: juniper landscaping :: Juniper Landscaping Holdings LLC :: lenders=[Twin Brook; Whitehorse Finance, Inc.]
+   B: sr landscaping :: SR Landscaping, LLC || SR Landscaping LLC :: lenders=[First Eagle Private Credit Fund]
+P02327
+   A: jupiter :: Jupiter Bidco Limited || Bidco Jupiter, Ltd. :: lenders=[AB; Apollo; BlackRock]
+   B: jupiter refuel :: Jupiter Refuel US Buyer, Inc. (dba 4Refuel) :: lenders=[Goldman Sachs]
+P02328
+   A: jupiter :: Jupiter Bidco Limited || Bidco Jupiter, Ltd. :: lenders=[AB; Apollo; BlackRock]
+   B: jupiter refuel canada :: Jupiter Refuel Canada Buyer Inc. (dba 4Refuel) || Jupiter Refuel Canada Buyer, Inc. :: lenders=[Fortress Private Lending Fund; Goldman Sachs]
+P02329
+   A: jupiter refuel :: Jupiter Refuel US Buyer, Inc. (dba 4Refuel) :: lenders=[Goldman Sachs]
+   B: jupiter refuel canada :: Jupiter Refuel Canada Buyer Inc. (dba 4Refuel) || Jupiter Refuel Canada Buyer, Inc. :: lenders=[Fortress Private Lending Fund; Goldman Sachs]
+P02330
+   A: juvo mobile :: Juvo Mobile, Inc. :: lenders=[Venture Lending & Leasing Ix, Inc.; Wti Fund X, Inc.; Wti Fund Xi, Inc.]
+   B: mobile rn :: Mobile RN Holdings LLC || Mobile RN Holdings LLC d/b/a Mobile IV Nurses :: lenders=[Rand Capital Corp]
+P02331
+   A: juvo mobile :: Juvo Mobile, Inc. :: lenders=[Venture Lending & Leasing Ix, Inc.; Wti Fund X, Inc.; Wti Fund Xi, Inc.]
+   B: t mobile :: T-Mobile USA, Inc. :: lenders=[HPS]
+P02332
+   A: jw aluminum :: JW Aluminum Co :: lenders=[FS KKR]
+   B: suncoast aluminum furniture :: Suncoast Aluminum Furniture, Inc. :: lenders=[Newtek Business Services Corp.]
+P02333
+   A: k2 intelligence :: K2 Intelligence Holdings, Inc. :: lenders=[Benefit Street]
+   B: lighthouse intelligence :: Lighthouse Intelligence, Ltd. || Lighthouse Intelligence, Ltd :: lenders=[Benefit Street]
+P02334
+   A: k2 intelligence :: K2 Intelligence Holdings, Inc. :: lenders=[Benefit Street]
+   B: onasset intelligence :: OnAsset Intelligence, Inc. :: lenders=[Main Street]
+P02335
+   A: k2 towers :: K2 Towers III, LLC || K2 Towers II, LLC :: lenders=[Goldman Sachs; Silver Capital Holdings Llc]
+   B: octagon towers :: Octagon Towers LLC :: lenders=[Goldman Sachs; Silver Capital Holdings Llc]
+P02336
+   A: k2 towers :: K2 Towers III, LLC || K2 Towers II, LLC :: lenders=[Goldman Sachs; Silver Capital Holdings Llc]
+   B: peppertree towers :: Peppertree Towers LLC || Peppertree Towers, LLC :: lenders=[Goldman Sachs; Silver Capital Holdings Llc]
+P02337
+   A: k2 towers :: K2 Towers III, LLC || K2 Towers II, LLC :: lenders=[Goldman Sachs; Silver Capital Holdings Llc]
+   B: skyway towers :: Skyway Towers Intermediate LLC :: lenders=[Goldman Sachs]
+P02338
+   A: k2 towers :: K2 Towers III, LLC || K2 Towers II, LLC :: lenders=[Goldman Sachs; Silver Capital Holdings Llc]
+   B: tarpon towers :: Tarpon Towers II LLC || Tarpon Towers II, LLC :: lenders=[Goldman Sachs]
+P02339
+   A: kaman :: Kaman Corporation || Kaman Corp :: lenders=[Apollo; Ares; Benefit Street]
+   B: kaman distribution :: Kaman Distribution Corp. :: lenders=[Benefit Street]
+P02340
+   A: kaman :: Kaman Corporation || Kaman Corp :: lenders=[Apollo; Ares; Benefit Street]
+   B: kaman ovation :: Kaman Ovation Parent Inc :: lenders=[Apollo]
+P02341
+   A: kaman :: Kaman Corporation || Kaman Corp :: lenders=[Apollo; Ares; Benefit Street]
+   B: kaman space :: Karman Space Inc || Kaman Space Inc :: lenders=[FS KKR]
+P02342
+   A: kaman ovation :: Kaman Ovation Parent Inc :: lenders=[Apollo]
+   B: ovation :: Ovation Holdings, Inc || Ovation Holdings, Inc. :: lenders=[Churchill; First Eagle Private Credit Fund]
+P02343
+   A: kano laboratories :: Kano Laboratories LLC :: lenders=[Barings]
+   B: laboratories :: Laboratories Bidco LLC and Laboratories Topco LLC :: lenders=[Ares]
+P02344
+   A: kano laboratories :: Kano Laboratories LLC :: lenders=[Barings]
+   B: nano pharmaceutical laboratories :: Nano Pharmaceutical Laboratories, LLC :: lenders=[Newtek Business Services Corp.]
+P02345
+   A: kanti marina 84 sport bar grill :: Kanti Group Inc, Marina 84 Sport Bar & Grill LLC and Pub 52 Sports :: lenders=[Newtek Business Services Corp.]
+   B: marina :: Marina Acquisition, Inc. :: lenders=[Antares]
+P02346
+   A: karlin multifamily portfolio :: Karlin Multifamily Portfolio :: lenders=[Blackstone]
+   B: wash multifamily :: Wash Multifamily Parent Inc :: lenders=[Ares]
+P02347
+   A: kawa solar :: Kawa Solar Holdings Limited (Conergy) :: lenders=[BlackRock]
+   B: solar :: Solar Holdings Bidco Limited (dba SLR Consulting) || Solar Holdings Bidco Limited :: lenders=[Ares; Goldman Sachs; Whitehorse Finance, Inc.]
+P02348
+   A: kenco :: Kenco Group, Inc. || Kenco :: lenders=[Adams Street Credit Solutions Fund; Audax; Churchill]
+   B: kenco ppc :: Kenco PPC Buyer LLC || Kenco PPC Buyer LLC, Senior Secured Loans LLC (Delayed Draw) :: lenders=[Antares; Churchill; Monroe]
+P02349
+   A: kent :: 135 Kent, LLC :: lenders=[Crestline Lending Solutions, Llc]
+   B: kent towne market :: 3-26 Kent Towne Market :: lenders=[Blackstone]
+P02350
+   A: kent :: 135 Kent, LLC :: lenders=[Crestline Lending Solutions, Llc]
+   B: kent water sports :: Kent Water Sports Holdings, LLC :: lenders=[Commonwealth Credit Partners Bdc I, Inc.]
+P02351
+   A: kent :: 135 Kent, LLC :: lenders=[Crestline Lending Solutions, Llc]
+   B: ricky w kent :: Ricky W. Kent dba VT-Doors-N-More :: lenders=[Newtek Business Services Corp.]
+P02352
+   A: kerzner contracting :: Kerzner Contracting Corp :: lenders=[Newtek Business Services Corp.]
+   B: r k contracting :: R & K Contracting Inc :: lenders=[Newtek Business Services Corp.]
+P02353
+   A: kestrel :: Kestrel Acquisition, LLC || Kestrel Acquisition LLC :: lenders=[Kennedy Lewis Capital Co; Palmer Square Capital Bdc Inc.]
+   B: kestrel 360 :: Kestrel 360 Inc :: lenders=[Newtek Business Services Corp.]
+P02354
+   A: key container :: Key Container Borrower, LLC :: lenders=[Monroe; Willow Tree Capital Corp]
+   B: patriot container :: Patriot Container Corp. || Patriot Container Corp :: lenders=[Kennedy Lewis Capital Co]
+P02355
+   A: key container :: Key Container Borrower, LLC :: lenders=[Monroe; Willow Tree Capital Corp]
+   B: ring container technologies :: Ring Container Technologies Group, LLC || Ring Container Technologies Group LLC :: lenders=[Apollo; Ares; Barings]
+P02356
+   A: keystone agency investors :: Keystone Agency Investors :: lenders=[Morgan Stanley]
+   B: keystone agency partners :: Keystone Agency Partners LLC :: lenders=[Ares; FS KKR; Golub]
+P02357
+   A: keystone agency investors :: Keystone Agency Investors :: lenders=[Morgan Stanley]
+   B: keystone l l c :: Keystone Purchaser, L L C :: lenders=[Monroe; Onex Direct Lending Bdc Fund]
+P02358
+   A: keystone agency investors :: Keystone Agency Investors :: lenders=[Morgan Stanley]
+   B: ts investors :: TS Investors, LLC :: lenders=[Apollo]
+P02359
+   A: keystone agency partners :: Keystone Agency Partners LLC :: lenders=[Ares; FS KKR; Golub]
+   B: keystone l l c :: Keystone Purchaser, L L C :: lenders=[Monroe; Onex Direct Lending Bdc Fund]
+P02360
+   A: keystone agency partners :: Keystone Agency Partners LLC :: lenders=[Ares; FS KKR; Golub]
+   B: keystone partners :: Keystone Partners, LLC :: lenders=[Twin Brook]
+P02361
+   A: keystone agency partners :: Keystone Agency Partners LLC :: lenders=[Ares; FS KKR; Golub]
+   B: mrc keystone :: Machinery-MRC Keystone Acquisition LLC (Automated Handing Solutions) || MRC Keystone Acquisition LLC (Automated Handing Solutions) :: lenders=[Kayne Anderson]
+P02362
+   A: keystone l l c :: Keystone Purchaser, L L C :: lenders=[Monroe; Onex Direct Lending Bdc Fund]
+   B: keystone partners :: Keystone Partners, LLC :: lenders=[Twin Brook]
+P02363
+   A: keystone l l c :: Keystone Purchaser, L L C :: lenders=[Monroe; Onex Direct Lending Bdc Fund]
+   B: keystone roofing :: Keystone Contracting, LLC dba Keystone Roofing and Siding, LLC :: lenders=[Newtek Business Services Corp.]
+P02364
+   A: keystone l l c :: Keystone Purchaser, L L C :: lenders=[Monroe; Onex Direct Lending Bdc Fund]
+   B: mrc keystone :: Machinery-MRC Keystone Acquisition LLC (Automated Handing Solutions) || MRC Keystone Acquisition LLC (Automated Handing Solutions) :: lenders=[Kayne Anderson]
+P02365
+   A: keystone partners :: Keystone Partners, LLC :: lenders=[Twin Brook]
+   B: mrc keystone :: Machinery-MRC Keystone Acquisition LLC (Automated Handing Solutions) || MRC Keystone Acquisition LLC (Automated Handing Solutions) :: lenders=[Kayne Anderson]
+P02366
+   A: keystone roofing :: Keystone Contracting, LLC dba Keystone Roofing and Siding, LLC :: lenders=[Newtek Business Services Corp.]
+   B: mrc keystone :: Machinery-MRC Keystone Acquisition LLC (Automated Handing Solutions) || MRC Keystone Acquisition LLC (Automated Handing Solutions) :: lenders=[Kayne Anderson]
+P02367
+   A: kg lawn care :: KG Lawn Care, Inc. (dba King Green) :: lenders=[Fidus Investment Corp]
+   B: lawn care :: Lawn Care Holdings Purchaser, Inc :: lenders=[Twin Brook]
+P02368
+   A: kg lawn care :: KG Lawn Care, Inc. (dba King Green) :: lenders=[Fidus Investment Corp]
+   B: true care lawn service of lee county :: True Care Lawn Service of Lee County Inc :: lenders=[Newtek Business Services Corp.]
+P02369
+   A: kickapoo ranch pet resort :: Kickapoo Ranch Pet Resort :: lenders=[Prospect]
+   B: ranch :: Innovad Group II BV || Ranch Bidco B.V. (dba Innovad) :: lenders=[Barings; Goldman Sachs]
+P02370
+   A: kidde lsf12 crown commercial :: Kidde Lsf12 Crown US Commercial Bidco, LLC :: lenders=[Apollo]
+   B: lsf12 crown commercial :: LSF12 Crown US Commercial Bidco, LLC || LSF12 Crown US Commercial Bidco LLC :: lenders=[Ares; BlackRock; Blackstone]
+P02371
+   A: kids at heart :: Kids at Heart,LLC dba Monster Mini Golf :: lenders=[Newtek Business Services Corp.]
+   B: kids r kids :: Levine Daycare Inc dba Kids R Kids :: lenders=[Newtek Business Services Corp.]
+P02372
+   A: kids empire :: Kids Empire USA LLC :: lenders=[Andalusian Credit Company, Llc]
+   B: kids r kids :: Levine Daycare Inc dba Kids R Kids :: lenders=[Newtek Business Services Corp.]
+P02373
+   A: kids in motion of springfield :: Kids in Motion of Springfield LLC dba The Little Gym of Springfield IL :: lenders=[Newtek Business Services Corp.]
+   B: kids r kids :: Levine Daycare Inc dba Kids R Kids :: lenders=[Newtek Business Services Corp.]
+P02374
+   A: kids in motion of springfield :: Kids in Motion of Springfield LLC dba The Little Gym of Springfield IL :: lenders=[Newtek Business Services Corp.]
+   B: motion :: Motion Finco, LLC || Motion Finco LLC :: lenders=[Ares; BlackRock; Blackstone]
+P02375
+   A: kids in motion of springfield :: Kids in Motion of Springfield LLC dba The Little Gym of Springfield IL :: lenders=[Newtek Business Services Corp.]
+   B: sp motion :: SP Motion Holdco Ltd :: lenders=[AB]
+P02376
+   A: kids r kids :: Levine Daycare Inc dba Kids R Kids :: lenders=[Newtek Business Services Corp.]
+   B: prospect kids academy :: Prospect Kids Academy Inc :: lenders=[Newtek Business Services Corp.]
+P02377
+   A: kids r kids :: Levine Daycare Inc dba Kids R Kids :: lenders=[Newtek Business Services Corp.]
+   B: scissor kids :: Scissor Kids Inc :: lenders=[Newtek Business Services Corp.]
+P02378
+   A: kids r kids :: Levine Daycare Inc dba Kids R Kids :: lenders=[Newtek Business Services Corp.]
+   B: we work for kids :: We Work for Kids, LLC :: lenders=[Pgim Private Credit Fund]
+P02379
+   A: kinetic :: Kinetic Purchaser, LLC || One Million Metrics (dba Kinetic) :: lenders=[Eagle Point Trinity Senior Secured Lending Co; PennantPark; Stepstone Private Credit Fund Llc]
+   B: kinetic infrastructure :: Kinetic Infrastructure Group, Inc. :: lenders=[Fidelity]
+P02380
+   A: king juice :: King Juice :: lenders=[Lord Abbett Private Credit Fund S]
+   B: king juice member :: King Juice (Revolver) [Member] || King Juice (Term Loan) [Member] :: lenders=[Lord Abbett Private Credit Fund; Lord Abbett Private Credit Fund S]
+P02381
+   A: king juice member :: King Juice (Revolver) [Member] || King Juice (Term Loan) [Member] :: lenders=[Lord Abbett Private Credit Fund; Lord Abbett Private Credit Fund S]
+   B: lr member :: LR Purchaser LLC (Revolver) [Member] :: lenders=[Lord Abbett Private Credit Fund]
+P02382
+   A: kings :: Kings Buyer, LLC || Kings Buyer LLC :: lenders=[Ares; Oaktree]
+   B: kings autoshow :: Kings Autoshow Inc and Grand Auto Group LLC || Kings Autoshow Inc dba Brooklyn Mitsubishi and Grand Auto Group LLC :: lenders=[Newtek Business Services Corp.]
+P02383
+   A: kite :: Kite Midco II LTD || Kite Midco II Inc. :: lenders=[Barings; Oaktree; Stepstone Private Credit Fund Llc]
+   B: kite uk :: Kite UK BidCo Limited || Kite UK Bidco Ltd :: lenders=[Msd Investment Corp.; Pgim Private Credit Fund]
+P02384
+   A: kkr chord ip aggregator :: KKR Chord IP Aggregator LP :: lenders=[FS KKR]
+   B: opco aggregator :: OpCo Aggregator, LLC :: lenders=[Stellus]
+P02385
+   A: kkr chord ip aggregator :: KKR Chord IP Aggregator LP :: lenders=[FS KKR]
+   B: pg aggregator :: PG Aggregator, LLC :: lenders=[Churchill]
+P02386
+   A: kkr chord ip aggregator :: KKR Chord IP Aggregator LP :: lenders=[FS KKR]
+   B: rvgd aggregator :: RVGD Aggregator LP (Revision Skincare) :: lenders=[Churchill]
+P02387
+   A: kksp precision machining :: KKSP Precision Machining LLC :: lenders=[Brightwood Capital Corp I]
+   B: prime precision machining :: Prime Precision Machining, LLC :: lenders=[Newtek Business Services Corp.]
+P02388
+   A: kl charlie :: KL Charlie Acquisition Company || KL Charlie Acquisition :: lenders=[Apollo; BC Partners; Stepstone Private Credit Fund Llc]
+   B: kl charlie financial services :: KL Charlie Acquisition Financial Services :: lenders=[BC Partners]
+P02389
+   A: kl charlie :: KL Charlie Acquisition Company || KL Charlie Acquisition :: lenders=[Apollo; BC Partners; Stepstone Private Credit Fund Llc]
+   B: kl charlie healthcare :: KL Charlie Acquisition Healthcare :: lenders=[BC Partners]
+P02390
+   A: kl charlie :: KL Charlie Acquisition Company || KL Charlie Acquisition :: lenders=[Apollo; BC Partners; Stepstone Private Credit Fund Llc]
+   B: kl charlie healthcare one :: KL Charlie Acquisition Healthcare One :: lenders=[BC Partners]
+P02391
+   A: kl charlie :: KL Charlie Acquisition Company || KL Charlie Acquisition :: lenders=[Apollo; BC Partners; Stepstone Private Credit Fund Llc]
+   B: kl charlie one :: KL Charlie Acquisition One :: lenders=[BC Partners]
+P02392
+   A: kl charlie financial services :: KL Charlie Acquisition Financial Services :: lenders=[BC Partners]
+   B: kl charlie one :: KL Charlie Acquisition One :: lenders=[BC Partners]
+P02393
+   A: kl charlie healthcare :: KL Charlie Acquisition Healthcare :: lenders=[BC Partners]
+   B: kl charlie healthcare one :: KL Charlie Acquisition Healthcare One :: lenders=[BC Partners]
+P02394
+   A: kl charlie healthcare :: KL Charlie Acquisition Healthcare :: lenders=[BC Partners]
+   B: kl charlie one :: KL Charlie Acquisition One :: lenders=[BC Partners]
+P02395
+   A: kl charlie healthcare one :: KL Charlie Acquisition Healthcare One :: lenders=[BC Partners]
+   B: kl charlie one :: KL Charlie Acquisition One :: lenders=[BC Partners]
+P02396
+   A: kl moon :: KL Moon Acquisition, LLC || KL Moon Acquisition, LLC (fka Spectrum Science Communications, LLC) :: lenders=[Monroe; Stepstone Private Credit Fund Llc]
+   B: moon :: Moon Buyer, Inc. || Moon Buyer Inc. :: lenders=[AB; Newtek Business Services Corp.]
+P02397
+   A: kl stockton :: KL Stockton Intermediate II, LLC :: lenders=[Stepstone Private Credit Fund Llc]
+   B: stockton tri industries :: Stockton TRI Industries, LLC :: lenders=[Newtek Business Services Corp.]
+P02398
+   A: know pressure washing :: Know Pressure Washing, LLC :: lenders=[Newtek Business Services Corp.]
+   B: pressure pro :: Pressure Pro, Inc. :: lenders=[Rand Capital Corp]
+P02399
+   A: knowledge analytics :: Knowledge Analytics Inc :: lenders=[Newtek Business Services Corp.]
+   B: knowledge pro :: Knowledge Pro Buyer, Inc. || Knowledge Pro Buyer, Inc :: lenders=[Benefit Street; Blackstone]

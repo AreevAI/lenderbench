@@ -1,0 +1,23 @@
+{
+ "2024": {
+  "fit_events": 2142,
+  "test_events": 2876,
+  "recent_popularity": 0.22698447338113983,
+  "logistic_regression": 0.2190228894972032,
+  "lightgbm_history": 0.2294261934248523
+ },
+ "2025": {
+  "fit_events": 5018,
+  "test_events": 2815,
+  "recent_popularity": 0.2138036063939799,
+  "logistic_regression": 0.23825209986500362,
+  "lightgbm_history": 0.24766274369900368
+ },
+ "2026": {
+  "fit_events": 7833,
+  "test_events": 1192,
+  "recent_popularity": 0.21011517656163867,
+  "logistic_regression": 0.26133350614076556,
+  "lightgbm_history": 0.2704498562191447
+ }
+}

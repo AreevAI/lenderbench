@@ -1,0 +1,15 @@
+numpy
+pandas
+pyarrow
+scikit-learn
+scipy
+rapidfuzz
+lightgbm
+torch>=2.5
+transformers>=4.48
+peft
+safetensors
+huggingface_hub
+openai
+anthropic
+matplotlib

@@ -1,0 +1,56 @@
+{
+ "rebuild": {
+  "pair_features_s": 14.6,
+  "holdings_name_models_s": 28.6,
+  "event_text_score_s": 4.8,
+  "boosting_and_scoring_s": 8.0,
+  "total_s": 56.0,
+  "mrr_check": 0.30252268974041147,
+  "peak_memory_gb_main_process": 2.2,
+  "peak_memory_gb_largest_worker": 0.0,
+  "machine": {
+   "cpu": "arm",
+   "platform": "macOS-27.2.1-arm64-arm-64bit",
+   "threads": 8
+  },
+  "note": "all quarters 2022Q3-2026Q3 are featurised (fit and scored rows); logistic models are fitted in worker processes"
+ },
+ "score": {
+  "quarter": "2026Q2",
+  "events": 582,
+  "candidate_pairs_per_decision": 71,
+  "boosted_models_per_pair": 5,
+  "features": 51,
+  "mrr_check_on_these_events": 0.2969627619739448,
+  "machine": {
+   "cpu": "arm",
+   "platform": "macOS-27.2.1-arm64-arm-64bit",
+   "threads": 4
+  },
+  "state_once_per_quarter_s": {
+   "load_and_index": 1.37,
+   "lender_state": 0.67
+  },
+  "batch": {
+   "text_scores_s": 0.053,
+   "pair_features_s": 0.433,
+   "boosted_models_s": 0.258,
+   "total_s": 0.745,
+   "decisions_per_s": 782.0,
+   "pairs_per_s": 55493.0,
+   "ms_per_decision": 1.28,
+   "usd_per_1m_decisions": 0.071
+  },
+  "single": {
+   "text_scores_ms": 18.8,
+   "pair_features_ms_including_lender_state": 674.3,
+   "boosted_models_ms": 1.6,
+   "latency_ms_recomputing_lender_state": 695.0,
+   "latency_ms_state_in_memory_estimate": 21.0,
+   "usd_per_1m_one_at_a_time_recomputing": 38.6,
+   "usd_per_1m_one_at_a_time_state_in_memory": 1.17
+  },
+  "peak_memory_gb_main_process": 2.53,
+  "cpu_usd_per_hour_assumed": 0.2
+ }
+}

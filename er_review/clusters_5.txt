@@ -1,0 +1,1746 @@
+C2136 canonical=snagajob com lenders=[Runway Growth Finance Corp.] industry=[Human Resource & Employment Services]
+   - jobget  :: JobGet Holdings, Inc. (fka Snagajob.com, Inc.) || JobGet Holdings, Inc. (fka Snagajob, Inc.)
+   - snagajob  :: JobGet Holdings, Inc. (fka Snagajob, Inc.)
+   - snagajob com  :: Snagajob.com, Inc. || JobGet Holdings, Inc. (fka Snagajob.com, Inc.)
+C2137 canonical=snap fitness lenders=[Whitehorse Finance, Inc., Newtek Business Services Corp.] industry=[]
+   - barrocas gym  :: Barrocas Gym LLC dba Snap Fitness
+   - snap fitness  :: Snap Fitness Holdings, Inc || Barrocas Gym LLC dba Snap Fitness
+C2138 canonical=sneeze it lenders=[Newtek Business Services Corp.] industry=[]
+   - sneeze it  :: The Steel Method LLC dba Sneeze It
+   - the steel method  :: The Steel Method LLC dba Sneeze It
+C2139 canonical=sobal lenders=[Newtek Business Services Corp.] industry=[]
+   - pa sobol partners  :: PA Sobol Partners LLC dba Sobal
+   - sobal  :: PA Sobol Partners LLC dba Sobal
+C2140 canonical=social link lenders=[Newtek Business Services Corp.] industry=[]
+   - must see nashville  :: Social Link LLC dba Must See Nashville
+   - social link  :: Social Link LLC || Social Link LLC dba Must See Nashville
+C2141 canonical=socket lenders=[Stepstone Private Credit Fund Llc, AB, Benefit Street] industry=[Integrated Telecommunication Services]
+   - socket  :: Socket Holdings Corporation || Socket Holdings Corp.
+   - socket ideatek  :: Socket Holdings Corporation IdeaTek
+C2142 canonical=socotec investment lenders=[Palmer Square Capital Bdc Inc., Ares] industry=[Construction and Engineering]
+   - socotec  :: Socotec || Socotec US Holding Inc
+   - socotec investment  :: Socotec Investment
+C2143 canonical=soderquist plumbing lenders=[Newtek Business Services Corp.] industry=[]
+   - christian soderquist  :: Christian Soderquist dba Soderquist Plumbing and Heating LLC
+   - soderquist plumbing  :: Christian Soderquist dba Soderquist Plumbing and Heating LLC
+C2144 canonical=soft touch tissue paper lenders=[Newtek Business Services Corp.] industry=[]
+   - soft touch tissue paper  :: Soft Touch Tissue & Paper LLC || Tissue Plus LLC F/K/A Soft Touch Tissue &Paper, LLC
+   - tissue plus  :: Tissue Plus LLC F/K/A Soft Touch Tissue &Paper, LLC
+C2145 canonical=softco lenders=[Bain Capital] industry=[High Tech Industries]
+   - softco  :: SoftCo
+   - softco finance  :: SoftCo Finance
+C2146 canonical=solabia lenders=[Goldman Sachs] industry=[Pharmaceuticals]
+   - algae  :: Algae BidCo (dba Solabia Group)
+   - algae pikco  :: Algae PikCo (dba Solabia Group)
+   - solabia  :: Algae BidCo (dba Solabia Group) || Algae PikCo (dba Solabia Group)
+C2147 canonical=solairus lenders=[Stepstone Private Credit Fund Llc, Adams Street Credit Solutions Fund] industry=[Air Freight & Logistics]
+   - solairus  :: Solairus Holdings, LLC || Solairus
+   - solairus ancient  :: Solairus - Ancient
+C2148 canonical=solar lenders=[Goldman Sachs, Whitehorse Finance, Inc., Ares] industry=[Professional Services]
+   - slr consuld  :: Solar Holdings Bidco Limited (dba SLR Consuld)
+   - slr consulting  :: Solar Holdings Bidco Limited (dba SLR Consulting)
+   - solar  :: Solar Holdings Bidco Limited (dba SLR Consulting) || Solar Holdings Bidco Limited
+C2149 canonical=solarplicity solarplicity uk lenders=[Apollo] industry=[Energy]
+   - amp solar uk  :: Solarplicity Group Limited (f/k/a AMP Solar UK) Solarplicity UK Holdings Limited
+   - solarplicity solarplicity uk  :: Solarplicity Group Limited (f/k/a AMP Solar UK) Solarplicity UK Holdings Limited || Solarplicity Group Limited Solarplicity UK Holdings Limited
+   - solarplicity uk  :: Solarplicity UK Holdings Limited
+C2150 canonical=solarwinds lenders=[Blackstone, Vista Credit Strategic Lending Corp., Benefit Street] industry=[Software]
+   - solarwinds  :: Solarwinds Holdings, Inc. || Starlight Parent, LLC (dba SolarWinds)
+   - starlight  :: Starlight Parent, LLC || Starlight Parent LLC
+C2151 canonical=solenis olympus water lenders=[Apollo, Bain Capital, Barings] industry=[Chemicals]
+   - solenis  :: Solenis || Solenis Holding Limited
+   - solenis olympus water  :: Solenis Olympus Water US Holding Corporation
+C2152 canonical=solera lenders=[FS KKR, Apollo, Blackstone] industry=[Software]
+   - solera  :: Solera LLC || Solera, LLC
+   - solera polaris newco  :: Solera Polaris Newco, LLC || Solera, LLC Polaris Newco, LLC
+   - solera solera  :: Solera Solera, LLC
+C2153 canonical=soliant lenders=[Churchill, Blue Owl, Antares] industry=[Commercial Services and Supplies]
+   - soliant  :: Soliant Lower Intermediate, LLC (dba Soliant) || Soliant
+   - soliant health  :: Soliant Health
+   - soliant lower  :: Soliant Lower Intermediate, LLC || Soliant Lower Intermediate, LLC (dba Soliant)
+C2154 canonical=solis mammography lenders=[Audax, Agl Private Credit Income Fund, Senior Credit Investments, Llc] industry=[Health Care Providers & Services]
+   - solis  :: Solis Bidco 1 || Solis Finco
+   - solis mammography  :: Solis Mammography Buyer, Inc. || Solis Mammography
+   - solis sas  :: Solis Midco, SAS
+C2155 canonical=solve industrial motion lenders=[Churchill, BC Partners, Lord Abbett Private Credit Fund S] industry=[Industrial Conglomerates]
+   - solve industrial  :: Solve Industrial
+   - solve industrial mo  :: Solve Industrial Mo Group, LLC
+   - solve industrial motion  :: Solve Industrial Motion Group LLC || Solve Industrial Motion Group
+C2156 canonical=sonny s enterprises lenders=[Morgan Stanley, Blue Owl, BlackRock] industry=[Automobile Components]
+   - sonny s enterprises  :: Sonny's Enterprises, LLC || Sonny's Enterprises LLC
+   - sonny s enterprises amendment no 1 delayed draw term loan  :: Sonny's Enterprises, LLC Amendment No.1 Delayed Draw Term Loan || Sonny s Enterprises, LLC Amendment No.1 Delayed Draw Term Loan
+   - sonnys enterprises  :: Sonnys Enterprises, LLC || Sonnys Enterprises, LLC, Inc
+C2157 canonical=sophia lenders=[Blue Owl, Ares, BlackRock] industry=[Software]
+   - ellucian  :: Ellucian Holdings Inc. (f/k/a Sophia, L.P.) || Ellucian Holdings Inc.
+   - sophia  :: Sophia, L.P. || Ellucian Holdings Inc. (f/k/a Sophia, L.P.)
+C2158 canonical=sorenson communications lenders=[Oaktree, FS KKR, Prospect] industry=[Communications Equipment]
+   - sorenson  :: Sorenson Holdings, LLC
+   - sorenson communications  :: Sorenson Communications, LLC || Sorenson Communications LLC
+C2159 canonical=sotheby s lenders=[BlackRock, FS KKR, Msd Investment Corp.] industry=[Consumer Services]
+   - sotheby  :: Sotheby
+   - sotheby s  :: Sotheby's
+   - sotheby s instrument  :: Sotheby's Instrument
+   - sothebys  :: Sothebys
+C2160 canonical=sound inpatient physicians lenders=[Monroe, Nexpoint Capital, Inc.] industry=[Healthcare]
+   - sound inpatient physicians  :: Sound Inpatient Physicians || Sound Inpatient Physicians, Inc
+   - sound inpatient physicians 2024 tranche c term loan  :: Sound Inpatient Physicians 2024 Tranche C Term Loan (Third Out)
+C2161 canonical=south main wine spirits lenders=[Newtek Business Services Corp.] industry=[]
+   - 99 sai ram  :: 99 Sai Ram LLC dba South Main Wine & Spirits
+   - south main wine spirits  :: 99 Sai Ram LLC dba South Main Wine & Spirits
+C2162 canonical=southeast lineman training center lenders=[Audax] industry=[Consumer Services]
+   - ncna inv diversified consumer services southeast lineman training center  :: NCNA Inv Diversified Consumer Services Southeast Lineman Training Center
+   - southeast lineman training center  :: Southeast Lineman Training Center
+C2163 canonical=southeast mechanical lenders=[Goldman Sachs] industry=[Diversified Consumer Services]
+   - mechanical  :: Mechanical, LLC (dba. SEM Holdings, LLC)
+   - sem  :: Southeast Mechanical, LLC (dba. SEM Holdings, LLC) || Mechanical, LLC (dba. SEM Holdings, LLC)
+   - southeast mechanical  :: Southeast Mechanical, LLC (dba. SEM Holdings, LLC) || Southeast Mechanical, LLC
+C2164 canonical=southern ohio hunting preserve lenders=[Newtek Business Services Corp.] industry=[]
+   - southern ohio hunting preserve  :: Vernon Alexander dba Southern Ohio Hunting Preserve
+   - vernon alexander  :: Vernon Alexander dba Southern Ohio Hunting Preserve
+C2165 canonical=southerncarlson lenders=[Goldman Sachs, Barings, Bain Capital] industry=[Trading Companies & Distributors]
+   - sapphire  :: Sapphire Parent, Inc. || Sapphire Holdings, Inc. (dba SouthernCarlson)
+   - southerncarlson  :: TL Sapphire Holdings, Inc. (dba SouthernCarlson) || Sapphire Holdings, Inc. (dba SouthernCarlson)
+   - tl sapphire  :: TL Sapphire Holdings, Inc. (dba SouthernCarlson) || TL Sapphire Parent, Inc.
+C2166 canonical=sovos compliance lenders=[Blue Owl, Blackstone, BlackRock] industry=[Software]
+   - sovos compliance  :: Sovos Compliance, LLC || Sovos Compliance, LLC (fka Taxware, LLC)
+   - taxware  :: Sovos Compliance, LLC (fka Taxware, LLC)
+C2167 canonical=soxfords lenders=[Newtek Business Services Corp.] industry=[]
+   - soxfords  :: Vanderhoof LLC dba Soxfords
+   - vanderhoof  :: Vanderhoof LLC dba Soxfords
+C2168 canonical=spa society lenders=[Newtek Business Services Corp.] industry=[]
+   - exit strategies  :: Exit Strategies, LLC dba Spa Society
+   - spa society  :: Exit Strategies, LLC dba Spa Society
+C2169 canonical=spanx lenders=[Oaktree, HPS] industry=[Apparel Retail]
+   - new spanx  :: New Spanx, LLC
+   - spanx  :: Spanx, LLC || Spanx LLC
+C2170 canonical=spark lenders=[Golub, Morgan Stanley, Stepstone Private Credit Fund Llc] industry=[Electrical Equipment]
+   - spark  :: Spark Buyer, LLC || Spark Buyer, LLC (Sparkstone)
+   - spark dso  :: Spark DSO, LLC || Spark DSO LLC
+   - sunfire spark  :: Sunfire Spark Purchaser, Inc.
+C2171 canonical=sparq lenders=[Monroe] industry=[]
+   - sparq  :: Sparq Holdings, Inc. || Sparq Holdings Inc.
+   - sparq in  :: Sparq Holdings, In
+C2172 canonical=spartan junk removal lenders=[Newtek Business Services Corp.] industry=[]
+   - precedence enterprises  :: Precedence Enterprises LLC dba Spartan Junk Removal
+   - spartan junk removal  :: Precedence Enterprises LLC dba Spartan Junk Removal
+C2173 canonical=specialty chemicals lenders=[Oaktree] industry=[]
+   - cpc  :: CPC Acquisition Corp., dba Specialty Chemicals
+   - specialty chemicals  :: CPC Acquisition Corp., dba Specialty Chemicals
+C2174 canonical=spectra a d lenders=[Fidus Investment Corp] industry=[Aerospace & Defense Manufacturing]
+   - fds avionics  :: Spectra A&D Acquisition, Inc. (fka FDS Avionics Corp.) || Spectra A&D Acquisition Inc (fka FDS Avionics Corp)
+   - spectra a d  :: Spectra A&D Acquisition, Inc. (fka FDS Avionics Corp.) || Spectra A&D Acquisition Inc (fka FDS Avionics Corp)
+C2175 canonical=speed concept lenders=[Newtek Business Services Corp.] industry=[]
+   - rev motorsports  :: Rev Motorsports, LLC dba Speed Concept
+   - speed concept  :: Rev Motorsports, LLC dba Speed Concept
+C2176 canonical=speedpro imaging lenders=[Newtek Business Services Corp.] industry=[]
+   - hi def imaging  :: Hi-Def Imaging, Inc. dba SpeedPro Imaging
+   - speedpro imaging  :: Hi-Def Imaging, Inc. dba SpeedPro Imaging
+C2177 canonical=speedster lenders=[Blackstone, BlackRock] industry=[]
+   - media speedster  :: Media Speedster Bidco GMBH (Germany)
+   - speedster  :: Speedster Bidco GmbH || Speedster Bidco, GmbH
+C2178 canonical=spencer spirit ih lenders=[Kennedy Lewis Capital Co, Great Elm Capital Corp.] industry=[Retail]
+   - spencer spirit  :: Spencer Spirit Holdings, Inc.
+   - spencer spirit ih  :: Spencer Spirit IH LLC
+C2179 canonical=spherix global lenders=[Monroe, Capital Southwest Corp] industry=[]
+   - spherix global  :: Spherix Global Inc. || Spherix Global Inc
+   - spherix global insights  :: SPHERIX GLOBAL INSIGHTS US, INC.
+   - spherix global senior secured loans  :: Spherix Global Inc., Senior Secured Loans LLC (Revolver)
+C2180 canonical=spice and tea exchange lenders=[Newtek Business Services Corp.] industry=[]
+   - refoleen  :: Refoleen Inc dba Spice and Tea Exchange
+   - spice and tea exchange  :: Refoleen Inc dba Spice and Tea Exchange
+C2181 canonical=spiff for men lenders=[Newtek Business Services Corp.] industry=[]
+   - crk mens  :: CRK Mens, LLC dba Spiff for Men
+   - spiff for men  :: CRK Mens, LLC dba Spiff for Men
+C2182 canonical=spindrift beverage lenders=[Golub, Ares, Bain Capital] industry=[Beverage, Food & Tobacco]
+   - spindrift  :: Spindrift
+   - spindrift beverage  :: Spindrift Beverage Co. Inc. || Spindrift Beverage Co., Inc. and SBC Aggregator LP
+C2183 canonical=spinnaker vero lenders=[Newtek Business Services Corp.] industry=[]
+   - spinnaker psl spinnaker subs n shine spinnaker vero  :: Spinnaker PSL Inc., Spinnaker Subs- N-Shine& Spinnaker Vero Inc
+   - spinnaker vero  :: Spinnaker Vero Inc.
+C2184 canonical=spinrite lenders=[Kayne Anderson, BC Partners] industry=[Leisure products]
+   - spinrite  :: Spinrite, Inc. || Spinrite Inc.
+   - spinrite leisure products  :: Spinrite Inc. Leisure Products
+C2185 canonical=spins lenders=[Goldman Sachs, FS KKR, Ares] industry=[IT Services]
+   - spins  :: Wellness AcquisitionCo, Inc. (dba SPINS) || Spins LLC
+   - wellness  :: Wellness AcquisitionCo, Inc. (dba SPINS) || Wellness AcquisitionCo, Inc.
+C2186 canonical=splash n go lenders=[Newtek Business Services Corp.] industry=[]
+   - donald patton  :: Donald Patton dba Splash N' Go
+   - splash n go  :: Donald Patton dba Splash N' Go
+C2187 canonical=spotless brands lenders=[FS KKR, Goldman Sachs, Golub] industry=[Consumer Services]
+   - spotless brand  :: Spotless Brand
+   - spotless brands  :: Spotless Brands, LLC || Spotless Brands LLC
+C2188 canonical=spring education lenders=[New Mountain, Blue Owl, Blackstone] industry=[Education]
+   - spring education  :: Spring Education Group, Inc. || Spring Education Group Inc.
+   - ssh  :: Spring Education Group, Inc. (fka SSH Group Holdings, Inc.) || Spring Education Group, Inc. (F/K/A SSH Group Holdings, Inc.)
+C2189 canonical=springbrook software lenders=[Barings, Apollo] industry=[Enterprise Software & Services]
+   - springbrook  :: Springbrook Holding Company, LLC
+   - springbrook software  :: Springbrook Software (SBRK Intermediate, Inc.)
+C2190 canonical=springfield lenders=[Gladstone, Newtek Business Services Corp.] industry=[]
+   - kids in motion of springfield  :: Kids in Motion of Springfield LLC dba The Little Gym of Springfield IL
+   - springfield  :: Springfield, Inc.
+   - the little gym of springfield il  :: Kids in Motion of Springfield LLC dba The Little Gym of Springfield IL
+C2191 canonical=spruce lenders=[Oaktree, Apollo, HPS] industry=[Health Care Equipment & Supplies]
+   - spruce  :: Spruce Bidco II Inc. || Spruce Bidco I Inc.
+   - vantive spruce  :: Vantive Spruce Bidco II Inc.
+C2192 canonical=squarespace lenders=[Blue Owl, Blackstone, Ares] industry=[]
+   - spaceship  :: Spaceship Purchaser, Inc. (dba Squarespace) || Spaceship Purchaser, Inc.
+   - squarespace  :: Spaceship Purchaser, Inc. (dba Squarespace)
+C2193 canonical=ssi express lenders=[Newtek Business Services Corp.] industry=[]
+   - ssi express  :: SSI Refrigerated Express Inc. and Robert M Stallone dba SSI Express || SSI Refrigerated Express Inc. and Robert  M Stallone dba SSI Express
+   - ssi refrigerated express  :: SSI Refrigerated Express Inc. || SSI Refrigerated Express Inc. and Robert M Stallone dba SSI Express
+C2194 canonical=st athena global lenders=[Ares, Antares] industry=[Containers and Packaging]
+   - athena global  :: Athena Global LLC
+   - st athena global  :: St Athena Global LLC and St Athena Global Holdings Limited
+C2195 canonical=st croix hospice lenders=[Benefit Street, Antares, Carlyle] industry=[Healthcare]
+   - schp  :: SCHP Purchaser, Inc. || SCHP Purchaser, INC
+   - st croix hospice  :: St. Croix Hospice Acquisition Corp. || SCHP Purchaser, Inc. (dba St. Croix Hospice)
+C2196 canonical=st joseph imaging center lenders=[Newtek Business Services Corp.] industry=[]
+   - american diagnostic imaging  :: American Diagnostic Imaging, Inc. dba St. Joseph Imaging Center
+   - st joseph imaging center  :: American Diagnostic Imaging, Inc. dba St. Joseph Imaging Center
+C2197 canonical=stack sports lenders=[Goldman Sachs, Carlyle, HPS] industry=[Interactive Media & Services]
+   - spay  :: SPay, Inc. (dba Stack Sports) || SPay, Inc.
+   - stack sports  :: SPay, Inc. (dba Stack Sports) || Stack Sports Buyer, LLC
+C2198 canonical=stae farm lenders=[Newtek Business Services Corp.] industry=[]
+   - jason m eberhart  :: Jason M. Eberhart dba Stae Farm || Jason M. Eberhart dba State Farm
+   - stae farm  :: Jason M. Eberhart dba Stae Farm
+   - state farm  :: Jason M. Eberhart dba State Farm
+C2199 canonical=stamford kumon lenders=[Newtek Business Services Corp.] industry=[]
+   - circle and square  :: Circle and Square, Inc dba Stamford Kumon
+   - stamford kumon  :: Circle and Square, Inc dba Stamford Kumon
+C2200 canonical=standlee s lenders=[Newtek Business Services Corp.] industry=[]
+   - love at first bite  :: Love at First Bite LLC dba Standlee's
+   - standlee s  :: Love at First Bite LLC dba Standlee's
+C2201 canonical=star of woodward market lenders=[Newtek Business Services Corp.] industry=[]
+   - anthony  :: Anthony LLC dba Star of Woodward Market
+   - star of woodward market  :: Anthony LLC dba Star of Woodward Market
+C2202 canonical=stay golden cosmetics lenders=[Newtek Business Services Corp.] industry=[]
+   - danz distributors  :: Danz Distributors LLC dba Stay Golden Cosmetics
+   - stay golden cosmetics  :: Danz Distributors LLC dba Stay Golden Cosmetics
+C2203 canonical=staying green lenders=[Newtek Business Services Corp.] industry=[]
+   - moolchan enterprises  :: Moolchan Enterprises LLC dba Staying Green, LLC and Bayview Pharmacy, Inc. || Moolchan Enterprises LLC dba Staying Green
+   - staying green  :: Moolchan Enterprises LLC dba Staying Green, LLC and Bayview Pharmacy, Inc. || Moolchan Enterprises LLC dba Staying Green
+C2204 canonical=steak n shake lenders=[Newtek Business Services Corp.] industry=[]
+   - ifood  :: iFood, Inc. dba Steak N Shake
+   - steak n shake  :: iFood, Inc. dba Steak N Shake
+C2205 canonical=stella chewy s lenders=[SLR, Whitehorse Finance, Inc., Blackstone] industry=[Consumer Staples Distribution & Retail]
+   - chewy  :: Chewy, Inc.
+   - stella and chewy s  :: Stella and Chewy's LLC
+   - stella chewy s  :: Stella & Chewy's, LLC || Stella & Chewy's LLC
+C2206 canonical=stellant lenders=[Main Street, Willow Tree Capital Corp, Capital Southwest Corp] industry=[]
+   - stellant  :: Stellant Midco, LLC || STELLANT MIDCO, LLC
+   - stellant systems  :: Stellant Systems, Inc.
+C2207 canonical=stellar brands lenders=[Golub, Manulife Private Credit Fund] industry=[]
+   - stellar  :: Stellar Buyer LLC
+   - stellar brands  :: Stellar Brands, LLC
+C2208 canonical=sterling optical lenders=[Newtek Business Services Corp.] industry=[]
+   - d d optics  :: D & D Optics Inc dba Sterling Optical
+   - lmh optics  :: LMH Optics LLC dba Sterling Optical
+   - sterling optical  :: D & D Optics Inc dba Sterling Optical || LMH Optics LLC dba Sterling Optical
+C2209 canonical=sterling pharma saffron lenders=[Apollo] industry=[Pharmaceuticals]
+   - saffron  :: Saffron Bidco Ltd
+   - sterling pharm saffron  :: Sterling Pharm Saffron Bidco Ltd
+   - sterling pharma saffron  :: Sterling Pharma Saffron Bidco Ltd
+C2210 canonical=stg distribution lenders=[PennantPark, Prospect, Fidelity] industry=[Air Freight & Logistics]
+   - reception  :: Reception Purchaser, LLC || STG Distribution, LLC (fka Reception Purchaser)
+   - stg distribution  :: STG Distribution, LLC || STG Distribution LLC
+C2211 canonical=stiiizy lenders=[Chicago Atlantic Bdc, Inc.] industry=[]
+   - shryne  :: STIIIZY, Inc. (f/k/a Shryne Group Inc.) || STIIIZY Inc. (f/k/a Shryne Group Inc.)
+   - stiiizy  :: STIIIZY, Inc. (f/k/a Shryne Group Inc.) || STIIIZY, Inc.
+   - stiiizy shryne  :: STIIIZY, Inc (f/k/a) Shryne Group, Inc
+C2212 canonical=still photography lenders=[Newtek Business Services Corp.] industry=[]
+   - allison k chipak  :: Allison K. Chipak dba Still Photography
+   - still photography  :: Allison K. Chipak dba Still Photography
+C2213 canonical=stoiclane lenders=[PennantPark, Whitehorse Finance, Inc.] industry=[Healthcare, Education and Childcare]
+   - sd stoiclane  :: SD StoicLane, Inc.
+   - stoiclane  :: StoicLane, Inc. || StoicLane MidCo, LLC
+C2214 canonical=stonehouse motor inn lenders=[Newtek Business Services Corp.] industry=[]
+   - gordon e rogers  :: Gordon E Rogers dba Stonehouse Motor Inn
+   - gordon rogers  :: Gordon Rogers and Heidi Rogers dba Stone House Motor Inn
+   - stone house motor inn  :: Gordon Rogers and Heidi Rogers dba Stone House Motor Inn
+   - stonehouse motor inn  :: Gordon E Rogers dba Stonehouse Motor Inn
+C2215 canonical=stonewall kitchen lenders=[Blue Owl, Owl Rock Capital Corp, Owl Rock Capital Corp Iii] industry=[]
+   - stonewall kitchen  :: SWK BUYER, Inc. (dba Stonewall Kitchen)
+   - swk  :: SWK BUYER, Inc. (dba Stonewall Kitchen)
+C2216 canonical=stop n save food mart lenders=[Newtek Business Services Corp.] industry=[]
+   - stop n save food mart  :: Sujata Inc dba Stop N Save Food Mart and Dhruvesh Patel
+   - sujata  :: Sujata Inc dba Stop N Save Food Mart and Dhruvesh Patel
+C2217 canonical=storable lenders=[Blue Owl, New Mountain, Ares] industry=[Software]
+   - storable  :: Storable, Inc. || Storable Inc
+   - t services storable  :: T Services Storable, Inc.
+C2218 canonical=stout lenders=[Apollo, Newtek Business Services Corp.] industry=[]
+   - stout  :: Stout Intermediate II, LLC
+   - the stout  :: The Stout Group LLC
+C2219 canonical=strategycorps lenders=[First Eagle Private Credit Fund, Andalusian Credit Company, Llc] industry=[Professional Services]
+   - professional services strategy corps  :: Professional Services Strategy Corps, LLC || Professional Services Strategy Corps LLC
+   - strategy corps  :: Strategy Corps, LLC
+   - strategycorps  :: StrategyCorps, LLC
+C2220 canonical=streamland media lenders=[BlackRock, Monroe, Goldman Sachs] industry=[Entertainment]
+   - media streamland media  :: Media Streamland Media Midco LLC
+   - streamland media  :: Streamland Media Midco LLC || Streamland Media MidCo LLC
+C2221 canonical=stretch zone lenders=[Newtek Business Services Corp.] industry=[]
+   - stretch of nw georgia  :: Stretch of NW Georgia, LLC dba Stretch Zone
+   - stretch zone  :: Stretch of NW Georgia, LLC dba Stretch Zone
+C2222 canonical=stretto lenders=[Apollo] industry=[Financial Services]
+   - stretto  :: Stretto, Inc.
+   - stretto stretto  :: Stretto Stretto, Inc.
+C2223 canonical=strongpoint howardsimon lenders=[Apollo, Diameter Credit Co] industry=[Financial Services]
+   - howardsimon  :: HowardSimon LLC
+   - strongpoint howardsimon  :: Strongpoint Howardsimon LLC
+C2224 canonical=strumba media lenders=[Newtek Business Services Corp.] industry=[]
+   - miracle noodle  :: Strumba Media LLC dba Miracle Noodle
+   - strumba media  :: STRUMBA MEDIA LLC || Strumba Media LLC
+C2225 canonical=stryten energy resources lenders=[Silver Point, SLR, Fs Specialty Lending Fund] industry=[Industrial Products & Services]
+   - stryten energy resources  :: Stryten Energy Resources LLC
+   - stryten resources  :: Stryten Resources LLC
+C2226 canonical=sts aviation lenders=[Blue Owl, OHA, Churchill] industry=[Aerospace and Defense]
+   - aviation solutions  :: Aviation Solutions Midco, LLC (dba STS Aviation)
+   - sts  :: STS PARENT, LLC (dba STS Aviation Group) || STS Holding, Inc.
+   - sts aviation  :: STS PARENT, LLC (dba STS Aviation Group) || STS Aviation Group
+C2227 canonical=stubhub lenders=[Audax, Blackstone, First Eagle Private Credit Fund] industry=[Entertainment]
+   - stubhub  :: StubHub || Stubhub
+   - stubhub sub  :: StubHub Holdco Sub, LLC || StubHub Holdco Sub LLC
+C2228 canonical=study breaks magazine lenders=[Newtek Business Services Corp.] industry=[]
+   - shweiki media  :: Shweiki Media Inc dba Study Breaks Magazine || Shweiki Media, Inc. dba Study Breaks Magazine
+   - study breaks magazine  :: Shweiki Media Inc dba Study Breaks Magazine || Shweiki Media, Inc. dba Study Breaks Magazine
+C2229 canonical=stumpy s hatchet house of princeton lenders=[Newtek Business Services Corp.] industry=[]
+   - ssh princeton  :: SSH Princeton LLC dba Stumpy's Hatchet House of Princeton
+   - stumpy s hatchet house of princeton  :: SSH Princeton LLC dba Stumpy's Hatchet House of Princeton
+C2230 canonical=styles international lenders=[Newtek Business Services Corp.] industry=[]
+   - realty  :: Realty, LLC and HNA LLC dba Styles International
+   - styles international  :: Realty, LLC and HNA LLC dba Styles International
+C2231 canonical=subway lenders=[Newtek Business Services Corp.] industry=[]
+   - ronc  :: RonC dba Subway 24926
+   - skj  :: SKJ Inc dba Subway
+   - subway  :: SKJ Inc dba Subway || The River Beas, LLC dba Subway
+   - subway 24926  :: RonC dba Subway 24926
+   - subway and punam singh  :: The River Beas, LLC dba Subway and Punam Singh
+   - the river beas  :: The River Beas LLC || The River Beas, LLC dba Subway
+C2232 canonical=sugaringnyc dallas lenders=[Newtek Business Services Corp.] industry=[]
+   - jg beauty  :: JG Beauty Group Inc dba SUGARINGNYC DALLAS
+   - sugaringnyc dallas  :: JG Beauty Group Inc dba SUGARINGNYC DALLAS
+C2233 canonical=suha restaurants lenders=[Newtek Business Services Corp.] industry=[]
+   - suha restaurants  :: Suha Restaurants LLC dba The Great Greek Grill || Suha Restaurants LLC
+   - the great greek grill  :: Suha Restaurants LLC dba The Great Greek Grill
+C2234 canonical=summer b lenders=[Ares, Palmer Square Capital Bdc Inc.] industry=[]
+   - summer b  :: Summer (BC) Bidco B LLC
+   - summer bc b  :: Summer BC Holdco B LLC
+C2235 canonical=summit lenders=[Morgan Stanley, Goldman Sachs, Carlyle] industry=[Specialty Retail]
+   - k2 insurance services  :: K2 Insurance Services, LLC || Summit Acquisition Inc. (dba K2 Insurance Services)
+   - reidville hydraulics mfg  :: Reidville Hydraulics Mfg Inc dba Summit
+   - summit  :: Summit Buyer, LLC (dba Classic Collision) || Summit Buyer, LLC
+C2236 canonical=summit companies lenders=[Blue Owl, Owl Rock Capital Corp, Antares] industry=[Commercial Services and Supplies]
+   - denali buyerco  :: Denali BuyerCo, LLC (dba Summit Companies) || Denali Buyerco LLC
+   - summit companies  :: Denali BuyerCo, LLC (dba Summit Companies) || Denali Buyerco, LLC (dba Summit Companies)
+C2237 canonical=summit supply lenders=[Newtek Business Services Corp.] industry=[]
+   - faith summit supply  :: Faith Summit Supply Inc dba Summit Supply and Summit True Value
+   - summit supply  :: Faith Summit Supply Inc dba Summit Supply and Summit True Value
+C2238 canonical=sumup luxembourg lenders=[BlackRock, Oaktree, Bain Capital] industry=[Technology Hardware, Storage & Peripherals]
+   - sum up luxembourg  :: Sum Up Holdings Luxembourg S.a.r.l.
+   - sumup luxembourg  :: SumUp Holdings Luxembourg S.A.R.L. || SumUp Holdings Luxembourg S.a.r.l.
+C2239 canonical=sun pools lenders=[Newtek Business Services Corp.] industry=[]
+   - sun fiberglass pools  :: Sun Pools, Inc dba Sun Fiberglass Pools
+   - sun pools  :: Sun Pools, Inc dba Sun Fiberglass Pools || Sun Pools, Inc
+C2240 canonical=sun world lenders=[Blue Owl, Goldman Sachs, Owl Rock Capital Corp] industry=[Food Products]
+   - bp veraison  :: BP Veraison Buyer, LLC (dba Sun World)
+   - envero  :: Envero Midco 2 LLC (dba Sun World)
+   - sun world  :: BP Veraison Buyer, LLC (dba Sun World) || Envero Midco 2 LLC (dba Sun World)
+C2241 canonical=sunbelt lenders=[Palmer Square Capital Bdc Inc., Oaktree] industry=[Electronic Equipment, Instruments and Components]
+   - sunbelt  :: Sunbelt Acquisition Co.
+   - tcp sunbelt  :: TCP Sunbelt Acquisition Co. || TCP Sunbelt Acquisition Co
+C2242 canonical=sundance lenders=[Goldman Sachs, AB, Ares] industry=[Software]
+   - net documents  :: Net Documents
+   - netdocuments  :: Sundance Group Holdings, Inc. (dba NetDocuments) || Sundance Group Holdings, Inc. (dba NetDocuments) Inc.
+   - sundance  :: Sundance Group Holdings, Inc. (dba NetDocuments) || Sundance Group Holdings, Inc.
+   - sundance senior secured loans  :: Sundance Group Holdings, Inc., Senior Secured Loans LLC (Revolver)
+C2243 canonical=sunmed lenders=[SLR, Bain Capital, Benefit Street] industry=[Health Care Equipment & Supplies]
+   - sunmed  :: SunMed Group Holdings, LLC || SunMed Group Holdings LLC
+   - sunmed receivables  :: SunMed Receivables I, LLC
+C2244 canonical=sunoco homestead lenders=[Newtek Business Services Corp.] industry=[]
+   - sunoco homestead  :: Vege Investments, LLC dba Sunoco Homestead
+   - vege investments  :: Vege Investments, LLC || Vege Investments, LLC dba Sunoco Homestead
+C2245 canonical=sunrise diner lenders=[Newtek Business Services Corp.] industry=[]
+   - freedom toast  :: Freedom Toast LLC dba Sunrise Diner
+   - sunrise diner  :: Freedom Toast LLC dba Sunrise Diner
+C2246 canonical=superannuation lenders=[Blackstone] industry=[]
+   - superannuation  :: Superannuation And Investments US, LLC || Superannuation And Investments US, LLC Emerald JV LP
+   - superannuation investments  :: Superannuation & Investments US, LLC
+C2247 canonical=supercuts lenders=[Newtek Business Services Corp.] industry=[]
+   - seven bicycles  :: Seven Bicycles, Inc dba Supercuts
+   - supercuts  :: Seven Bicycles, Inc dba Supercuts
+C2248 canonical=superglass windshield repair lenders=[Newtek Business Services Corp.] industry=[]
+   - oregon glass repair  :: Oregon Glass Repair, LLC dba SuperGlass Windshield Repair
+   - superglass windshield repair  :: Oregon Glass Repair, LLC dba SuperGlass Windshield Repair
+C2249 canonical=superior auto paint body lenders=[Newtek Business Services Corp.] industry=[]
+   - david m goens  :: David M. Goens dba Superior Auto Paint & Body, Inc.
+   - superior auto paint body  :: David M. Goens dba Superior Auto Paint & Body, Inc.
+C2250 canonical=superior environmental solutions lenders=[Goldman Sachs, Whitehorse Finance, Inc.] industry=[Commercial Services & Supplies]
+   - buckeye acquiror  :: Buckeye Acquiror LLC (dba Superior Environmental Solutions) || Buckeye Acquiror LLC
+   - superior environmental solutions  :: Superior Environmental Solutions || Buckeye Acquiror LLC (dba Superior Environmental Solutions)
+C2251 canonical=superman lenders=[Morgan Stanley, Goldman Sachs, New Mountain] industry=[Construction & Engineering]
+   - foundation software  :: Superman Holdings, LLC (dba Foundation Software) || Superman Holdings, LLC (dba Foundation Software
+   - superman  :: Superman Holdings, LLC (dba Foundation Software) || Superman Holdings, LLC
+C2252 canonical=supplyhouse lenders=[Audax, Apollo] industry=[Capital Equipment]
+   - r f fager supplyhouse  :: R.F. Fager SupplyHouse
+   - supplyhouse  :: SupplyHouse || SupplyHouse LLC
+   - supplyhouse investment  :: SupplyHouse Investment
+C2253 canonical=surepoint lenders=[Goldman Sachs] industry=[Software]
+   - aq helios  :: AQ Helios Buyer, Inc. (dba SurePoint)
+   - surepoint  :: AQ Helios Buyer, Inc. (dba SurePoint)
+C2254 canonical=surety automation lenders=[Newtek Business Services Corp.] industry=[]
+   - exclusive automation  :: Exclusive Automation, LLC dba Surety Automation
+   - surety automation  :: Exclusive Automation, LLC dba Surety Automation
+C2255 canonical=surgery center lenders=[Blackstone, Ares, Blue Owl] industry=[Healthcare]
+   - surgery center  :: Surgery Center Holdings, Inc. || Surgery Center Holdings Inc
+   - surgery centers  :: Surgery Centers Holdings, Inc.
+C2256 canonical=surgical information systems lenders=[Blue Owl] industry=[]
+   - salinger  :: Salinger Bidco Inc. (dba Surgical Information Systems)
+   - surgical information systems  :: Salinger Bidco Inc. (dba Surgical Information Systems)
+C2257 canonical=surrey lenders=[Bain Capital, Newtek Business Services Corp.] industry=[]
+   - bd branson victorian  :: BD Branson Victorian LLC dba Branson Surrey Inn || BD Branson Victorian LLC dba Branson Victorian Inn
+   - branson surrey inn  :: BD Branson Victorian LLC dba Branson Surrey Inn
+   - branson victorian inn  :: BD Branson Victorian LLC dba Branson Victorian Inn
+   - surrey  :: Surrey Bidco Limited
+C2258 canonical=sustainable living partners lenders=[Venture Lending & Leasing Ix, Inc., Hercules Capital, Inc., Venture Lending & Leasing Viii, Inc.] industry=[]
+   - sustainable  :: Sustainable and Renewable Technology and Electric Hydrogen Co. || Sustainable and Renewable Technology and Pineapple Energy LLC
+   - sustainable living partners  :: Sustainable Living Partners, LLC
+C2259 canonical=suveto lenders=[Golub, Morgan Stanley] industry=[Health Care Providers & Services]
+   - suveto  :: Suveto Buyer, LLC || Suveto
+   - suveto investment  :: Suveto Investment
+C2260 canonical=sv burton lenders=[Ares] industry=[]
+   - sv burton  :: SV-Burton Holdings, LLC and LBC Breeze Holdings LLC
+   - sv burton lbc breeze  :: SV-Burton Holdings, LLC & LBC Breeze Holdings LLC
+C2261 canonical=svp singer lenders=[Redwood Enhanced Income Corp., Oaktree, Ares] industry=[Home Furnishings]
+   - singer  :: Singer Holdings Inc.
+   - svp singer  :: SVP Singer Holdings Inc. || SVP-Singer Holdings Inc. and SVP-Singer Holdings LP
+C2262 canonical=swantown inn spa lenders=[Newtek Business Services Corp.] industry=[]
+   - island time investments  :: Island Time Investments, LLC dba Swantown Inn Bed & Breakfast
+   - swantown inn  :: Swantown Inn and Spa, LLC
+   - swantown inn bed breakfast  :: Island Time Investments, LLC dba Swantown Inn Bed & Breakfast
+   - swantown inn spa  :: Swantown Inn & Spa LLC
+C2263 canonical=sweat440 lenders=[Newtek Business Services Corp.] industry=[]
+   - sgs fit bis  :: SGS Fit Bis || SGS Fit Bis LLC dba Sweat440
+   - sgs fit cl  :: SGS Fit CL LLC dba Sweat440
+   - sweat440  :: SGS Fit CL LLC dba Sweat440 || SGS Fit Bis LLC dba Sweat440
+C2264 canonical=sweet charlies lenders=[Newtek Business Services Corp.] industry=[]
+   - sweet charlies  :: Sweet Pinks Creamery LLC dba Sweet Charlies
+   - sweet pinks creamery  :: Sweet Pinks Creamery LLC dba Sweet Charlies
+C2265 canonical=sweet oak lenders=[Silver Point, Fortress Private Lending Fund] industry=[Specialty Retail]
+   - ozark  :: Sweet Oak Parent LLC (fka Ozark Holdings LLC)
+   - sweet oak  :: Sweet Oak Parent LLC (fka Ozark Holdings LLC) || Sweet Oak Parent LLC
+C2266 canonical=sweetlips store lenders=[Newtek Business Services Corp.] industry=[]
+   - dianne williams  :: Dianne Williams and Louis Williams dba Sweetlips Store
+   - sweetlips store  :: Dianne Williams and Louis Williams dba Sweetlips Store
+C2267 canonical=swyft filings lenders=[Star Mountain Lower Middle-Market Capital Corp] industry=[]
+   - swyft acquireco  :: Swyft AcquireCo LLC (dba Swyft Filings)
+   - swyft filings  :: Swyft AcquireCo LLC (dba Swyft Filings) || Swyft Filings Holdings, LLC
+C2268 canonical=sylvan learning lenders=[Newtek Business Services Corp.] industry=[]
+   - 14th state learning  :: 14th State Learning, LLC dba Sylvan Learning, LLC
+   - sylvan learning  :: 14th State Learning, LLC dba Sylvan Learning, LLC
+C2269 canonical=symplr software lenders=[Ares, BC Partners, AB] industry=[Software]
+   - symplr  :: Symplr
+   - symplr investment  :: Symplr Investment
+   - symplr software  :: Symplr Software, Inc. || Symplr Software Inc
+C2270 canonical=synamedia americas lenders=[BC Partners, Portman Ridge Finance Corp, Brightwood Capital Corp I] industry=[Interactive Media & Services]
+   - synamedia american  :: Synamedia American Holdings, Inc.
+   - synamedia americas  :: Synamedia Americas Holdings, Inc. || Synamedia Americas Holdings, Inc
+C2271 canonical=syneos health lenders=[HPS, Cifc Direct Lending Evergreen Fund] industry=[Life Sciences Tools & Services]
+   - research  :: Syneos Health, Inc. (FKA INC Research, LLC)
+   - syneos health  :: Syneos Health Inc || Syneos Health, Inc. (FKA INC Research, LLC)
+C2272 canonical=syntax systems lenders=[Barings, Morgan Stanley, AB] industry=[Technology]
+   - syntax  :: Syntax Midco 2 Inc. || Syntax USA Holding Corporation
+   - syntax systems  :: Syntax Systems Ltd || Syntax Systems Ltd.
+C2273 canonical=sysnet north america lenders=[AB, Apollo] industry=[Software & Tech Services]
+   - sysnet north america  :: Sysnet North America, Inc. || Sysnet North America Inc.
+   - vikingcloud sysnet north america  :: VikingCloud Sysnet North America, Inc.
+C2274 canonical=system planning lenders=[PennantPark, Ares] industry=[Aerospace and Defense]
+   - management consulting research  :: System Planning and Analysis, Inc. (f/k/a Management Consulting & Research, LLC) || System Planning and Analysis, Inc.(f/k/a Management Consulting & Research, LLC)
+   - system planning  :: System Planning and Analysis, Inc. || System Planning and Analysis, Inc. (f/k/a Management Consulting & Research, LLC)
+C2275 canonical=t a l e n t leadership napoli s itali lenders=[Newtek Business Services Corp.] industry=[]
+   - t a l e n t leadership  :: T.A.L.E.N.T. Leadership LLC dba T.A.L.E.N.T. Leadership Napoli's Itali
+   - t a l e n t leadership napoli s itali  :: T.A.L.E.N.T. Leadership LLC dba T.A.L.E.N.T. Leadership Napoli's Itali
+C2276 canonical=tabhi lenders=[TCW] industry=[Software]
+   - mondee  :: Mondee Holdings LLC || Tabhi Purchaser, LLC (fka Mondee Holdings LLC)
+   - tabhi  :: Tabhi Purchaser, LLC (Mondee) || Tabhi Purchaser, LLC (fka Mondee Holdings LLC)
+C2277 canonical=tacala lenders=[Oaktree, Blackstone, Blue Owl] industry=[Restaurants]
+   - tacala  :: Tacala, LLC || Tacala LLC
+   - tacala investment  :: Tacala Investment Corp.
+C2278 canonical=taco cabana ytc enterprises lenders=[Apollo] industry=[Hotels, Restaurants & Leisure]
+   - taco cabana taco cabana ytc enterprises  :: Taco Cabana Taco Cabana YTC Enterprises, LLC
+   - taco cabana ytc enterprises  :: Taco Cabana YTC Enterprises, LLC || Taco Cabana, YTC Enterprises, LLC
+C2279 canonical=tahoe lenders=[Golub, New Mountain, Blue Owl] industry=[Application Software]
+   - project tahoe  :: Project Tahoe Acquisition Corp (Norton Packaging) || Project Tahoe Acquisition Corporation
+   - tahoe  :: Tahoe Finco, LLC || Tahoe Finco, LLC (Talend)
+C2280 canonical=tailored brands the men s wearhouse lenders=[Apollo, Cion Investment Corp] industry=[Specialty Retail]
+   - tailored brands the men s wearhouse  :: Tailored Brands The Men's Wearhouse, LLC
+   - tailored brands the mens wearhouse  :: Tailored Brands The Mens Wearhouse, LLC
+   - the men s wearhouse  :: The Men's Wearhouse, LLC || The Men's Wearhouse, LLC.
+C2281 canonical=tailwind colony lenders=[Blackstone, Oaktree, BlackRock] industry=[Distributors]
+   - colony  :: Colony Holding Corporation
+   - colony display  :: Colony Display, LLC || Colony Display LLC
+   - tailwind colony  :: Tailwind Colony Holding Corporation
+C2282 canonical=takko fashion lenders=[Silver Point] industry=[Specialty Retail]
+   - luxembourg takko fashion  :: Luxembourg Takko Fashion Sarl || Luxembourg Takko Fashion GmbH
+   - luxembourg takko fashion sar  :: Luxembourg Takko Fashion Sar
+   - takko fashion  :: Takko Fashion GmbH || Takko Fashion Sarl
+C2283 canonical=talktalk telecom lenders=[FS KKR] industry=[Commercial & Professional Services]
+   - nottingdale receivables  :: Nottingdale Receivables Limited (FKA TalkTalk Telecom Group Ltd)
+   - talktalk telecom  :: TalkTalk Telecom Group Ltd || Nottingdale Receivables Limited (FKA TalkTalk Telecom Group Ltd)
+C2284 canonical=tallgrass energy lenders=[Crescent, Fs Energy & Power Fund, Muzinich Corporate Lending Income Fund, Inc.] industry=[Energy]
+   - tallgrass energy  :: TallGrass Energy (Prairie ECI)
+   - tallgrass energy partners  :: Tallgrass Energy Partners LP || Tallgrass Energy Partners, LP
+C2285 canonical=tamarack lenders=[Morgan Stanley, Blue Owl, Ares] industry=[Commercial Services & Supplies]
+   - tamarack  :: Tamarack Intermediate, LLC || Tamarack Intermediate, L.L.C. (dba Verisk 3E)
+   - verisk 3e  :: Tamarack Intermediate, L.L.C. (dba Verisk 3E)
+C2286 canonical=tamko building products lenders=[Blackstone, Muzinich Corporate Lending Income Fund, Inc., BlackRock] industry=[Building Materials]
+   - tamko building product  :: Tamko Building Product, LLC
+   - tamko building products  :: Tamko Building Products, LLC || TAMKO Building Products LLC
+C2287 canonical=tangent technologies lenders=[Bain Capital, Churchill, Antares] industry=[Consumer Goods]
+   - durable tangent technologies  :: Durable Tangent Technologies Acquisition, LLC
+   - tangent technologies  :: Tangent Technologies Acquisition, LLC
+C2288 canonical=tank tech hardware storage peripherals lenders=[BC Partners] industry=[]
+   - tank ddtl tech hardware storage peripherals  :: Tank Holding Corp DDTL Tech, Hardware, Storage & Peripherals
+   - tank tech hardware storage peripherals  :: Tank Holding Corp Tech, Hardware, Storage & Peripherals
+C2289 canonical=taos footwear lenders=[Prospect] industry=[Textiles, Apparel & Luxury Goods]
+   - shoes west  :: Shoes West, LLC (d/b/a Taos Footwear)
+   - taos footwear  :: Shoes West, LLC (d/b/a Taos Footwear)
+C2290 canonical=tarrytown lenders=[Antares, Apollo] industry=[Healthcare Equipment and Supplies]
+   - tarrytown  :: Tarrytown Acquisition Holdings, LLC
+   - tarrytownt tarrytown  :: Tarrytownt Tarrytown Acquisition Holdings, LLC
+C2291 canonical=tasker healthcare p c lenders=[Newtek Business Services Corp.] industry=[]
+   - tasker healthcare p c  :: Tasker Healthcare Group P.C.
+   - tasker healthcare p c and cleotomarie  :: Tasker Healthcare Group, P.C.and Cleotomarie, LLC
+C2292 canonical=tasty chick n tasty chick n lenders=[Apollo] industry=[Hotels, Restaurants & Leisure]
+   - tasty chick n  :: Tasty Chick'n LLC
+   - tasty chick n tasty chick n  :: Tasty Chick'n Tasty Chick'n LLC
+C2293 canonical=taxwell lenders=[Audax] industry=[Consumer]
+   - taxwell  :: Taxwell
+   - taxwell investment  :: Taxwell Investment
+C2294 canonical=taylor auction lenders=[Newtek Business Services Corp.] industry=[]
+   - mark allen taylor  :: Mark Allen Taylor dba Taylor Auction
+   - taylor auction  :: Mark Allen Taylor dba Taylor Auction
+C2295 canonical=tbrs lenders=[Churchill, Blue Owl, Oaktree] industry=[Health Care Supplies]
+   - tbrs  :: TBRS, Inc. || TBRS, Inc. (dba TEAM Technologies)
+   - team technologies  :: TBRS, Inc. (dba TEAM Technologies)
+C2296 canonical=tcby frozen yogurt lenders=[Newtek Business Services Corp.] industry=[]
+   - tcby frozen yogurt  :: Thompson Enterprises of Florida LLC dba TCBY FROZEN YOGURT
+   - thompson enterprises of florida  :: Thompson Enterprises of Florida LLC dba TCBY FROZEN YOGURT
+C2297 canonical=tcfi aevex lenders=[Carlyle, Blackstone] industry=[Aerospace & Defense]
+   - aevex  :: Aevex Holdings, LLC
+   - tcfi aevex  :: TCFI Aevex LLC || TCFI AEVEX, LLC
+C2298 canonical=tcfiii owl lenders=[Monroe, Lafayette Square Usa, Inc., Bain Capital] industry=[Capital Equipment]
+   - tcfiii owl  :: TCFIII OWL Buyer LLC || TCFIII Owl Buyer LLC
+   - tcfiii owl finance  :: TCFIII Owl Finance, LLC
+C2299 canonical=tcg 3 0 jogger lenders=[PennantPark] industry=[Media]
+   - jogger  :: Jogger Acquisitionco, Inc.
+   - tcg 3 0 jogger  :: TCG 3.0 Jogger Acquisitionco, Inc. || TCG 3.0 Jogger Acquisitionco
+C2300 canonical=tcp lenders=[Star Mountain Lower Middle-Market Capital Corp, Andalusian Credit Company, Llc] industry=[]
+   - highstar traffic  :: TCP Acquisition, LLC (dba HighStar Traffic) || CP Acquisition, LLC (dba HighStar Traffic)
+   - tcp  :: TCP Acquisition, LLC (dba HighStar Traffic) || TCP Acquisition, LLC
+C2301 canonical=tcp hawker lenders=[Ares, Stepstone Private Credit Fund Llc, Varagon Capital Corp] industry=[Application Software]
+   - tcp hawker  :: TCP Hawker Intermediate LLC
+   - tcp hawker timeclock plus  :: TCP Hawker / TimeClock Plus
+   - tcp hawker timeclock plus 11 24 9th amendment rollover incremental term loan 12  :: TCP Hawker / TimeClock Plus 11/24 9th Amendment Rollover Incremental Term Loan 12/24
+   - timeclock plus  :: TimeClock Plus, LLC
+C2302 canonical=teaching the lenders=[Golub, Brightwood Capital Corp I] industry=[]
+   - teaching the  :: Teaching Company, The
+   - the teaching  :: The Teaching Company, LLC
+C2303 canonical=team services lenders=[PennantPark, BlackRock, Kennedy Lewis Capital Co] industry=[Professional Services]
+   - team services  :: Team Services Group, LLC || Team Services Group
+   - the bluebird  :: The Bluebird Group LLC || The Bluebird Group, LLC
+C2304 canonical=teamlinx lenders=[Apollo] industry=[IT Services]
+   - team linx  :: Team LINX Buyer, LLC
+   - teamlinx  :: TeamLINX Buyer, LLC || TeamLINX, LLC
+C2305 canonical=teamsystem spa lenders=[FS KKR, Blackstone] industry=[Software]
+   - teamsystem 3 s p a  :: Teamsystem Holdco 3 S.p.A.
+   - teamsystem 3 spa  :: Teamsystem Holdco 3 SpA
+   - teamsystem spa  :: TeamSystem SpA
+C2306 canonical=teaspoon lenders=[Newtek Business Services Corp.] industry=[]
+   - lr greenview  :: LR Greenview LLC dba Teaspoon || LR Greenview LLC
+   - teaspoon  :: LR Greenview LLC dba Teaspoon
+C2307 canonical=techbee solutions lenders=[Newtek Business Services Corp.] industry=[]
+   - techbee  :: Techbee LLC dba TechBee Solutions
+   - techbee solutions  :: Techbee LLC dba TechBee Solutions
+C2308 canonical=technology source lenders=[Newtek Business Services Corp.] industry=[]
+   - quality sound communications  :: Quality Sound Communications, Inc dba Technology Source
+   - technology source  :: Quality Sound Communications, Inc dba Technology Source
+C2309 canonical=techy lenders=[Newtek Business Services Corp.] industry=[]
+   - lbr partners  :: LBR Partners LLC dba Techy
+   - tactical integrated systems  :: Tactical Integrated Systems Inc dba Techy
+   - techy  :: LBR Partners LLC dba Techy || Tactical Integrated Systems Inc dba Techy
+C2310 canonical=teenas pizza lenders=[Newtek Business Services Corp.] industry=[]
+   - patricia a freeman samuel c freeman  :: Patricia A. Freeman & Samuel C. Freeman dba Teenas Pizza
+   - teenas pizza  :: Patricia A. Freeman & Samuel C. Freeman dba Teenas Pizza
+C2311 canonical=tekni plex trident tpi lenders=[Apollo, Audax] industry=[Containers & Packaging]
+   - tekni plex  :: Tekni-Plex
+   - tekni plex trident tpi  :: Tekni-Plex Trident TPI Holdings, Inc.
+C2312 canonical=telesoft lenders=[Golub, AB, Apollo] industry=[Software & Tech Services]
+   - calero telesoft  :: Calero Holdings, Inc. Telesoft Holdings, LLC
+   - telesoft  :: Telesoft Holdings, LLC || Telesoft Holdings LLC
+C2313 canonical=telestream lenders=[Whitehorse Finance, Inc., Oaktree, Silver Point] industry=[Software & Services]
+   - telestream  :: Thunder Grandparent Inc. (dba Telestream, Inc) || Telestream 2 LLC
+   - thunder grandparent  :: Thunder Grandparent Inc. (dba Telestream, Inc) || Thunder Grandparent Inc. (dba Telestream, Inc), Inc
+C2314 canonical=telle tire auto service lenders=[Ares] industry=[]
+   - telle tire auto service  :: Telle Tire & Auto Service, LLC and Next Horizon Capital TireCo SPV, LP
+   - telle tire auto service telle tire  :: Telle Tire & Auto Service, LLC, Telle Tire Holdco, LLC, and Next Horizon Capital TireCo SPV, LP
+C2315 canonical=teneo lenders=[PennantPark, Monroe, Blackstone] industry=[Business Services]
+   - teneo  :: Teneo Holdings LLC || Teneo Holdings, LLC
+   - teneo global  :: Teneo Global LLC
+   - teneo l l c  :: Teneo Holdings L L C
+C2316 canonical=tent of new york lenders=[Newtek Business Services Corp.] industry=[]
+   - ny tent ny tent  :: NY Tent LLC & NY Tent Parent, LLC dba Tent Company of New York
+   - tent of new york  :: NY Tent LLC & NY Tent Parent, LLC dba Tent Company of New York
+C2317 canonical=terraform power operating lenders=[Ares, Muzinich Corporate Lending Income Fund, Inc.] industry=[Utilities]
+   - terraform power  :: Terraform Power LLC
+   - terraform power operating  :: Terraform Power Operating || TerraForm Power Operating, LLC
+C2318 canonical=tersera therapeutics lenders=[Apollo, Antares, Ares] industry=[Pharmaceuticals]
+   - tersera therapeutics  :: TerSera Therapeutics LLC || Tersera Therapeutics, LLC
+   - tersera therapeutics tersera therapeutics  :: TerSera Therapeutics, TerSera Therapeutics LLC
+   - terssera tersera therapeutics  :: TersSera TerSera Therapeutics LLC
+C2319 canonical=texas corral texas coral restaurants lenders=[Newtek Business Services Corp.] industry=[]
+   - texas corral texas coral restaurants  :: Texcor, Inc.dba Texas Corral,Texas Coral Restaurants II, Inc.
+   - texas corral texas coral restaurants t c of  :: Texcor, Inc.dba Texas Corral,Texas Coral Restaurants II, Inc. T.C. of
+   - texcor  :: Texcor, Inc.dba Texas Corral,Texas Coral Restaurants II, Inc. T.C. of || Texcor, Inc.dba Texas Corral,Texas Coral Restaurants II, Inc.
+C2320 canonical=texas radiology associates lenders=[Goldman Sachs] industry=[Health Care Providers & Services]
+   - collaborative imaging  :: Collaborative Imaging Holdco, LLC (dba Texas Radiology Associates)
+   - texas radiology associates  :: Collaborative Imaging Holdco, LLC (dba Texas Radiology Associates)
+C2321 canonical=tfirearms lenders=[Newtek Business Services Corp.] industry=[]
+   - teaghlach firearms  :: Teaghlach Firearms LLC dba TFirearms
+   - tfirearms  :: Teaghlach Firearms LLC dba TFirearms
+C2322 canonical=tgg ts lenders=[Monroe, Ares, Kennedy Lewis Capital Co] industry=[]
+   - t g g t s  :: T G G T S Acquisition Company
+   - tgg ts  :: TGG TS Acquisition Company
+C2323 canonical=the arcticom lenders=[Ares, Stepstone Private Credit Fund Llc] industry=[Specialized Consumer Services]
+   - arcticom  :: Arcticom Group
+   - arcticom delayed draw term loan d  :: Arcticom Group Delayed Draw Term Loan D
+   - the arcticom  :: The Arcticom Group, LLC and AMCP Mechanical Holdings, LP
+C2324 canonical=the avery real estate operating companies lenders=[Oaktree] industry=[]
+   - the avery  :: The Avery
+   - the avery real estate operating companies  :: The Avery, Real Estate Operating Companies
+C2325 canonical=the bee guy rescue lenders=[Newtek Business Services Corp.] industry=[]
+   - the bee guy rescue  :: Von Hegner Inc. dba The Bee Guy Rescue
+   - von hegner  :: Von Hegner Inc. dba The Bee Guy Rescue
+C2326 canonical=the better being lenders=[Blue Owl, Owl Rock Capital Corp, Owl Rock Capital Corp Iii] industry=[]
+   - nutraceutical international  :: The Better Being Co., LLC (fka Nutraceutical International Corporation) || Nutraceutical International Corporation
+   - the better being  :: The Better Being Co., LLC (fka Nutraceutical International Corporation)
+C2327 canonical=the bottle tree lenders=[Newtek Business Services Corp.] industry=[]
+   - the bottle tree  :: Ventures TBD  LLC dba The Bottle Tree || Ventures TBD LLC dba The Bottle Tree
+   - ventures tbd  :: Ventures TBD  LLC dba The Bottle Tree || Ventures TBD LLC dba The Bottle Tree
+C2328 canonical=the camp transformation center lenders=[Newtek Business Services Corp.] industry=[]
+   - aj benavidez  :: AJ Benavidez Inc dba The Camp Transformation Center
+   - the camp transformation center  :: AJ Benavidez Inc dba The Camp Transformation Center
+C2329 canonical=the carlstar lenders=[Carlyle, Sixth Street] industry=[Automotive]
+   - carlstar  :: Carlstar Group, LLC
+   - the carlstar  :: The Carlstar Group LLC
+C2330 canonical=the center for orthopedic lenders=[AB, Goldman Sachs] industry=[Health Care Providers & Services]
+   - hopco  :: The Center for Orthopedic and Research Excellence, Inc. (dba HOPCo)
+   - the center for orthopedic  :: The Center for Orthopedic and Research Excellence, Inc. || The Center for Orthopedic and Research Excellence, Inc. (dba HOPCo)
+C2331 canonical=the cleaver brooks lenders=[Barings, Audax] industry=[Industrial Equipment]
+   - cleaver brooks  :: Cleaver Brooks
+   - the cleaver brooks  :: The Cleaver-Brooks Company, Inc.
+C2332 canonical=the club eldrickco lenders=[Apollo] industry=[Consumer Services]
+   - eldrickco  :: Eldrickco Limited
+   - the club eldrickco  :: The Club Company Eldrickco Limited || The Club Company, Eldrickco Limited
+C2333 canonical=the collective salon suites lenders=[Newtek Business Services Corp.] industry=[]
+   - michelle rianne turney  :: Michelle Rianne Turney dba The Collective Salon Suites
+   - the collective salon suites  :: Michelle Rianne Turney dba The Collective Salon Suites
+C2334 canonical=the desert house assisted li lenders=[Newtek Business Services Corp.] industry=[]
+   - the desert house assisted li  :: The Desert House Assisted Living ,LLC dba The Desert House Assisted Li
+   - the desert house assisted living  :: The Desert House Assisted Living ,LLC || The Desert House Assisted Living ,LLC dba The Desert House Assisted Li
+C2335 canonical=the facilities lenders=[Goldman Sachs, Churchill, Monroe] industry=[Professional Services]
+   - nfm j  :: NFM & J, L.P. (dba the Facilities Group) || NFM & J, L.P.
+   - the facilities  :: NFM & J, L.P. (dba the Facilities Group) || The Facilities Group
+C2336 canonical=the garden center lenders=[Newtek Business Services Corp.] industry=[]
+   - mb nursery  :: MB Nursery LLC dba The Garden Center
+   - the garden center  :: MB Nursery LLC dba The Garden Center
+C2337 canonical=the garden pediatric lenders=[Newtek Business Services Corp.] industry=[]
+   - cameo carter md a professional  :: Cameo Carter, MD A Professional Corporation dba The Garden Pediatric G || Cameo Carter, MD A Professional Corporation dba The Garden Pediatric
+   - the garden pediatric  :: Cameo Carter, MD A Professional Corporation dba The Garden Pediatric
+   - the garden pediatric g  :: Cameo Carter, MD A Professional Corporation dba The Garden Pediatric G
+C2338 canonical=the goddard school lenders=[Newtek Business Services Corp.] industry=[]
+   - the goddard school  :: The Pinnacle Development Group Inc dba The Goddard School
+   - the pinnacle development  :: The Pinnacle Development Group Inc dba The Goddard School
+C2339 canonical=the green door tavern the drifter lenders=[Newtek Business Services Corp.] industry=[]
+   - 676 club  :: 676 Club LP dba The Green Door Tavern/The Drifter
+   - the green door tavern the drifter  :: 676 Club LP dba The Green Door Tavern/The Drifter
+C2340 canonical=the hall on the yard lenders=[Newtek Business Services Corp.] industry=[]
+   - the hall at the yard  :: The Hall at the Yard LLC dba The Hall on the Yard || The Hall at the Yard
+   - the hall on the yard  :: The Hall at the Yard LLC dba The Hall on the Yard
+C2341 canonical=the hardenbergh lenders=[Stellus, Stepstone Private Credit Fund Llc] industry=[Health Care Services]
+   - hardenbergh  :: Hardenbergh Group, Inc.
+   - the hardenbergh  :: The Hardenbergh Group, Inc. || The Hardenbergh Group, Inc
+   - the hardenbergh term loan  :: The Hardenbergh Group, Inc. Term Loan (PBDC SPV)
+C2342 canonical=the hen house cafe lenders=[Newtek Business Services Corp.] industry=[]
+   - michael s decker janet decker  :: Michael S. Decker & Janet Decker dba The Hen House Cafe
+   - the hen house cafe  :: Michael S. Decker & Janet Decker dba The Hen House Cafe
+C2343 canonical=the hummus republic lenders=[Newtek Business Services Corp.] industry=[]
+   - five rivers 1938 enterprises  :: Five Rivers 1938 Enterprises, Inc dba The Hummus Republic
+   - the hummus republic  :: Five Rivers 1938 Enterprises, Inc dba The Hummus Republic
+C2344 canonical=the huntsman renninger properties lenders=[Newtek Business Services Corp.] industry=[]
+   - apple spider  :: Apple Spider LLC dba The Huntsman & Renninger Properties LLC
+   - the huntsman renninger properties  :: Apple Spider LLC dba The Huntsman & Renninger Properties LLC
+C2345 canonical=the jewelers of las vegas lenders=[Newtek Business Services Corp.] industry=[]
+   - the jewelers  :: The Jewelers Inc. dba The Jewelers of Las Vegas
+   - the jewelers of las vegas  :: The Jewelers Inc. dba The Jewelers of Las Vegas
+C2346 canonical=the kyjen lenders=[Monroe, Whitehorse Finance, Inc.] industry=[]
+   - the kyjen  :: The Kyjen Company, LLC
+   - the kyjen l l c  :: The Kyjen Company, L L C
+C2347 canonical=the learning experience ad learning nh lenders=[Newtek Business Services Corp.] industry=[]
+   - ad learning  :: AD Learning Group, LLC dba The Learning Experience & AD Learning NH LL || AD Learning Group, LLC dba The Learning Experience & AD Learning NH
+   - the learning experience ad learning nh  :: AD Learning Group, LLC dba The Learning Experience & AD Learning NH
+   - the learning experience ad learning nh ll  :: AD Learning Group, LLC dba The Learning Experience & AD Learning NH LL
+C2348 canonical=the legacy companies lenders=[TCW] industry=[Household Durables]
+   - greenfield world trade  :: Greenfield World Trade, Inc. || The Legacy Companies, LLC (fka Greenfield World Trade, Inc.)
+   - the legacy companies  :: The Legacy Companies, LLC (fka Greenfield World Trade, Inc.) || The Legacy Companies LLC
+C2349 canonical=the little gym of alpharetta lenders=[Newtek Business Services Corp.] industry=[]
+   - serious fun in alpharetta  :: Serious-Fun in Alpharetta, LLC dba The Little Gym of Alpharetta
+   - the little gym of alpharetta  :: Serious-Fun in Alpharetta, LLC dba The Little Gym of Alpharetta
+C2350 canonical=the little gym of audubon lenders=[Newtek Business Services Corp.] industry=[]
+   - kidtastic  :: Kidtastic LLC dba The Little Gym of Audubon
+   - the little gym of audubon  :: Kidtastic LLC dba The Little Gym of Audubon
+C2351 canonical=the lorenz cafe lenders=[Newtek Business Services Corp.] industry=[]
+   - the lorenz cafe  :: TJU-DGT Inc dba The Lorenz Cafe
+   - tju dgt  :: TJU-DGT Inc dba The Lorenz Cafe
+C2352 canonical=the madelai lenders=[Newtek Business Services Corp.] industry=[]
+   - macho madelaine chocolate novelties  :: Macho LLC (EPC) Madelaine Chocolate Novelties Inc(OC) dba The Madelai || Macho LLC Madelaine Chocolate Novelties Inc
+   - the madelai  :: Macho LLC (EPC) Madelaine Chocolate Novelties Inc(OC) dba The Madelai
+C2353 canonical=the michaels companies lenders=[HPS, Kennedy Lewis Capital Co] industry=[]
+   - michaels companies  :: Michaels Companies, Inc.
+   - the michaels companies  :: The Michaels Companies, Inc.
+C2354 canonical=the minty goat lenders=[Newtek Business Services Corp.] industry=[]
+   - ryan spataro  :: Ryan Spataro dba The Minty Goat
+   - the minty goat  :: Ryan Spataro dba The Minty Goat
+C2355 canonical=the mobile health doc lenders=[Newtek Business Services Corp.] industry=[]
+   - dr karissa walton pllc  :: Dr. Karissa Walton, PLLC dba The Mobile Health Doc
+   - the mobile health doc  :: Dr. Karissa Walton, PLLC dba The Mobile Health Doc
+C2356 canonical=the new young s motors lenders=[Newtek Business Services Corp.] industry=[]
+   - picon motors  :: Picon Motors LLC dba The New Young's Motors
+   - the new young s motors  :: Picon Motors LLC dba The New Young's Motors
+C2357 canonical=the office bar grill lenders=[Newtek Business Services Corp.] industry=[]
+   - small batch creations  :: Small Batch Creations Inc. dba The Office Bar & Grill
+   - the office bar grill  :: Small Batch Creations Inc. dba The Office Bar & Grill
+C2358 canonical=the ojb the organic juice bar lenders=[Newtek Business Services Corp.] industry=[]
+   - organic juice bar wexford  :: Organic Juice Bar Wexford LLC dba The OJB The Organic Juice Bar || Organic Juice Bar Wexford LLC dba The OJB "The Organic Juice Bar"
+   - the ojb the organic juice bar  :: Organic Juice Bar Wexford LLC dba The OJB The Organic Juice Bar || Organic Juice Bar Wexford LLC dba The OJB "The Organic Juice Bar"
+C2359 canonical=the purple cow house of pancake lenders=[Newtek Business Services Corp.] industry=[]
+   - hernando beach motel  :: Hernando Beach Motel LLC
+   - hernando beach motel the purple cow house o apancake ainc  :: Hernando Beach Motel LLC,The Purple Cow House o APancake AInc.
+   - hernando beach motel the purple cow house of pancake  :: Hernando Beach Motel Inc.,The Purple Cow House of Pancake Inc.
+   - the purple cow house of pancake  :: The Purple Cow House of Pancake Inc
+C2360 canonical=the river complex lenders=[Newtek Business Services Corp.] industry=[]
+   - meldi maa  :: Meldi Maa, Inc dba The River Complex
+   - the river complex  :: Meldi Maa, Inc dba The River Complex
+C2361 canonical=the rusty bolt lenders=[Newtek Business Services Corp.] industry=[]
+   - linda jean howard riley  :: Linda Jean Howard Riley dba The Rusty Bolt
+   - the rusty bolt  :: Linda Jean Howard Riley dba The Rusty Bolt
+C2362 canonical=the smilist dso lenders=[Fidelity, Manulife Private Credit Fund, Monroe] industry=[Health Care Services]
+   - smilist dso  :: Smilist DSO, LLC (The) || Smilist DSO, LLC
+   - the smilist dso  :: The Smilist DSO, LLC || The Smilist DSO LLC
+C2363 canonical=the ultimus lenders=[Antares, Onex Direct Lending Bdc Fund, Ares] industry=[Financial Services]
+   - the ultimus  :: The Ultimus Group Midco, LLC || The Ultimus Group Midco LLC
+   - the ultimus the ultimus  :: The Ultimus Group Midco, LLC, The Ultimus Group, LLC, and The Ultimus Group Aggregator, LP
+   - ultimus  :: Ultimus Group Midco, LLC || Ultimus Group Midco LLC
+C2364 canonical=the ups store lenders=[Newtek Business Services Corp.] industry=[]
+   - d degregoria  :: D DeGregoria LLC dba The UPS Store
+   - mack thornton logistics  :: Mack Thornton Logistics LLC dba The UPS Store
+   - the ups store  :: D DeGregoria LLC dba The UPS Store || Mack Thornton Logistics LLC dba The UPS Store
+C2365 canonical=the ups store 299 lenders=[Newtek Business Services Corp.] industry=[]
+   - owkalasho  :: Owkalasho LLC dba The UPS Store 299
+   - the ups store 299  :: Owkalasho LLC dba The UPS Store 299
+C2366 canonical=the ups store 6815 lenders=[Newtek Business Services Corp.] industry=[]
+   - mack team enterprises  :: Mack Team Enterprises Inc.dba The UPS Store #6815 || Mack Team Enterprises Inc.dba The UPS Store 6815
+   - the ups store 6815  :: Mack Team Enterprises Inc.dba The UPS Store #6815 || Mack Team Enterprises Inc.dba The UPS Store 6815
+C2367 canonical=the wardsboro country store lenders=[Newtek Business Services Corp.] industry=[]
+   - local liberty  :: Local Liberty Inc dba The Wardsboro Country Store
+   - the wardsboro country store  :: Local Liberty Inc dba The Wardsboro Country Store
+C2368 canonical=the weather lenders=[Apollo, Whitehorse Finance, Inc., Oaktree] industry=[Consumer Services]
+   - the weather  :: Zephyr Buyer, L.P. (d/b/a The Weather Company, LLC)
+   - the weather zephyr  :: The Weather Company Zephyr Buyer, L.P. || The Weather Company Zephyr Buyer,L.P.
+   - zephyr  :: Zephyr Bidco Limited || Zephyr Buyer, L.P. (d/b/a The Weather Company, LLC)
+C2369 canonical=the woods at bear creek lenders=[Newtek Business Services Corp.] industry=[]
+   - bear creek entertainment  :: Bear Creek Entertainment LLC dba The Woods at Bear Creek || Bear Creek Entertainment, LLC dba The Woods at Bear Creek
+   - the woods at bear creek  :: Bear Creek Entertainment LLC dba The Woods at Bear Creek || Bear Creek Entertainment, LLC dba The Woods at Bear Creek
+C2370 canonical=the zoo health club lenders=[Newtek Business Services Corp.] industry=[]
+   - b4 fitness  :: B4 Fitness LLC dba The Zoo Health Club
+   - getting even  :: Getting Even LLC dba The Zoo Health Club
+   - the zoo health club  :: B4 Fitness LLC dba The Zoo Health Club || Getting Even LLC dba The Zoo Health Club
+C2371 canonical=thekey lenders=[Varagon Capital Corp, Stepstone Private Credit Fund Llc] industry=[Health Care Services]
+   - thekey  :: TheKey, LLC || TheKey LLC
+   - thekey tranche b 1 delayed draw term loan bmo spv credit facility  :: TheKey LLC Tranche B 1 Delayed Draw Term Loan | BMO SPV II Credit Facility
+   - thekey tranche b 1 term loan bmo spv credit facility  :: TheKey LLC Tranche B 1 Term Loan | BMO SPV II Credit Facility
+C2372 canonical=therm o disc lenders=[Audax] industry=[Capital Equipment]
+   - ncna inv capital equipment therm o disc  :: NCNA Inv Capital Equipment Therm-O-Disc
+   - therm o disc  :: Therm-O-Disc
+   - therm o disc investment  :: Therm-O-Disc Investment
+C2373 canonical=thevelia lenders=[Blackstone, Stepstone Private Credit Fund Llc, Crescent] industry=[Insurance Brokers]
+   - thevelia  :: Thevelia (US), LLC || Thevelia US, LLC
+   - tricor  :: Tricor, LLC || Tricor Borrower, LLC
+C2374 canonical=thg lenders=[OHA, Ares, Blue Owl] industry=[Insurance]
+   - hilb  :: THG Acquisition, LLC (dba Hilb)
+   - thg  :: THG Acquisition, LLC || THG Acquisition, LLC (dba Hilb)
+C2375 canonical=thomaston feed cheshire lenders=[Newtek Business Services Corp.] industry=[]
+   - btd feed nutrition  :: BTD Feed & Nutrition, LLC dba Thomaston Feed Cheshire
+   - thomaston feed cheshire  :: BTD Feed & Nutrition, LLC dba Thomaston Feed Cheshire
+C2376 canonical=thrasio lenders=[Monroe, Bain Capital, Goldman Sachs] industry=[Retail]
+   - thras io  :: Thras.io, LLC
+   - thrasio  :: Thrasio, LLC || Thrasio LLC
+   - thrasio l l c  :: Thrasio, L L C
+C2377 canonical=thrifty foods lenders=[Newtek Business Services Corp.] industry=[]
+   - thrifty foods  :: Thrifty Market, Inc. dba Thrifty Foods || Thrifty Market Inc dba Thrifty Foods
+   - thrifty market  :: Thrifty Market, Inc. dba Thrifty Foods || Thrifty Market Inc dba Thrifty Foods
+C2378 canonical=thrive lenders=[Morgan Stanley, AB, New Mountain] industry=[IT Services]
+   - pathway vet alliance  :: Pathway Vet Alliance LLC || Pathway Vet Alliance, LLC
+   - thrive  :: Thrive Buyer, Inc. || Thrive Buyer, Inc. (Thrive Networks)
+   - thrive pet healthcare pathway vet alliance  :: Thrive Pet Healthcare Pathway Vet Alliance LLC
+C2379 canonical=throop family lenders=[Newtek Business Services Corp.] industry=[]
+   - klamath basin metals  :: Throop Family Holding Inc dba Klamath Basin Metals and Supply
+   - rog  :: Throop Family Holding Inc dba Klamath Basin Metals and Supply, dba Rog
+   - rogue metal supply  :: Throop Family Holdings Inc dba Rogue Metal & Supply
+   - throop family  :: Throop Family Holdings, Inc. || Throop Family Holdings Inc dba Rogue Metal & Supply
+C2380 canonical=tiger lenders=[Stellus, Blackstone, Goldman Sachs] industry=[Wireless Telecommunication Services]
+   - sabre industries  :: Tiger Acquisition, LLC (dba Sabre Industries) || Sabre Industries, Inc.
+   - tiger  :: Tiger Acquisition, LLC (dba Sabre Industries) || Tiger 21, LLC
+C2381 canonical=tigerconnect lenders=[New Mountain, Monroe] industry=[]
+   - tiger connect  :: Tiger Connect, Inc.
+   - tigerconnect  :: TigerConnect, Inc. || TigerConnect, Inc
+C2382 canonical=tiki torch liquors lenders=[Newtek Business Services Corp.] industry=[]
+   - terry a humphreys  :: Terry A. Humphreys dba Tiki Torch Liquors
+   - tiki torch liquors  :: Terry A. Humphreys dba Tiki Torch Liquors || Tiki Torch Liquors
+C2383 canonical=tikvah lake recove lenders=[Newtek Business Services Corp.] industry=[]
+   - center for jewish addiction rehabilitation  :: Center for Jewish Addiction Rehabilitation, LLC dba Tikvah Lake Recove || Center for Jewish Addiction Rehabilitation, LLC dba Tikvah Lake Recovery
+   - tikvah lake recove  :: Center for Jewish Addiction Rehabilitation, LLC dba Tikvah Lake Recove
+   - tikvah lake recovery  :: Center for Jewish Addiction Rehabilitation, LLC dba Tikvah Lake Recovery
+C2384 canonical=tim s auto tech lenders=[Newtek Business Services Corp.] industry=[]
+   - tim s auto tech  :: Timothy A Chapamn dba Tim's Auto Tech
+   - timothy a chapamn  :: Timothy A Chapamn dba Tim's Auto Tech
+C2385 canonical=tint world smyrna lenders=[Newtek Business Services Corp.] industry=[]
+   - starship  :: Starship, LLC dba Tint World Smyrna
+   - tint world smyrna  :: Starship, LLC dba Tint World Smyrna
+C2386 canonical=tiny homer lenders=[Newtek Business Services Corp.] industry=[]
+   - preston e jones  :: Preston E. Jones dba Tiny Homer
+   - tiny homer  :: Preston E. Jones dba Tiny Homer || Tiny Homer
+C2387 canonical=tipsy canyon winery lenders=[Newtek Business Services Corp.] industry=[]
+   - mark garvin  :: Mark Garvin dba Tipsy Canyon Winery
+   - tipsy canyon winery  :: Mark Garvin dba Tipsy Canyon Winery
+C2388 canonical=tissuetech tissuetech lenders=[Apollo] industry=[Healthcare & Pharmaceuticals]
+   - tissuetech  :: TissueTech, Inc. || TissueTech
+   - tissuetech tissuetech  :: TissueTech TissueTech, Inc.
+C2389 canonical=titan bw lenders=[Apollo, Golub, Agl Private Credit Income Fund] industry=[Aerospace & Defense]
+   - satsuma resources  :: Satsuma Resources LLC dba Triumph International
+   - titan bw  :: Titan BW Borrower L.P. || Titan BW Borrower L.P. (dba Triumph)
+   - triumph  :: Titan BW Borrower L.P. (dba Triumph) || Triumph Group
+   - triumph international  :: Satsuma Resources LLC dba Triumph International
+   - triumph titan bw  :: Triumph TITAN BW BORROWER L.P. || Triumph Titan BW Borrower L.P.
+C2390 canonical=tivity health lenders=[Blue Owl, Morgan Stanley, Apollo] industry=[Health Care Providers & Services]
+   - tivity health  :: Tivity Health, Inc. || Tivity Health, Inc
+   - tivity health health  :: Tivity Health Health, Inc.
+   - tivity health tivity health  :: Tivity Health Tivity Health, Inc.
+C2391 canonical=tl cargo lenders=[Newtek Business Services Corp.] industry=[]
+   - teleflex  :: Teleflex Group Inc dba TL Cargo
+   - tl cargo  :: Teleflex Group Inc dba TL Cargo
+C2392 canonical=toastique lenders=[Newtek Business Services Corp.] industry=[]
+   - colorado avocado  :: Colorado Avocado LLC dba Toastique || Colorado Avocado LLC
+   - toastique  :: Colorado Avocado LLC dba Toastique
+C2393 canonical=together womens health lenders=[Fidelity, Monroe, Willow Tree Capital Corp] industry=[Health Care Services]
+   - together women s health  :: Together Women's Health LLC || Together Women's Health, LLC
+   - together womens health  :: Together Womens Health, LLC
+C2394 canonical=tomco lenders=[Newtek Business Services Corp.] industry=[]
+   - tomco  :: Tomco Inc. dba Rental City dba Tomco Equiptment Sales
+   - tomco equiptment sales  :: Tomco Inc. dba Rental City dba Tomco Equiptment Sales
+C2395 canonical=tommy moloney s lenders=[Newtek Business Services Corp.] industry=[]
+   - amboy  :: Amboy Group, LLC dba Tommy Moloney's
+   - amboy woodbridge realty  :: Amboy Woodbridge Realty LLC and United Premium Foods LLC
+   - tommy moloney s  :: Amboy Group, LLC dba Tommy Moloney's
+C2396 canonical=tony d s restaurant lenders=[Newtek Business Services Corp.] industry=[]
+   - suzie  :: Suzie LLC dba Tony D's Restaurant
+   - tony d s restaurant  :: Suzie LLC dba Tony D's Restaurant
+C2397 canonical=tools and pathai lenders=[Hercules Capital, Inc.] industry=[Biotechnology]
+   - pathai  :: PathAI, Inc.
+   - tools and pathai  :: Tools and PathAI, Inc.
+C2398 canonical=total fleet service lenders=[Newtek Business Services Corp.] industry=[]
+   - shellhorn  :: Shellhorn and Hill Inc dba Total Fleet Service
+   - total fleet service  :: Shellhorn and Hill Inc dba Total Fleet Service
+C2399 canonical=total package car wash lenders=[Newtek Business Services Corp.] industry=[]
+   - 2820 hwy 98 n  :: 2820 US HWY 98 N LLC dba Total Package Car Wash
+   - total package car wash  :: 2820 US HWY 98 N LLC dba Total Package Car Wash
+C2400 canonical=touchstone lenders=[Oaktree, OHA, BlackRock] industry=[Health Care Equipment & Supplies]
+   - gaia  :: GAIA Inc. DBA Touchstone Real Estate Group || GAIA Purchaser, Inc. (Global Business Travel Group Inc.)
+   - touchstone  :: Touchstone Acquisition, Inc. (Team Technologies) || Touchstone Acquisition, Inc.
+   - touchstone real estate  :: GAIA Inc. DBA Touchstone Real Estate Group
+C2401 canonical=touchtunes interactive networks lenders=[Kennedy Lewis Capital Co, Churchill] industry=[]
+   - touchtunes interactive network  :: TouchTunes Interactive Network
+   - touchtunes interactive networks  :: TouchTunes Interactive Networks, Inc. || TouchTunes Interactive Networks, Inc
+C2402 canonical=tower connect lenders=[Newtek Business Services Corp.] industry=[]
+   - precision bytes  :: Precision Bytes LLC dba Tower Connect
+   - tower connect  :: Precision Bytes LLC dba Tower Connect
+C2403 canonical=town country lenders=[Prospect] industry=[Distributors]
+   - town country  :: Town & Country Holdings, Inc. || Town & Country Holdings, Inc., dba Town & Country Housewares Group
+   - town country housewares  :: Town & Country Holdings, Inc., dba Town & Country Housewares Group
+C2404 canonical=town house motel lenders=[Newtek Business Services Corp.] industry=[]
+   - maya motel  :: Maya Motel, LLC dba Town House Motel
+   - town house motel  :: Maya Motel, LLC dba Town House Motel
+C2405 canonical=towne liquors lenders=[Newtek Business Services Corp.] industry=[]
+   - as boyals  :: AS Boyals LLC dba Towne Liquors
+   - towne liquors  :: AS Boyals LLC dba Towne Liquors
+C2406 canonical=tracey vita s school of dance lenders=[Newtek Business Services Corp.] industry=[]
+   - tracey vita morris  :: Tracey Vita-Morris dba Tracey Vita's School of Dance
+   - tracey vita s school of dance  :: Tracey Vita-Morris dba Tracey Vita's School of Dance
+C2407 canonical=trader lenders=[Goldman Sachs, Barings, Carlyle] industry=[Automobiles]
+   - amado games  :: Amado Trader LLC dba Amado Games LLC
+   - amado trader  :: Amado Trader LLC || Amado Trader LLC dba Amado Games LLC
+   - dominion web solutions  :: Trader Interactive, LLC (fka Dominion Web Solutions, LLC) || Trader Interactive, LLC (fka Dominion Web Solutions LLC)
+   - trader  :: Trader Corporation || Trader Corporation (Canada)
+   - trader interactive  :: Trader Interactive, LLC (fka Dominion Web Solutions, LLC) || Trader Interactive, LLC (fka Dominion Web Solutions LLC)
+C2408 canonical=trafera lenders=[Capital Southwest Corp, Golub, Kennedy Lewis Capital Co] industry=[]
+   - trafera  :: TRAFERA, LLC || TRAFERA, LLC (FKA TRINITY 3, LLC)
+   - trinity  :: Trinity Bidco, Inc. || TRAFERA, LLC (FKA TRINITY 3, LLC)
+C2409 canonical=transcendia lenders=[Audax, New Mountain] industry=[Containers, Packaging & Glass]
+   - containers packaging glass transcendia  :: Containers, Packaging & Glass Transcendia
+   - transcendia  :: Eclipse Topco Holdings, Inc. (fka Transcendia Holdings, Inc.) || Transcendia
+C2410 canonical=transervice logistics lenders=[Whitehorse Finance, Inc.] industry=[]
+   - transervice  :: Transervice Holdings, Inc. (d/b/a Transervice Logistics, Inc.)
+   - transervice logistics  :: Transervice Holdings, Inc. (d/b/a Transervice Logistics, Inc.)
+C2411 canonical=transgo lenders=[PennantPark, Stepstone Private Credit Fund Llc] industry=[Auto Components]
+   - the transgo  :: The TransGo, LLC
+   - transgo  :: Transgo, LLC || TransGo, LLC
+C2412 canonical=transportation insight lenders=[Barings, SLR, Apollo] industry=[Air Freight & Logistics]
+   - transportation insight  :: Transportation Insight, LLC
+   - transportation insight ti  :: Transportation Insight TI Intermediate Holdings, LLC
+C2413 canonical=transportation project44 lenders=[Sixth Street] industry=[Transportation]
+   - project44  :: Project44, Inc
+   - transportation project44  :: Transportation Project44, Inc. || Transportation Project44, Inc
+C2414 canonical=travel with love lenders=[Newtek Business Services Corp.] industry=[]
+   - style the storyteller  :: Travel with Love, LLC dba Style & The Storyteller
+   - travel with love  :: Travel with Love, LLC || Travel with Love, LLC dba Style & The Storyteller
+C2415 canonical=travelperk lenders=[Blackstone, Blue Owl, Hercules Capital, Inc.] industry=[Consumer & Business Services]
+   - perk international  :: Perk International Holdings Ltd || Perk International Holdings Ltd (fka TK Operations Ltd)
+   - tk operations  :: TK Operations Ltd (dba Travelperk, Inc.) || Perk International Holdings Ltd (fka TK Operations Ltd)
+   - travelperk  :: TravelPerk Inc || TravelPerk, Inc.
+C2416 canonical=trc companies lenders=[New Mountain, Audax, Blackstone] industry=[Construction & Engineering]
+   - bolt infrastructure  :: TRC Companies, Inc (fka Bolt Infrastructure Merger Sub, Inc.) || TRC Companies, Inc (fka Bolt Infrastructure Merger Sub, Inc)
+   - energize  :: TRC Companies L.L.C. (fka Energize Holdco LLC) || Energize HoldCo, LLC
+   - exos  :: Energize Holdings Inc dba Exos || Energize Holdings, Inc. (d/b/a Exos)
+   - trc companies  :: TRC Companies LLC || TRC Companies L.L.C. (fka Energize Holdco LLC)
+C2417 canonical=treace medical concepts lenders=[Apollo, SLR] industry=[Health Care Equipment & Supplies]
+   - treace medical concepts  :: Treace Medical Concepts, Inc. || Treace Medical Concepts, Inc
+   - treace treace medical concepts  :: Treace Treace Medical Concepts, Inc.
+C2418 canonical=treads bicycle lenders=[Newtek Business Services Corp.] industry=[]
+   - hodges properties  :: Hodges Properties LLC and Echelon Enterprises Inc dba Treads Bicycle
+   - treads bicycle  :: Hodges Properties LLC and Echelon Enterprises Inc dba Treads Bicycle
+C2419 canonical=trescal lenders=[FS KKR, Apollo] industry=[Commercial & Professional Services]
+   - trescal  :: Trescal SA
+   - trescal ruler r l  :: Trescal Ruler Bidco S.A R.L.
+C2420 canonical=tribute technology investment lenders=[Audax] industry=[Software]
+   - pkware  :: PKWARE
+   - pkware investment  :: PKWARE Investment
+   - pkware tribute technology  :: PKWARE Tribute Technology
+   - tribute technology  :: Tribute Technology
+   - tribute technology investment  :: Tribute Technology Investment
+C2421 canonical=tricorbraun lenders=[Blue Owl, Blackstone, Goldman Sachs] industry=[Containers & Packaging]
+   - containers packaging glass tricorbraun  :: Containers, Packaging & Glass TricorBraun
+   - tricorbraun  :: TricorBraun Holdings, Inc. || Tricorbraun Holdings, Inc.
+C2422 canonical=trillium flow technologies lenders=[Blue Owl, Whitehorse Finance, Inc.] industry=[]
+   - fr flow control cb  :: FR Flow Control CB LLC (dba Trillium Flow Technologies) || FR Flow Control CB LLC
+   - trillium flow technologies  :: FR Flow Control CB LLC (dba Trillium Flow Technologies)
+C2423 canonical=trimark lenders=[Audax] industry=[Capital Equipment]
+   - trimark  :: TriMark
+   - trimark investment  :: TriMark Investment
+C2424 canonical=trinity pharmacy lenders=[Newtek Business Services Corp.] industry=[]
+   - first lone star pharmacy  :: First Lone Star Pharmacy Group LLC || First Lone Star Pharmacy Group II, LLC dba Trinity Pharmacy
+   - trinity pharmacy  :: First Lone Star Pharmacy Group II, LLC dba Trinity Pharmacy
+C2425 canonical=trinseo materials operating sca trinseo materials finance lenders=[FS KKR] industry=[Materials]
+   - styron receivables funding designated activity  :: Styron Receivables Funding Designated Activity Company (FKA Trinseo Materials)
+   - trinseo materials  :: Styron Receivables Funding Designated Activity Company (FKA Trinseo Materials)
+   - trinseo materials operating sca trinseo materials finance  :: Trinseo Materials Operating SCA / Trinseo Materials Finance Inc
+C2426 canonical=trintech lenders=[Morgan Stanley, BlackRock, Barings] industry=[Software]
+   - trintech  :: Trintech, Inc. || Trintech Inc.
+   - trintech tl  :: Trintech Inc. TL
+C2427 canonical=triple bs lenders=[Newtek Business Services Corp.] industry=[]
+   - crews door  :: Triple B's, Inc dba Crews Door Company
+   - triple b s  :: Triple B's, Inc dba Crews Door Company
+   - triple bs  :: Triple Bs Inc
+C2428 canonical=triplepoint lenders=[Stellus, Pgim Private Credit Fund, Whitehorse Finance, Inc.] industry=[]
+   - triple point  :: Triple Point Acquisition Holdings LLC
+   - triplepoint  :: TriplePoint Acquisition Holdings LLC
+   - triplepoint venture growth bdc  :: TriplePoint Venture Growth BDC Corp
+C2429 canonical=triton water lenders=[Ares, Benefit Street, Blackstone] industry=[Food & Beverage]
+   - primo water triton water  :: Primo Water Holdings Inc / Triton Water Holdings Inc
+   - triton water  :: Triton Water Holdings, Inc. || Triton Water Holdings Inc
+C2430 canonical=tronair lenders=[Audax, Golub, Goldman Sachs] industry=[Aerospace & Defense]
+   - tronair  :: Tronair || Tronair Parent, Inc.
+   - tronair 2025  :: Tronair 2025
+   - tronair investment  :: Tronair Investment
+C2431 canonical=tronox lenders=[Churchill, Apollo, Palmer Square Capital Bdc Inc.] industry=[Chemicals]
+   - tronox  :: Tronox Limited
+   - tronox finance  :: Tronox Finance LLC
+   - tronox tronox finance  :: Tronox Tronox Finance LLC
+C2432 canonical=tropical cheese lenders=[Goldman Sachs] industry=[Food Products]
+   - tropical  :: Tropical Bidco, LLC (dba Tropical Cheese)
+   - tropical cheese  :: Tropical Bidco, LLC (dba Tropical Cheese)
+C2433 canonical=tropicana products lenders=[FS KKR, Blue Owl, Fidelity] industry=[Food]
+   - naked juice  :: Naked Juice LLC || Naked Juice, LLC
+   - tropicana  :: Naked Juice LLC (dba Tropicana)
+   - tropicana products  :: Tropicana Products Inc
+C2434 canonical=true breaker services lenders=[Newtek Business Services Corp.] industry=[]
+   - true breaker services  :: True Electrical Services LLC dba True Breaker Services
+   - true electrical services  :: True Electrical Services LLC dba True Breaker Services
+C2435 canonical=true positon manufacturing lenders=[Newtek Business Services Corp.] industry=[]
+   - ren investment  :: Ren Investment Group Inc dba True Positon Manufacturing
+   - true positon manufacturing  :: Ren Investment Group Inc dba True Positon Manufacturing
+C2436 canonical=true scent candle lenders=[Newtek Business Services Corp.] industry=[]
+   - true scent candle  :: Woodstock Enterprises Corp dba True Scent Candle Co, LLC and Bayview Pharmacy, Inc. || Woodstock Enterprises Corp dba True Scent Candle Co
+   - woodstock enterprises  :: Woodstock Enterprises Corp dba True Scent Candle Co, LLC and Bayview Pharmacy, Inc. || Woodstock Enterprises Corp dba True Scent Candle Co
+C2437 canonical=truist insurance lenders=[Blue Owl, Ares, Apollo] industry=[Insurance]
+   - insurance services truist insurance  :: Insurance Services Truist Insurance Holdings, LLC
+   - truist insurance  :: Truist Insurance Holdings, LLC || Truist Insurance Holdings LLC
+C2438 canonical=trunk lenders=[Morgan Stanley, Antares] industry=[Software]
+   - media trunk  :: Media Trunk Acquisition, Inc.
+   - t services trunk  :: T Services Trunk Acquisition, Inc.
+   - trunk  :: Trunk Acquisition, Inc.
+C2439 canonical=trystar lenders=[Goldman Sachs, Senior Credit Investments, Llc, Jefferies Credit Partners Bdc Inc.] industry=[Electrical Equipment]
+   - trystar  :: Trystar, LLC || Trystar
+   - trystar investment  :: Trystar Investment || TryStar Investment
+C2440 canonical=tufin lenders=[Blue Owl, Carlyle, Ares] industry=[Software]
+   - talon  :: Talon MidCo 2 Limited || Talon MidCo 2 Limited (dba Tufin)
+   - tufin  :: Talon MidCo 2 Limited (dba Tufin)
+   - tufin software north america  :: Tufin Software North America, Inc.
+C2441 canonical=turbine engine specialists lenders=[Churchill] industry=[]
+   - turbine engine specialist  :: Turbine Engine Specialist, Inc. || Turbine Engine Specialist, Inc
+   - turbine engine specialists  :: Turbine Engine Specialists, Inc. || Turbine Engine Specialists
+C2442 canonical=turbo lenders=[Morgan Stanley, Carlyle, Varagon Capital Corp] industry=[Insurance]
+   - automobile turbo  :: Automobile Turbo Buyer, Inc.
+   - pgm turbo  :: PGM Holdings Corporation Turbo Buyer, Inc. || PGM Holdings Corporation, Turbo Buyer, Inc.
+   - turbo  :: Turbo Buyer, Inc. || Turbo Buyer, Inc
+C2443 canonical=turkey hill thlp lenders=[Apollo] industry=[Beverage, Food & Tobacco]
+   - turkey hill thip  :: Turkey Hill THIP CO., LLC || Turkey Hill, THIP CO., LLC
+   - turkey hill thlp  :: Turkey Hill THLP CO. LLC || Turkey Hill THLP CO., LLC
+C2444 canonical=tutor my success lenders=[Newtek Business Services Corp.] industry=[]
+   - accelerate educational solutions  :: Accelerate Educational Solutions, LLC dba Tutor My Success
+   - tutor my success  :: Accelerate Educational Solutions, LLC dba Tutor My Success
+C2445 canonical=twinkle toes nanny lenders=[Newtek Business Services Corp.] industry=[]
+   - quandry enterprises  :: Quandry Enterprises LLC dba Twinkle Toes Nanny
+   - twinkle toes nanny  :: Quandry Enterprises LLC dba Twinkle Toes Nanny
+C2446 canonical=twitter x lenders=[Apollo, Diameter Credit Co] industry=[Interactive Media & Services]
+   - twitter  :: Twitter, Inc.
+   - twitter x  :: Twitter X Corp
+C2447 canonical=tyber medical lenders=[OHA, Apollo] industry=[Healthcare, Education and Childcare]
+   - project titan tyber medical  :: Project Titan Tyber Medical LLC
+   - tyber medical  :: Tyber Medical LLC
+C2448 canonical=tyto athene lenders=[PennantPark, Churchill] industry=[IT Services]
+   - flsd tyto athene  :: FLSD Tyto Athene, LLC
+   - tyto athene  :: Tyto Athene, LLC || Tyto Athene
+C2449 canonical=u s renal care lenders=[Pimco Capital Solutions Bdc Corp., Palmer Square Capital Bdc Inc., Oaktree] industry=[Healthcare]
+   - renal care  :: US Renal Care Inc.
+   - u s renal care  :: U.S. Renal Care, Inc. || U S Renal Care Inc
+C2450 canonical=u s silica lenders=[Golub, Barings] industry=[]
+   - u s silica  :: U.S. Silica Company
+   - u s silica metal glass containers  :: U.S. Silica Company, Metal & Glass Containers
+C2451 canonical=u s telepacific lenders=[Main Street, Carlyle, Capital Southwest Corp] industry=[Telecommunications]
+   - telepacific u s telepacific  :: US TELEPACIFIC CORP U.S. TelePacific Corp.
+   - u s telepacific  :: U.S. TelePacific Corp. || U.S. TelePacific Holdings Corp.
+C2452 canonical=u s urology partners lenders=[Ares, Twin Brook, Varagon Capital Corp] industry=[Health Care Providers & Services]
+   - u s urology partners  :: U.S. Urology Partners, LLC || U.S. Urology Partners, LLC and General Atlantic (USU) Blocker Collection Holdco, L.P.
+   - urology partners  :: Urology Partners, LLC
+C2453 canonical=ubreakifix lenders=[Newtek Business Services Corp.] industry=[]
+   - ubif  :: UBIF 86 CO dba UBREAKIFIX
+   - ubreakifix  :: UBIF 86 CO dba UBREAKIFIX
+C2454 canonical=uicc lenders=[Newtek Business Services Corp.] industry=[]
+   - uicc  :: Universal Innovations Consulting and Contracting, LLC dba UICC, LLC
+   - universal innovations consulting  :: Universal Innovations Consulting and Contracting, LLC dba UICC, LLC
+C2455 canonical=ukg lenders=[Hercules Capital, Inc., HPS, Morgan Stanley] industry=[Software]
+   - software  :: Software and Brain Corporation || UKG Inc. (dba Ultimate Software)
+   - streamline healthcare solutions  :: Streamline Healthcare Solutions || Streamline Healthcare Solutions, dba Software
+   - ukg  :: UKG Inc. || UKG, Inc.
+C2456 canonical=ultima health lenders=[Churchill] industry=[]
+   - ultima  :: Ultima
+   - ultima health  :: Ultima Health Holdings, Inc. || Ultima Health Holdings, LLC
+C2457 canonical=unchained labs lenders=[Golub, Apollo] industry=[Healthcare & Pharmaceuticals]
+   - unchained labs  :: Unchained Labs, LLC
+   - unchained labs unchained labs  :: Unchained Labs, Unchained Labs, LLC
+C2458 canonical=under technologies lenders=[Eagle Point Trinity Senior Secured Lending Co, Runway Growth Finance Corp.] industry=[Financial Services]
+   - rho  :: Under Technologies, Inc. (dba Rho)
+   - under technologies  :: Under Technologies, Inc. || Under Technologies, Inc. (dba Rho)
+C2459 canonical=ungerboeck systems international lenders=[AB, Antares] industry=[Software & Tech Services]
+   - ungerboeck systems international  :: Ungerboeck Systems International, LLC || Ungerboeck Systems International LLC
+   - ungerboeck systems international ll  :: Ungerboeck Systems International, LL
+C2460 canonical=unified power lenders=[Goldman Sachs] industry=[Commercial Services & Supplies]
+   - superior up  :: Superior UP Acquisition Corp. (dba Unified Power)
+   - unified power  :: UP Acquisition Corp. (dba Unified Power) || Superior UP Acquisition Corp. (dba Unified Power)
+   - up supplies  :: UP Acquisition Corp. (dba Unified Power) & Supplies
+C2461 canonical=unifrax lenders=[Sixth Street, OHA, Oaktree] industry=[Manufacturing]
+   - asp unifax  :: ASP Unifax Holdings, Inc.
+   - asp unifrax  :: ASP Unifrax Holdings, Inc || ASP Unifrax Holdings, Inc.
+   - unifrax  :: Unifrax Holdings, Inc. || Unifrax
+   - unifrax unifrax  :: Unifrax I LLC / Unifrax Holding Co
+C2462 canonical=unit4 lenders=[Goldman Sachs, Golub, Blue Owl] industry=[Software]
+   - lumen  :: Lumen Bidco 1 Limited || Lumen Bidco 1 Limited (dba Unit4)
+   - unit4  :: Unit4 Group Holding B.V. || Lumen Bidco 1 Limited (dba Unit4)
+C2463 canonical=united airlines lenders=[Benefit Street, Churchill, Blackstone] industry=[Transportation]
+   - united air lines  :: United Air Lines, Inc.
+   - united airlines  :: United Airlines, Inc. || United AirLines, Inc.
+C2464 canonical=united comfort lenders=[Audax] industry=[Consumer]
+   - united air temp  :: United Comfort Group (fka United Air Temp) || United Air Temp
+   - united comfort  :: United Comfort Group (fka United Air Temp)
+C2465 canonical=united flow technologies lenders=[Goldman Sachs, Morgan Stanley, 26North Bdc, Inc.] industry=[Trading Companies & Distributors]
+   - uft  :: UFT Buyer LLC (dba United Flow Technologies) || UFT Buyer LLC
+   - united flow technologies  :: United Flow Technologies Intermediate Holdco II, LLC || UFT Buyer LLC (dba United Flow Technologies)
+C2466 canonical=united risk lenders=[Blue Owl, Ares] industry=[]
+   - diamond mezzanine  :: Diamond Mezzanine 24 LLC (dba United Risk) || Diamond Mezzanine 24 LLC
+   - united risk  :: Diamond Mezzanine 24 LLC (dba United Risk)
+C2467 canonical=united states diversified consumer services ssi lenders=[TCW] industry=[]
+   - school specialty  :: United States Diversified Consumer Services SSI Parent, LLC (fka School Specialty, Inc.) || SSI Parent, LLC (fka School Specialty, Inc.)
+   - ssi  :: SSI Parent, LLC (fka School Specialty, Inc.)
+   - united states diversified consumer services ssi  :: United States Diversified Consumer Services SSI Parent, LLC (fka School Specialty, Inc.)
+C2468 canonical=unitek global services lenders=[Main Street, New Mountain, TCW] industry=[Construction & Engineering]
+   - unitek  :: UniTek Acquisition, Inc.
+   - unitek global services  :: UniTek Global Services, Inc. || UniTek Global Services, Inc
+C2469 canonical=uniti lenders=[Oaktree, Apollo, Pimco Capital Solutions Bdc Corp.] industry=[Diversified Telecommunication Services]
+   - uniti  :: Uniti Group LP || Uniti Group
+   - uniti uniti uniti finance csl capital  :: Uniti Group Inc. Uniti Group LP / Uniti Group Finance Inc / CSL Capital LLC
+   - uniti windstream services  :: Uniti Group Inc. Windstream Services, LLC || Uniti Group Inc. Windstream Services II, LLC
+   - windstream  :: Windstream Holdings Inc
+   - windstream services  :: Windstream Services LLC || Windstream Services, LLC
+C2470 canonical=unity lenders=[Ares, Hercules Capital, Inc., Newtek Business Services Corp.] industry=[]
+   - unity  :: Unity Purchaser, LLC and Unity Ultimate Holdings, LP
+   - unity biotechnology  :: Unity Biotechnology, Inc.
+   - unity worldwide ministries eastern region  :: Unity Worldwide Ministries Eastern Region
+C2471 canonical=universal air conditioner cool lenders=[Apollo] industry=[Automobile Components]
+   - universal air conditioner cool  :: Universal Air Conditioner Cool Buyer, Inc.
+   - wholesale universal air conditioner cool  :: Wholesale Universal Air Conditioner Cool Buyer, Inc.
+C2472 canonical=univision communications lenders=[Blackstone, Ares, Crescent] industry=[Media and Entertainment]
+   - univision communications  :: Univision Communications Inc. || UNIVISION COMMUNICATIONS INC.
+   - univision communications media  :: Univision Communications, Media
+C2473 canonical=uplight uplight lenders=[Apollo] industry=[Software]
+   - uplight  :: Uplight, Inc.
+   - uplight uplight  :: Uplight Uplight, Inc.
+C2474 canonical=upstack lenders=[Morgan Stanley, Stepstone Private Credit Fund Llc, AB] industry=[IT Services]
+   - upstack  :: Upstack Holdco Inc. || UpStack Holdco Inc.
+   - upstack upstack  :: UpStack Upstack Holdco Inc. || Upstack Upstack Holdco Inc.
+C2475 canonical=upstream newco lenders=[Prospect, Fs Specialty Lending Fund, Audax] industry=[Health Care Providers & Services]
+   - upstream  :: Upstream Holdco, Inc.
+   - upstream newco  :: Upstream Newco, Inc.
+   - upstream rehabilitation  :: Upstream Rehabilitation
+C2476 canonical=upstyled properties lenders=[Newtek Business Services Corp.] industry=[]
+   - rest enterprises  :: REST Enterprises Inc dba Upstyled Properties
+   - upstyled properties  :: REST Enterprises Inc dba Upstyled Properties
+C2477 canonical=urban air trampoline adventure park lenders=[Newtek Business Services Corp.] industry=[]
+   - frajovi urban air  :: FRAJOVI Urban Air, LLC dba Urban Air Trampoline& Adventure Park || FRAJOVI Urban Air, LLC dba Urban Air Trampoline & Adventure Park
+   - urban air trampoline adventure park  :: FRAJOVI Urban Air, LLC dba Urban Air Trampoline& Adventure Park || FRAJOVI Urban Air, LLC dba Urban Air Trampoline & Adventure Park
+C2478 canonical=urology management lenders=[PennantPark, Goldman Sachs, SLR] industry=[Health Care Providers & Services]
+   - solaris  :: Solaris (dba Urology Management Holdings, Inc.)
+   - solaris health  :: Urology Management Holdings, Inc. (dba Solaris Health)
+   - solaris oilfield infrastructure  :: Solaris Oilfield Infrastructure Inc
+   - urology management  :: Urology Management Holdings, Inc. || Solaris (dba Urology Management Holdings, Inc.)
+C2479 canonical=us1 petrol lenders=[Newtek Business Services Corp.] industry=[]
+   - haroon baig  :: Haroon Baig,Inc.dba US1 Petrol
+   - us1 petrol  :: Haroon Baig,Inc.dba US1 Petrol
+C2480 canonical=userzoom technologies lenders=[Main Street, Ares, Whitehorse Finance, Inc.] industry=[Technology]
+   - user zoom technologies  :: User Zoom Technologies, Inc.
+   - userzoom technologies  :: UserZoom Technologies Inc || UserZoom Technologies, Inc.
+C2481 canonical=uses lenders=[Prospect] industry=[Commercial Services & Supplies]
+   - strategic chemical solutions  :: Strategic Chemical Solutions Corp. (f/k/a USES Corp.)
+   - uses  :: USES Corp. || Strategic Chemical Solutions Corp. (f/k/a USES Corp.)
+C2482 canonical=usi lenders=[Morgan Stanley, Blackstone, Ares] industry=[Insurance]
+   - compass investors  :: USI, Inc. (fka Compass Investors Inc.) || Compass Investors, Inc.
+   - usi  :: USI, Inc. || USI, Inc. 1
+C2483 canonical=usls lenders=[Barings, Apollo, Carlyle] industry=[Legal Services]
+   - legal support  :: USLS Acquisition, Inc. (f/k/a US Legal Support, Inc.)
+   - usls  :: USLS Acquisition, Inc. || USLS Acquisition, Inc. (f/k/a US Legal Support, Inc.)
+C2484 canonical=usrp lenders=[New Mountain, Blue Owl, Antares] industry=[Professional Services]
+   - kusrp  :: KUSRP Intermediate, Inc. (dba U.S. Retirement and Benefits Partners)
+   - u s retirement  :: USRP Holdings, Inc. (dba U.S. Retirement and Benefits Partners) || KUSRP Intermediate, Inc. (dba U.S. Retirement and Benefits Partners)
+   - usrp  :: USRP Holdings, Inc. || USRP Holdings, Inc. (dba U.S. Retirement and Benefits Partners)
+C2485 canonical=utopian gaming lenders=[Newtek Business Services Corp.] industry=[]
+   - a squared plus investments  :: A-Squared Plus Investments and Properties dba Utopian Gaming
+   - utopian gaming  :: A-Squared Plus Investments and Properties dba Utopian Gaming
+C2486 canonical=vacation rental brands lenders=[Stepstone Private Credit Fund Llc, Bain Capital, Jefferies Credit Partners Bdc Inc.] industry=[Real Estate Services]
+   - awayday  :: Awayday || Vacation Rental Brands, LLC (dba Awayday)
+   - diversified consumer vacation rental brands  :: Diversified Consumer Vacation Rental Brands, LLC (dba Awayday)
+   - vacation rental brands  :: Vacation Rental Brands, LLC || Vacation Rental Brands, LLC (dba Awayday)
+C2487 canonical=valeris lenders=[Blue Owl, Antares, TriplePoint] industry=[Healthcare Providers and Services]
+   - phantom  :: Phantom Purchaser, Inc. || Valeris, Inc. (fka Phantom Purchaser, Inc.)
+   - phantom auto  :: Phantom Auto Inc.
+   - valeris  :: Valeris, Inc. (fka Phantom Purchaser, Inc.) || Valeris, Inc.
+C2488 canonical=valet living lenders=[Goldman Sachs, Antares] industry=[Commercial Services & Supplies]
+   - valet living  :: Valet Waste Holdings, Inc. (dba Valet Living)
+   - valet waste  :: Valet Waste Holdings, Inc. (dba Valet Living) || Valet Waste Holdings, Inc.
+C2489 canonical=valkyrie lenders=[Stepstone Private Credit Fund Llc, Monroe, Churchill] industry=[Construction & Engineering]
+   - valkyrie  :: Valkyrie Buyer, LLC || Valkyrie Intermediate, LLC
+   - valkyrie hill technical solutions  :: Valkyrie / Hill Technical Solutions
+C2490 canonical=valor paytech lenders=[Audax] industry=[Financial Services]
+   - ncna inv financial services merchant industry valor paytech  :: NCNA Inv Financial Services Merchant Industry & Valor PayTech
+   - valor paytech  :: Valor PayTech
+C2491 canonical=valudor products lenders=[Monroe] industry=[]
+   - valudor products  :: Valudor Products LLC
+   - valudor products l l c  :: Valudor Products L L C
+C2492 canonical=vamos lenders=[Morgan Stanley, FS KKR, Goldman Sachs] industry=[Software]
+   - vamos  :: Vamos Bidco, Inc. || Vamos Bidco, Inc. (dba VIP)
+   - vermont information processing  :: Vamos Bidco, Inc. (dba Vermont Information Processing) || Vermont Information Processing Inc
+   - vip  :: Vamos Bidco, Inc. (dba VIP) || Vital Inspection Professionals, Inc. dba VIP
+   - vip vamos  :: VIP Vamos Bidco, Inc.
+   - vital inspection professionals  :: Vital Inspection Professionals, Inc. dba VIP
+C2493 canonical=van houten real22 lenders=[Oaktree] industry=[Real Estate Development]
+   - 112 126 van houten real22  :: 112-126 Van Houten Real22 LLC.
+   - van houten real22  :: Van Houten Real22 LLC
+C2494 canonical=vance ewing lenders=[Newtek Business Services Corp.] industry=[]
+   - the bow barrel sportsmen center  :: Vance Ewing LLC dba The Bow & Barrel Sportsmen Center
+   - vance ewing  :: Vance Ewing LLC || Vance Ewing LLC dba The Bow & Barrel Sportsmen Center
+C2495 canonical=vanco payment solutions lenders=[Morgan Stanley, Golub, Benefit Street] industry=[Software]
+   - vanco  :: Vanco LLC
+   - vanco payment solutions  :: Vanco Payment Solutions, LLC
+C2496 canonical=vango s drive thru lenders=[Newtek Business Services Corp.] industry=[]
+   - skyestate  :: SkyEstate LLC dba Vango's Drive Thru
+   - vango s drive thru  :: SkyEstate LLC dba Vango's Drive Thru
+C2497 canonical=vantor lenders=[Apollo, Audax] industry=[Aerospace & Defense]
+   - vantor  :: Vantor Holdings Inc
+   - vantor investment  :: Vantor Investment
+C2498 canonical=vardiman black lenders=[Morgan Stanley, Goldman Sachs, Commonwealth Credit Partners Bdc I, Inc.] industry=[Health Care Providers & Services]
+   - lcg vardiman black  :: LCG Vardiman Black, LLC (dba Specialty Dental Brands)
+   - specialty dental brands  :: LCG Vardiman Black, LLC (dba Specialty Dental Brands) || Vardiman Black Holdings, LLC (dba Specialty Dental Brands)
+   - vardiman black  :: Vardiman Black Holdings, LLC || Vardiman Black Holdings, LLC (dba Specialty Dental Brands)
+   - vardimanblack  :: VardimanBlack Holdings LLC || VardimanBlack Holdings, LLC
+C2499 canonical=varinem german lenders=[Golub, Sixth Street] industry=[Manufacturing]
+   - varinem german  :: Varinem German BidCo GMBH || Varinem German Midco GMBH
+   - varinem german one stop  :: Varinem German Midco GMBH., One stop || Varinem German Midco GMBH | One stop 2
+C2500 canonical=varsity brands hercules achievement lenders=[Ares, Apollo] industry=[]
+   - varsity brands hercules achievement  :: Varsity Brands Holding Co., Inc., Hercules Achievement, Inc. and BCPE Hercules Holdings, LP
+   - varsity brands hercules achievement varsity brands  :: Varsity Brands Hercules Achievement Inc / Varsity Brands Holding Co Inc
+C2501 canonical=vatica health lenders=[Antares, Bain Capital, Stepstone Private Credit Fund Llc] industry=[Health Care Technology]
+   - vatica health  :: Vatica Health, Inc.
+   - vatica health t l  :: Vatica Health T/L
+C2502 canonical=vaxcare lenders=[Audax, Senior Credit Investments, Llc, Jefferies Credit Partners Bdc Inc.] industry=[Health Care Technology]
+   - vaxcare  :: VaxCare Intermediate II LLC || VaxCare
+   - vaxcare investment  :: VaxCare Investment
+C2503 canonical=vector solutions lenders=[Blue Owl, BlackRock, Antares] industry=[Software]
+   - thunder  :: Thunder Purchaser, Inc. (Vector Solutions) || Thunder Purchaser, Inc.
+   - vector solutions  :: Thunder Purchaser, Inc. (dba Vector Solutions)
+C2504 canonical=vectra ai lenders=[AB, New Mountain] industry=[Software & Tech Services]
+   - vectra  :: Vectra Co.
+   - vectra ai  :: Vectra AI, Inc. || Vectra AI Inc.
+C2505 canonical=veeam software lenders=[Apollo, Blue Owl] industry=[Software]
+   - veeam software  :: VS Buyer LLC (dba Veeam Software)
+   - veeam software vs  :: Veeam Software VS Buyer, LLC
+   - veeam vs  :: Veeam VS Buyer, LLC
+C2506 canonical=vella construction lenders=[Newtek Business Services Corp.] industry=[]
+   - vella construction  :: Vella Construction Enterprises, Inc. dba Vella Construction
+   - vella construction enterprises  :: Vella Construction Enterprises, Inc. dba Vella Construction
+C2507 canonical=velocityehs lenders=[Blue Owl, AB, Owl Rock Capital Corp] industry=[Software & Tech Services]
+   - velocity  :: Velocity Purchaser Corporation || Velocity HoldCo III Inc. (dba VelocityEHS)
+   - velocityehs  :: Velocity HoldCo III Inc. (dba VelocityEHS)
+C2508 canonical=venbrook lenders=[Stellus] industry=[]
+   - venbrook  :: Venbrook Buyer, LLC
+   - venbrook venbrook  :: Venbrook Buyer, LLC, Venbrook Holdings, LLC || Venbrook Buyer, LLC Venbrook Holdings, LLC
+C2509 canonical=venicasa luxe home interiors lenders=[Newtek Business Services Corp.] industry=[]
+   - luxury furniture  :: Luxury Furniture, Inc.dba Venicasa & Luxe Home Interiors
+   - venicasa luxe home interiors  :: Luxury Furniture, Inc.dba Venicasa & Luxe Home Interiors
+C2510 canonical=vensure employer services lenders=[Morgan Stanley, Stepstone Private Credit Fund Llc, Blue Owl] industry=[Business Services]
+   - vensure employee services  :: Vensure Employee Services, Inc.
+   - vensure employer services  :: Vensure Employer Services, Inc. || Vensure Employer Services Inc
+C2511 canonical=venture roastery lenders=[Newtek Business Services Corp.] industry=[]
+   - venture coffee  :: Venture Coffee Company, LLC, dba Venture Roastery || Venture Coffee Company, LLC dba Venture Roastery
+   - venture roastery  :: Venture Coffee Company, LLC, dba Venture Roastery || Venture Coffee Company, LLC dba Venture Roastery
+C2512 canonical=venture x parsippany lenders=[Newtek Business Services Corp.] industry=[]
+   - daftarnow  :: Daftarnow Inc dba Venture X Parsippany
+   - venture x parsippany  :: Daftarnow Inc dba Venture X Parsippany
+C2513 canonical=venzix lenders=[Newtek Business Services Corp.] industry=[]
+   - venzix  :: Venzix Ventures Inc. dba Venzix
+   - venzix ventures  :: Venzix Ventures Inc. dba Venzix
+C2514 canonical=veonet lenders=[Blackstone] industry=[]
+   - veonet  :: Veonet GmbH
+   - veonet lense  :: Veonet Lense, GmbH || Veonet Lense GmbH
+C2515 canonical=vera moore cosmetics lenders=[Newtek Business Services Corp.] industry=[]
+   - premium marketing  :: Premium Marketing Co. Inc. dba Vera Moore Cosmetics
+   - vera moore cosmetics  :: Premium Marketing Co. Inc. dba Vera Moore Cosmetics
+C2516 canonical=veracruz shabo waterfalls quick lube lenders=[Newtek Business Services Corp.] industry=[]
+   - veracruz shabo waterfalls quick lube  :: Veracruz Shabo, LLC Waterfalls Quick Lube LLC , LLC and Bayview Pharmacy, Inc. || Veracruz Shabo, LLC(EPC) Waterfalls Quick Lube LLC (OC)
+   - waterfalls quick lube  :: Waterfalls Quick Lube LLC and Veracruz Shabo LLC
+C2517 canonical=veranda house senior living lenders=[Newtek Business Services Corp.] industry=[]
+   - living centers  :: Living Centers Inc. dba Veranda House Senior Living
+   - veranda house senior living  :: Living Centers Inc. dba Veranda House Senior Living
+C2518 canonical=verdantas lenders=[Morgan Stanley, Monroe, New Mountain] industry=[Professional Services]
+   - verdantas  :: Verdantas, LLC || Verdantas LLC
+   - verdantas senior secured loans  :: Verdantas LLC, Senior Secured Loans LLC (Delayed Draw)
+C2519 canonical=verdi pizza lenders=[Newtek Business Services Corp.] industry=[]
+   - global enterprises  :: Global Enterprises LLC dba Verdi Pizza
+   - verdi pizza  :: Global Enterprises LLC dba Verdi Pizza
+C2520 canonical=veregy consolidated lenders=[Blackstone, Main Street, Audax] industry=[]
+   - veregy  :: Veregy
+   - veregy consolidated  :: Veregy Consolidated, Inc. || VEREGY CONSOLIDATED, INC.
+C2521 canonical=veriforce lenders=[FS KKR, Golub, Blue Owl] industry=[Software & Services]
+   - pec veriforce  :: Project Power Buyer, LLC (dba PEC-Veriforce)
+   - project power  :: Project Power Buyer, LLC || Project Power Buyer, LLC (dba PEC-Veriforce)
+   - veriforce  :: Veriforce LLC
+C2522 canonical=veritas lenders=[Monroe, Morgan Stanley, Oaktree] industry=[Software]
+   - veritas  :: Veritas Buyer, LLC and DecisionHR Holdings, Inc. || Veritas US, Inc.
+   - veritas prime  :: Veritas Prime LLC
+C2523 canonical=veritext lenders=[Benefit Street, Audax, Owl Rock Core Income Corp.] industry=[Business Services]
+   - veritext  :: Veritext || VT Topco, Inc. (dba Veritext)
+   - veritext business services  :: Veritext Corp., Business Services
+C2524 canonical=veritiv lenders=[Goldman Sachs, BlackRock, Muzinich Corporate Lending Income Fund, Inc.] industry=[Distributors]
+   - veritiv  :: Veritiv Corporation || Veritiv Corp.
+   - veritiv operating  :: Veritiv Operating Co. || Veritiv Operating Co
+C2525 canonical=vermont aus lenders=[Blue Owl, Golub, HPS] industry=[Retailing]
+   - greencross  :: Greencross (Vermont Aus Pty Ltd)
+   - greencross vermont aus  :: Greencross Vermont Aus Pty Ltd
+   - vermont aus  :: Vermont Aus Pty Ltd || Vermont Aus Pty Ltd.
+C2526 canonical=versatile styles lenders=[Newtek Business Services Corp.] industry=[]
+   - marcus horn  :: Marcus Horn dba Versatile Styles and Cuts
+   - versatile styles  :: Marcus Horn dba Versatile Styles and Cuts
+C2527 canonical=verscend lenders=[Churchill, Blackstone, Ares] industry=[Commercial Services & Supplies]
+   - verscend  :: Verscend Holding Corp. || Verscend Holding Corp (Cotiviti)
+   - verscend cotiviti  :: Verscend Cotiviti, Inc.
+   - verscend technologies  :: Verscend Technologies
+C2528 canonical=vertellus lenders=[Audax] industry=[Chemicals, Plastics & Rubber]
+   - vertellus  :: Vertellus
+   - vertellus investment  :: Vertellus Investment
+C2529 canonical=vertex aerospace services lenders=[Blackstone, Blue Owl, Apollo] industry=[Aerospace & Defense]
+   - v2x  :: Vertex Aerospace Services Corp. (dba V2X)
+   - vertex aerospace services  :: Vertex Aerospace Services Corp. || Vertex Aerospace Services LLC
+C2530 canonical=vertexone lenders=[Runway Growth Finance Corp., BC Partners, Portman Ridge Finance Corp] industry=[Application]
+   - vertexone  :: VTX Intermediate Holdings, Inc. (dba VertexOne)
+   - vtx  :: VTX Intermediate Holdings, Inc. || VTX Intermediate Holdings, Inc. (dba VertexOne)
+C2531 canonical=vertical bridge lenders=[OHA, Goldman Sachs] industry=[Wireless Telecommunication Services]
+   - vb s1 issuer  :: VB-S1 ISSUER, LLC (dba Vertical Bridge)
+   - vertical bridge  :: Vertical Bridge, LLC || VB-S1 ISSUER, LLC (dba Vertical Bridge)
+C2532 canonical=vetcor professional practices lenders=[FS KKR, HPS, Antares] industry=[Health Care Equipment & Services]
+   - vetcor  :: VetCor Group Holdings LLC || Vetcor Group Holdings LLC
+   - vetcor professional practices  :: VetCor Professional Practices LLC
+C2533 canonical=veterans fence lenders=[Newtek Business Services Corp.] industry=[]
+   - jonathan j klaczik  :: Jonathan J Klaczik LLC dba Veterans Fence Company
+   - veterans fence  :: Jonathan J Klaczik LLC dba Veterans Fence Company
+C2534 canonical=vhagar lenders=[Monroe, AB] industry=[Software & Tech Services]
+   - vhagar  :: Vhagar Purchaser, LLC || Vhagar Purchaser, LLC.
+   - vhagar senior secured loans  :: Vhagar Purchaser, LLC, Senior Secured Loans LLC (Revolver) || Vhagar Purchaser, LLC, Senior Secured Loans LLC (Delayed Draw)
+C2535 canonical=viant medical lenders=[Ares, Goldman Sachs, New Mountain] industry=[Health Care Equipment & Supplies]
+   - medplast  :: MedPlast Holdings Inc. Viant Medical Holdings, Inc. (fka MedPlast Holdings, Inc.) || Medplast Holdings, Inc.
+   - medplast viant medical  :: MedPlast Holdings Inc. Viant Medical Holdings, Inc. (fka MedPlast Holdings, Inc.)
+   - viant medical  :: Viant Medical Holdings, Inc. || Viant Medical Holdings, Inc. (fka Medplast Holdings, Inc.)
+C2536 canonical=viapath technologies lenders=[Prospect, Portman Ridge Finance Corp, Cion Investment Corp] industry=[Diversified Telecommunication Services]
+   - global tel link  :: Global Tel*Link Corporation || Global Tel*Link Corporation (d/b/a ViaPath Technologies)
+   - viapath technologies  :: Global Tel*Link Corporation (d/b/a ViaPath Technologies) || Global Tel*Link Corporation (d/b/a ViaPath Technologies.)
+C2537 canonical=vib trade receivables dac lenders=[FS KKR, Barings, Palmer Square Capital Bdc Inc.] industry=[Materials]
+   - vib trade receivables dac  :: VIB Trade Receivables DAC (FKA Vibrantz Technologies Inc)
+   - vibrantz technologies  :: Vibrantz Technologies Inc. || VIB Trade Receivables DAC (FKA Vibrantz Technologies Inc)
+C2538 canonical=victorias secret lenders=[Pimco Capital Solutions Bdc Corp.] industry=[Retailers]
+   - victorias secret  :: Victorias Secret & Co.
+   - victorias secret initial term loan  :: Victorias Secret & Co Initial Term Loan
+C2539 canonical=victors lenders=[Morgan Stanley, FS KKR, Apollo] industry=[IT Services]
+   - service express  :: Victors Purchaser, LLC (dba Service Express) || Service Express Inc
+   - service express victors  :: Service Express Victors Purchaser, LLC || Service Express VICTORS PURCHASER, LLC
+   - victors  :: Victors Purchaser, LLC || Victors Purchaser, LLC (dba Service Express)
+   - victors ccc  :: Victors CCC Buyer, LLC || Victors CCC Buyer LLC (CrossCountry Consulting)
+C2540 canonical=village car wash lenders=[Newtek Business Services Corp.] industry=[]
+   - nikobella properties  :: Nikobella Properties LLC and JPO Inc dba Village Car Wash
+   - village car wash  :: Nikobella Properties LLC and JPO Inc dba Village Car Wash
+C2541 canonical=village park daycare lenders=[Newtek Business Services Corp.] industry=[]
+   - shlama two  :: Shlama Two LLC dba Village Park Daycare
+   - village park daycare  :: Shlama Two LLC dba Village Park Daycare
+C2542 canonical=village pet care lenders=[Apollo] industry=[Specialty Retail]
+   - specialty retail  :: Village Pet Care, LLC dba Specialty Retail
+   - village pet care  :: Village Pet Care, LLC || Village Pet Care, LLC dba Specialty Retail
+C2543 canonical=villela cpa pl lenders=[Newtek Business Services Corp.] industry=[]
+   - villela cpa pl  :: Villela CPA PL
+   - villela cpa pllc  :: VILLELA CPA PLLC
+C2544 canonical=vintage views bar lenders=[Newtek Business Services Corp.] industry=[]
+   - vines bines  :: Vines & Bines, LLC dba Vintage Views Bar
+   - vintage views bar  :: Vines & Bines, LLC dba Vintage Views Bar
+C2545 canonical=violin guernsey lenders=[Apollo, Oaktree, HPS] industry=[Financial Services]
+   - evelyn violin guernsey  :: Evelyn Violin Finco Guernsey Limited
+   - violin guernsey  :: Violin Finco Guernsey Limited
+C2546 canonical=vip services lenders=[Newtek Business Services Corp.] industry=[]
+   - vip lawn care services  :: VIP Lawn Care Services LLC dba VIP Services
+   - vip services  :: VIP Lawn Care Services LLC dba VIP Services
+C2547 canonical=virgin media bristol lenders=[Antares, Benefit Street, Goldman Sachs] industry=[Telecommunication Services]
+   - virgin media bristol  :: Virgin Media Bristol LLC || Virgin Media Bristol, LLC
+   - virgin media bristor  :: Virgin Media Bristor LLC
+C2548 canonical=visante lenders=[First Eagle Private Credit Fund] industry=[Health Care Technology]
+   - visante  :: Visante Acquisition, LLC || Visante Acquisition LLC
+   - visante acuqisition  :: Visante Acuqisition, LLC
+C2549 canonical=vision solutions lenders=[Blackstone, Morgan Stanley, OHA] industry=[IT Services]
+   - precisely  :: Precisely
+   - precisely investment  :: Precisely Investment
+   - precisely software  :: Precisely Software Incorporated || Precisely Software Inc
+   - vision solutions  :: Vision Solutions, Inc. || Vision Solutions Inc.
+C2550 canonical=visor lenders=[Audax] industry=[Health Care Equipment & Supplies]
+   - h p visor  :: H&P Visor Buyer, Inc.
+   - visor  :: Visor Buyer, Inc.
+C2551 canonical=vistage international lenders=[Blue Owl, Audax, Churchill] industry=[]
+   - vistage  :: Vistage
+   - vistage international  :: Vistage International, Inc. || Vistage International, Inc
+   - vistage worldwide  :: Vistage Worldwide, Inc. || Vistage Worldwide Inc
+C2552 canonical=vital lenders=[Barings, Blue Owl, Stepstone Private Credit Fund Llc] industry=[Health Care Services]
+   - vital  :: Vital Purchaser, LLC || Vital Bidco AB (dba Vitamin Well)
+   - vitamin well  :: Vital Bidco AB (dba Vitamin Well)
+C2553 canonical=vixxo vixxo lenders=[Apollo] industry=[Commercial Services & Supplies]
+   - vixxo  :: Vixxo Corporation
+   - vixxo vixxo  :: Vixxo Vixxo Corporation
+C2554 canonical=vizient lenders=[Blackstone, Apollo, Goldman Sachs] industry=[Health Care Providers & Services]
+   - vizient  :: Vizient, Inc.
+   - vizient vizient  :: Vizient Vizient, Inc.
+C2555 canonical=volt lenders=[Monroe, Goldman Sachs] industry=[Independent Power and Renewable Electricity Producers]
+   - power factors  :: Volt Bidco, Inc. (dba Power Factors)
+   - volt  :: Volt Bidco, Inc. (dba Power Factors) || Volt Bidco, Inc.
+C2556 canonical=voltron lenders=[BlackRock, Stepstone Private Credit Fund Llc, Varagon Capital Corp] industry=[Diversified Support Services]
+   - charlie rf voltron  :: Charlie RF Voltron Acquisition, Inc.
+   - voltron  :: Voltron Purchaser, LLC
+C2557 canonical=volusia county towing lenders=[Newtek Business Services Corp.] industry=[]
+   - thomson enterprises  :: Thomson Holdings Enterprises LLC dba Volusia County Towing
+   - volusia county towing  :: Thomson Holdings Enterprises LLC dba Volusia County Towing
+C2558 canonical=voyager lenders=[HPS, BlackRock, Crescent] industry=[Hotels, Restaurants and Leisure]
+   - igt everi  :: Voyager Parent LLC (f/k/a IGT/Everi)
+   - voyager  :: Voyager Parent LLC || Voyager Parent, LLC
+C2559 canonical=vp deliver lenders=[Sound Point Direct Lending Bdc, Fidelity, Blackstone] industry=[Capital Equipment]
+   - building products vp deliver  :: Building Products Vp Deliver Parent, Inc || Building Products Vp Deliver Parent, Inc.
+   - deliver  :: Deliver Buyer, Inc.
+   - vp deliver  :: VP Deliver Parent Inc || Vp Deliver Parent, Inc.
+C2560 canonical=vrc companies lenders=[Morgan Stanley, Goldman Sachs, Stepstone Private Credit Fund Llc] industry=[Commercial Services & Supplies]
+   - vital records control  :: VRC Companies, LLC (dba Vital Records Control) || Vital Records Control (Delayed Draw)
+   - vrc companies  :: VRC Companies, LLC || VRC Companies, LLC (dba Vital Records Control)
+C2561 canonical=vrs lenders=[Antares, Golub, PennantPark] industry=[Transportation Infrastructure]
+   - liquidtech  :: VRS Buyer, Inc. (dba LiquidTech)
+   - vrs  :: VRS Buyer, Inc. || VRS Buyer, Inc. (dba LiquidTech)
+C2562 canonical=vsbl lenders=[Newtek Business Services Corp.] industry=[]
+   - paul genzink  :: Paul Genzink LLC dba VSBL
+   - vsbl  :: Paul Genzink LLC dba VSBL
+C2563 canonical=vt doors n more lenders=[Newtek Business Services Corp.] industry=[]
+   - ricky w kent  :: Ricky W. Kent dba VT-Doors-N-More
+   - vt doors n more  :: Ricky W. Kent dba VT-Doors-N-More
+C2564 canonical=vytalogy wellness lenders=[FS KKR] industry=[Household & Personal Products]
+   - jarrow formulas  :: Vytalogy Wellness LLC (fka Jarrow Formulas Inc) || Jarrow Formulas Inc
+   - vytalogy wellness  :: Vytalogy Wellness LLC (fka Jarrow Formulas Inc)
+C2565 canonical=w r grace lenders=[BlackRock, Golub, Apollo] industry=[Chemicals]
+   - w r grace  :: W. R. Grace Holdings LLC || W.R. Grace Holdings LLC
+   - wr grace  :: Wr Grace Holding LLC || WR Grace Holdings, LLC
+C2566 canonical=waddell s riverside funeral directors lenders=[Newtek Business Services Corp.] industry=[]
+   - crux solutions  :: Crux Solutions LLC dba Waddell's Riverside Funeral Directors || Crux Solutions, LLC
+   - waddell s riverside funeral directors  :: Crux Solutions LLC dba Waddell's Riverside Funeral Directors
+C2567 canonical=wagner sons lenders=[Newtek Business Services Corp.] industry=[]
+   - wagner  :: Wagner LLC
+   - wagner sons  :: Wagner & Sons Inc
+C2568 canonical=walkers lenders=[Goldman Sachs, BlackRock] industry=[Professional Services]
+   - corinthia  :: Corinthia Bidco Limited (Walkers Professional Services) || Corinthia Bidco Limited (dba Walkers)
+   - walkers  :: Corinthia Bidco Limited (dba Walkers)
+C2569 canonical=walter s wedding wh borrowerco lenders=[Apollo] industry=[Hotels, Restaurants & Leisure]
+   - walter s wedding wh borrowerco  :: Walter's Wedding WH BorrowerCo, LLC
+   - walter s wh borrowerco  :: Walter's WH BorrowerCo, LLC
+C2570 canonical=wash and dry laundrymat lenders=[Newtek Business Services Corp.] industry=[]
+   - maximo canot  :: Maximo Canot dba Wash and Dry Laundrymat
+   - wash and dry laundrymat  :: Maximo Canot dba Wash and Dry Laundrymat
+C2571 canonical=washington heights manor lenders=[Newtek Business Services Corp.] industry=[]
+   - washington heights manor  :: Worldwide Estate, Inc. dba Washington Heights Manor, LLC and Bayview Pharmacy, Inc. || Worldwide Estate, Inc. dba Washington Heights Manor
+   - worldwide estate  :: Worldwide Estate, Inc. dba Washington Heights Manor, LLC and Bayview Pharmacy, Inc. || Worldwide Estate, Inc. dba Washington Heights Manor
+C2572 canonical=wasp barcode technologies lenders=[Fidus Investment Corp] industry=[Information Technology Services]
+   - informatics  :: Informatics Holdings, Inc. (dba Wasp Barcode Technologies)
+   - ncna inv informatics  :: NCNA Inv Informatics Holdings, Inc. (dba Wasp Barcode Technologies)
+   - wasp barcode technologies  :: Informatics Holdings, Inc. (dba Wasp Barcode Technologies) || NCNA Inv Informatics Holdings, Inc. (dba Wasp Barcode Technologies)
+C2573 canonical=wasteology transportation lenders=[Stone Point, Stepstone Private Credit Fund Llc] industry=[Environmental & Facilities Services]
+   - wasteology transporation  :: Wasteology Group Transporation LLC
+   - wasteology transportation  :: Wasteology Group Transportation, LLC
+C2574 canonical=wastewater transport services lenders=[Fidus Investment Corp] industry=[Environmental Industries]
+   - american allwaste  :: American AllWaste LLC (dba WasteWater Transport Services)
+   - ncna inv american allwaste  :: NCNA Inv American AllWaste LLC (dba WasteWater Transport Services)
+   - wastewater transport services  :: American AllWaste LLC (dba WasteWater Transport Services) || NCNA Inv American AllWaste LLC (dba WasteWater Transport Services)
+C2575 canonical=watchtower lenders=[PennantPark] industry=[Electronic Equipment, Instruments, and Components]
+   - flsd watchtower  :: FLSD Watchtower Buyer, LLC
+   - watchtower  :: Watchtower Buyer, LLC || Watchtower Intermediate, LLC
+C2576 canonical=water lenders=[Churchill, Monroe, Blackstone] industry=[Environmental & Facilities Services]
+   - summit restoration  :: Summit Restoration Group, LLC (fka Water Buyer, LLC)
+   - water  :: USA Water Intermediate Holdings, LLC || Water Holdings Acquisition LLC
+C2577 canonical=wattbridge lenders=[Fs Specialty Lending Fund, Fs Energy & Power Fund] industry=[EnergyPower]
+   - energypower  :: Wattbridge Inc., dba EnergyPower
+   - wattbridge  :: Wattbridge Inc. || Wattbridge, Inc.
+C2578 canonical=waystar technologies lenders=[Blackstone, Ares, New Mountain] industry=[Health Care Technology]
+   - navicure  :: Waystar Technologies, Inc. (F/K/A Navicure, Inc.) || Navicure, Inc.
+   - waystar  :: Waystar
+   - waystar navicure  :: Waystar Navicure, Inc.
+   - waystar technologies  :: Waystar Technologies, Inc. || Waystar Technologies Inc
+C2579 canonical=wcg lenders=[Benefit Street, Antares, Goldman Sachs] industry=[Healthcare Providers and Services]
+   - da vinci  :: Da Vinci Purchaser Corp. || WCG Intermediate Corp. (f/k/a Da Vinci Purchaser Corp.) (dba WCG)
+   - da vinci films  :: DA VINCI FILMS LLC dba MEATPACKING PRODUCTIONS
+   - meatpacking productions  :: DA VINCI FILMS LLC dba MEATPACKING PRODUCTIONS
+   - wcg  :: WCG Intermediate Corp. || WCG Purchaser Corp.
+C2580 canonical=wealth enhancement lenders=[New Mountain, FS KKR, Golub] industry=[Financial Services]
+   - diversified financial services wealth enhancement  :: Diversified Financial Services Wealth Enhancement Group, LLC || Diversified Financial Services Wealth Enhancement Group
+   - finance wealth enhancement  :: Finance Wealth Enhancement Group (WEG) || Finance Wealth Enhancement Group
+   - ta weg  :: TA/WEG Holdings, LLC || TA/WEG Intermediate Holdings, LLC
+   - wealth enhamcement  :: Wealth Enhamcement Group, LLC
+   - wealth enhancement  :: Wealth Enhancement Group, LLC || Wealth Enhancement Group (WEG)
+C2581 canonical=webcentral lenders=[Bain Capital] industry=[]
+   - business webcentra  :: Business Webcentra
+   - business webcentral  :: Business Webcentral
+   - webcentral  :: Webcentral
+C2582 canonical=webpros lenders=[FS KKR, Blue Owl, Ares] industry=[Software & Services]
+   - webpros  :: WebPros Holding Sarl
+   - webpros luxembourg  :: Webpros Luxembourg Sarl || Webpros Luxembourg S.a.r.l.
+C2583 canonical=wedgewood weddings lenders=[FS KKR, Ares, Blue Owl] industry=[Consumer Services]
+   - eternal  :: Eternal Buyer, LLC (dba Wedgewood Weddings)
+   - eternal aus  :: Eternal Aus Bidco Pty Ltd
+   - wedgewood weddings  :: Eternal Buyer, LLC (dba Wedgewood Weddings) || Wedgewood Weddings
+C2584 canonical=weeping willow kennels lenders=[Newtek Business Services Corp.] industry=[]
+   - weeping willow kennel  :: Weeping Willow Kennel Inc
+   - weeping willow kennels  :: Weeping Willow Kennels, Inc. || Weeping Willow Kennels, Inc and Aileen N Black
+C2585 canonical=welding works lenders=[Newtek Business Services Corp.] industry=[]
+   - rwt  :: RWT Corporation dba Welding Works
+   - welding works  :: RWT Corporation dba Welding Works
+C2586 canonical=wellful lenders=[OFS, Prospect, Onex Direct Lending Bdc Fund] industry=[Consumer Goods]
+   - kns  :: Wellful Inc. (F/K/A KNS Acquisition Corp.) || KNS Acquisition Corp.
+   - wellful  :: Wellful Inc. || Wellful Inc. (F/K/A KNS Acquisition Corp.)
+   - wllful  :: Wllful, Inc. (F/K/A KNS Acquisition Corp.)
+C2587 canonical=wellgreens lenders=[Chicago Atlantic Bdc, Inc.] industry=[Cannabis]
+   - wellgreens  :: Wellgreens
+   - wellgreens 2  :: Wellgreens 2.0, LLC
+C2588 canonical=wellington lenders=[Ares] industry=[]
+   - wellington  :: Wellington Bidco Inc. and Wellington TopCo LP || Wellington Bidco Inc. and Wellington TopCo LP, Class A-2 preferred units
+   - wellington altus financial  :: Wellington-Altus Financial Inc.
+C2589 canonical=wellpath lenders=[Prospect, Ares, Fs Specialty Lending Fund] industry=[Health Care Providers & Services]
+   - ccs cmgc  :: CCS-CMGC Holdings, Inc. || Wellpath Holdings, Inc. (f/k/a CCS-CMGC Holdings, Inc.)
+   - correct care solutions  :: Wellpath Holdings, Inc. (f/k/a Correct Care Solutions Group Holdings, LLC)
+   - wellpath  :: Wellpath Holdings, Inc. || Wellpath Holdings, Inc. (f/k/a CCS-CMGC Holdings, Inc.)
+C2590 canonical=wellspring pharmaceutical lenders=[Churchill] industry=[]
+   - wellspring  :: Wellspring || Wellspring (Delayed Draw)
+   - wellspring pharmaceutical  :: Wellspring Pharmaceutical Corporation || Wellspring Pharmaceutical
+C2591 canonical=welocalize lenders=[Manulife Private Credit Fund, Carlyle, Antares] industry=[Professional services]
+   - t services welocalize  :: T Services Welocalize, Inc.
+   - welocalize  :: WeLocalize, Inc. || Welocalize, Inc.
+C2592 canonical=wesco lenders=[OHA, Silver Point, Golub] industry=[Industrial Products & Services]
+   - paint  :: Paint Intermediate III, LLC || Paint Intermediate III LLC
+   - wesco  :: Wesco Group LLC || Paint Intermediate III LLC (dba Wesco Group)
+   - wesco aircraft  :: Wesco Aircraft Holdings Inc
+C2593 canonical=west falmouth market lenders=[Newtek Business Services Corp.] industry=[]
+   - dtj enterprises  :: DTJ Enterprises, Inc dba West Falmouth Market
+   - west falmouth market  :: DTJ Enterprises, Inc dba West Falmouth Market
+C2594 canonical=west loop ups store lenders=[Newtek Business Services Corp.] industry=[]
+   - paketo  :: Paketo LLC dba West Loop UPS Store
+   - west loop ups store  :: Paketo LLC dba West Loop UPS Store
+C2595 canonical=west seattle bowl lenders=[Newtek Business Services Corp.] industry=[]
+   - 20th century lanes  :: 20th Century Lanes, Inc dba West Seattle Bowl
+   - west seattle bowl  :: 20th Century Lanes, Inc dba West Seattle Bowl
+C2596 canonical=western s smokehouse lenders=[Fidus Investment Corp] industry=[Consumer Products]
+   - western s smokehouse  :: Western's Smokehouse, LLC
+   - westerns smokehouse  :: Westerns Smokehouse, LLC
+C2597 canonical=westinghouse electric lenders=[Whitehorse Finance, Inc., Apollo, Kayne Anderson] industry=[Electric Utilities]
+   - w electric  :: W Electric Intermediate Holdings, LLC || W Electric Intermediate Holdings, LLC (d/b/a Westinghouse Electric Corporation)
+   - westinghouse  :: Westinghouse (Wec US Holdings LTD)
+   - westinghouse brookfield wec  :: Westinghouse Brookfield WEC Holdings Inc.
+   - westinghouse electric  :: W Electric Intermediate Holdings, LLC (d/b/a Westinghouse Electric Corporation)
+C2598 canonical=westside bowl lenders=[Newtek Business Services Corp.] industry=[]
+   - unpainted arizona  :: Unpainted Arizona, LLC dba Westside Bowl
+   - westside bowl  :: Unpainted Arizona, LLC dba Westside Bowl
+C2599 canonical=westside quick services lenders=[Newtek Business Services Corp.] industry=[]
+   - westside quick services  :: Westside Quick Services
+   - westside quick services liability  :: Westside Quick Services LIMITED LIABILITY COMPANY
+C2600 canonical=wharf street ratings lenders=[BlackRock, Stone Point, Stepstone Private Credit Fund Llc] industry=[Diversified Financial Services]
+   - capital markets wharf street rating  :: Capital Markets Wharf Street Rating Acquisition, LLC (KBRA)
+   - wharf street rating  :: Wharf Street Rating Acquisition LLC (KBRA)
+   - wharf street ratings  :: Wharf Street Ratings Acquisition LLC || Wharf Street Ratings Acquisition, LLC
+C2601 canonical=whatabrands lenders=[Blackstone, Ares, BlackRock] industry=[Hotels, Restaurants & Leisure]
+   - whatabrands  :: Whatabrands LLC || Whatabrands, LLC
+   - whataburger restaurants  :: Whatabrands LLC (dba Whataburger Restaurants LLC)
+C2602 canonical=when work lenders=[Blue Owl, Owl Rock Capital Corp, Owl Rock Capital Corp Iii] industry=[]
+   - bcto wiw  :: BCTO WIW Holdings, Inc. (dba When I Work)
+   - when work  :: When I Work, Inc. || BCTO WIW Holdings, Inc. (dba When I Work)
+C2603 canonical=whetstone upholstery lenders=[Newtek Business Services Corp.] industry=[]
+   - avery management  :: Avery Management Inc. dba Whetstone Upholstery
+   - whetstone upholstery  :: Avery Management Inc. dba Whetstone Upholstery
+C2604 canonical=whistler lenders=[Monroe, Goldman Sachs, Ares] industry=[Energy Equipment & Services]
+   - whistler  :: Whistler Parent Holdings III, Inc. || Whistler Parent Holdings I I I, Inc.
+   - whitewater whistler  :: Whitewater Whistler Holdings, LLC || WhiteWater Whistler Holdings, LLC
+C2605 canonical=whitcraft lenders=[Barings, Bain Capital, Audax] industry=[Aerospace & Defense]
+   - whitcraft  :: Whitcraft Holdings, Inc. || Whitcraft LLC
+   - whitcraft investment  :: Whitcraft Investment
+   - whitcraft paradigm  :: Whitcraft-Paradigm
+C2606 canonical=white label communication lenders=[Fidus Investment Corp, Twin Brook] industry=[Information Technology Services]
+   - white label communication  :: White Label Communication, LLC
+   - white label communications  :: White Label Communications,LLC
+C2607 canonical=white lotus home lenders=[Newtek Business Services Corp.] industry=[]
+   - panditos  :: Panditos LLC dba White Lotus Home
+   - white lotus home  :: Panditos LLC dba White Lotus Home
+C2608 canonical=whitestone home furnishings lenders=[Commonwealth Credit Partners Bdc I, Inc., Whitehorse Finance, Inc.] industry=[Consumer Durables & Apparel]
+   - saatva  :: Whitestone Home Furnishings, LLC (d/b/a Saatva, Inc.)
+   - whitestone home furnishings  :: Whitestone Home Furnishings, LLC || Whitestone Home Furnishings, LLC (d/b/a Saatva, Inc.)
+C2609 canonical=whole beauty bar lenders=[Newtek Business Services Corp.] industry=[]
+   - cabridor  :: Cabridor LLC dba Whole Beauty Bar
+   - whole beauty bar  :: Cabridor LLC dba Whole Beauty Bar
+C2610 canonical=wholesale chex finer foods lenders=[Bain Capital] industry=[]
+   - chex finer foods  :: Chex Finer Foods, LLC
+   - finer foods  :: Finer Foods, LLC
+   - wholesale chex finer foods  :: Wholesale Chex Finer Foods, LLC
+C2611 canonical=wi fi surveyors lenders=[Newtek Business Services Corp.] industry=[]
+   - on spot techs  :: On Spot Techs Ltd dba Wi-Fi Surveyors
+   - wi fi surveyors  :: On Spot Techs Ltd dba Wi-Fi Surveyors
+C2612 canonical=wibaux general store lenders=[Newtek Business Services Corp.] industry=[]
+   - wibaux general store  :: Wibaux Industries, L.L.C. dba Wibaux General Store
+   - wibaux industries  :: Wibaux Industries, L.L.C. dba Wibaux General Store
+C2613 canonical=wideopenwest finance lenders=[Ares, Oaktree, Churchill] industry=[Cable & Satellite]
+   - wideopenwest  :: WideOpenWest Inc
+   - wideopenwest finance  :: WideOpenWest Finance, LLC || WideOpenWest Finance LLC
+C2614 canonical=wilbur wholesale foods lenders=[Newtek Business Services Corp.] industry=[]
+   - marketplace  :: Marketplace Inc dba Wilbur Wholesale Foods
+   - wilbur wholesale foods  :: Marketplace Inc dba Wilbur Wholesale Foods
+C2615 canonical=wildbrain lenders=[Apollo, Fs Specialty Lending Fund, Amg Comvest Senior Lending Fund] industry=[Media & Entertainment]
+   - dhx wildbrain  :: DHX WildBrain Ltd.
+   - wildbrain  :: WildBrain Ltd.
+C2616 canonical=wilderness view cabins ellijay lenders=[Newtek Business Services Corp.] industry=[]
+   - lpb lpb property management  :: LPB LPB Property Management Inc dba Wilderness View Cabins & Ellijay C || LPB LPB Property Management Inc dba Wilderness View Cabins & Ellijay
+   - wilderness view cabins ellijay  :: LPB LPB Property Management Inc dba Wilderness View Cabins & Ellijay
+   - wilderness view cabins ellijay c  :: LPB LPB Property Management Inc dba Wilderness View Cabins & Ellijay C
+C2617 canonical=williams farm garden center lenders=[Newtek Business Services Corp.] industry=[]
+   - apple tree nc  :: Apple Tree NC Inc dba Williams Farm & Garden Center
+   - williams farm garden center  :: Apple Tree NC Inc dba Williams Farm & Garden Center
+C2618 canonical=williams grant inn lenders=[Newtek Business Services Corp.] industry=[]
+   - wgi  :: WGI, LLC dba Williams Grant Inn
+   - williams grant inn  :: WGI, LLC dba Williams Grant Inn
+C2619 canonical=williams martson lenders=[Stone Point] industry=[]
+   - williams marston  :: Williams Marston, LLC
+   - williams martson  :: Williams Martson, LLC
+C2620 canonical=williamston hardware lenders=[Newtek Business Services Corp.] industry=[]
+   - s b b enterprises  :: S.B.B. Enterprises Inc dba Williamston Hardware
+   - williamston hardware  :: S.B.B. Enterprises Inc dba Williamston Hardware
+C2621 canonical=wilnat lenders=[Commonwealth Credit Partners Bdc I, Inc.] industry=[Capital Goods]
+   - wilnat  :: Wilnat, Inc.
+   - wilnat revolving credit lin  :: Wilnat, Inc. - Revolving Credit Lin, LLC
+C2622 canonical=wilsonart lenders=[Benefit Street, BlackRock, Ares] industry=[Building Products]
+   - wilsonart  :: Wilsonart LLC || Wilsonart, LLC
+   - wilsonart international  :: Wilsonart International Holdings LLC
+C2623 canonical=windsor lenders=[Goldman Sachs, Blackstone, Benefit Street] industry=[Chemicals]
+   - univar  :: Univar (Windsor Holdings LLC)
+   - univar solutions  :: Univar Solutions USA Inc.
+   - univar windsor  :: Univar / Windsor Holdings III, LLC
+   - windsor  :: Windsor Holdings III, LLC || Windsor Holdings III LLC
+C2624 canonical=wine and design fayetteville lenders=[Newtek Business Services Corp.] industry=[]
+   - lovebirds  :: LoveBirds LLC dba Wine and Design Fayetteville
+   - wine and design fayetteville  :: LoveBirds LLC dba Wine and Design Fayetteville
+C2625 canonical=wing zone lenders=[Newtek Business Services Corp.] industry=[]
+   - jayjs zone  :: JayJs Zone LLC dba Wing Zone
+   - wing zone  :: JayJs Zone LLC dba Wing Zone
+C2626 canonical=winter services lenders=[Main Street, Capital Southwest Corp] industry=[]
+   - winter services  :: Winter Services LLC
+   - winter services operations  :: WINTER SERVICES OPERATIONS, LLC
+C2627 canonical=wirb copernicus lenders=[Audax, Crescent] industry=[Commercial and Professional Services]
+   - wcg wirb copernicus  :: WCG/WIRB-Copernicus Group, Inc.
+   - wirb copernicus  :: WIRB-Copernicus Group
+C2628 canonical=wisdom lenders=[Antares, Apollo] industry=[Health Care Technology]
+   - dxc wisdom  :: DXC Wisdom Purchaser, LLC
+   - wisdom  :: Wisdom Purchaser, LLC
+C2629 canonical=woggle consulting lenders=[Newtek Business Services Corp.] industry=[]
+   - jed thomas consulting  :: Jed Thomas Consulting, Inc dba Woggle Consulting
+   - woggle consulting  :: Jed Thomas Consulting, Inc dba Woggle Consulting
+C2630 canonical=wolfpk lenders=[Newtek Business Services Corp.] industry=[]
+   - palanuk associates  :: Palanuk & Associates, Inc.dba Wolfpk
+   - wolfpk  :: Palanuk & Associates, Inc.dba Wolfpk
+C2631 canonical=wolverine seller lenders=[AB] industry=[Services]
+   - wolverine seller  :: Wolverine Seller Holdings, LLC
+   - wolverine seller services  :: Wolverine Seller Holdings, LLC Services
+C2632 canonical=wood mackenzie lenders=[Apollo, Msd Investment Corp.] industry=[IT Services]
+   - wood mackenzie  :: Wood Mackenzie, Inc.
+   - wood mackenzie planet  :: Wood Mackenzie Planet US Buyer LLC
+C2633 canonical=wood receivables lenders=[FS KKR] industry=[Capital Goods]
+   - john wood  :: John Wood Group PLC || Wood Group Receivables LLC (FKA John Wood Group PLC)
+   - wood receivables  :: Wood Group Receivables LLC (FKA John Wood Group PLC)
+C2634 canonical=woodlawn cabinets lenders=[Newtek Business Services Corp.] industry=[]
+   - barub realty  :: Barub Realty LLC and Barub LLC dba Woodlawn Cabinets
+   - woodlawn cabinets  :: Barub Realty LLC and Barub LLC dba Woodlawn Cabinets
+C2635 canonical=woodzzy lenders=[Newtek Business Services Corp.] industry=[]
+   - woodzzy  :: Woodzzy LLC dba Dba Woodzzy Bar & Resturant || Woodzzy LLC
+   - woodzzy bar resturant  :: Woodzzy LLC dba Dba Woodzzy Bar & Resturant
+C2636 canonical=work genius lenders=[Investcorp, Cion Investment Corp] industry=[Professional Services]
+   - work genius  :: Work Genius Holdings, Inc. || Work Genius Holdings, Inc
+   - workgenius  :: WorkGenius, Inc. || WorkGenius Inc.
+C2637 canonical=world insurance associates lenders=[Morgan Stanley, Golub, Blackstone] industry=[Insurance]
+   - world insurance associates  :: World Insurance Associates, LLC || World Insurance Associates LLC
+   - world insurance associates a  :: World Insurance Associates A And R
+C2638 canonical=worley sound lenders=[Chicago Atlantic Bdc, Inc., Newtek Business Services Corp.] industry=[]
+   - in the round  :: In the Round LLC dba Worley Sound
+   - round  :: Round 2 Holdings, LLC
+   - worley sound  :: In the Round LLC dba Worley Sound
+C2639 canonical=wrangler lenders=[Silver Point, Sixth Street] industry=[Software & Services]
+   - business service wrangler  :: Business Service Wrangler TopCo, LLC
+   - wrangler  :: Wrangler Topco, LLC || Wrangler TopCo, LLC
+C2640 canonical=wrench lenders=[Blue Owl, New Mountain, OHA] industry=[Diversified Consumer Services]
+   - wrench  :: Wrench Group LLC || Wrench Group, LLC
+   - wrench first lien non affiliated issuer  :: Wrench Group LLC., First Lien | Non-Affiliated Issuer
+   - wrench none  :: Wrench Group LLC., NONE
+C2641 canonical=ws audiology a s lenders=[Blackstone] industry=[]
+   - ws audiology  :: WS Audiology USA II, LLC
+   - ws audiology a s  :: WS Audiology A/S
+C2642 canonical=wwc global lenders=[Star Mountain Lower Middle-Market Capital Corp] industry=[]
+   - pqt ayaquhs  :: PQT Ayaquhs, LLC (dba WWC Global)
+   - wwc global  :: PQT Ayaquhs, LLC (dba WWC Global)
+C2643 canonical=wyde bodi auto tags lenders=[Newtek Business Services Corp.] industry=[]
+   - wyde bodi auto tags  :: WydeBodi, LLC dba Wyde Bodi Auto Tags
+   - wydebodi  :: WydeBodi, LLC dba Wyde Bodi Auto Tags
+C2644 canonical=x ai lenders=[Apollo, Diameter Credit Co, Great Elm Capital Corp.] industry=[Software]
+   - x ai  :: X.AI LLC || X.AI Corp.
+   - xai  :: xAI Corp || xAI Corp.
+C2645 canonical=xactly lenders=[New Mountain, Goldman Sachs, BlackRock] industry=[IT Services]
+   - xactly  :: Xactly Corporation
+   - xactly it services  :: Xactly Corporation IT Services
+C2646 canonical=xanedu publishing lenders=[Monroe] industry=[]
+   - xan edu publishing  :: Xan Edu Publishing, Inc. || Xan Edu Publishing, Inc
+   - xanedu publishing  :: XanEdu Publishing, Inc. || XanEdu Publishing, Inc
+   - xanedu publishing senior secured loans  :: XanEdu Publishing, Inc., Senior Secured Loans LLC (Revolver)
+C2647 canonical=xanitos lenders=[Stellus, Apollo] industry=[Health Care Providers & Services]
+   - pure upper  :: Pure Upper Holdco LLC || Pure Upper Holdco LLC LLC
+   - xanitos  :: Xanitos, Inc. || Xanitos, Inc
+   - xanitos pure upper  :: Xanitos Pure Upper Holdco LLC
+C2648 canonical=xcite automotive lenders=[Newtek Business Services Corp.] industry=[]
+   - cdm field services  :: CDM Field Services, Inc. dba Xcite Automotive
+   - xcite automotive  :: CDM Field Services, Inc. dba Xcite Automotive
+C2649 canonical=xoma lenders=[Blue Owl] industry=[]
+   - xoma  :: XRL 1 LLC (dba XOMA) || XRL 1 LLC (f/k/a XOMA)
+   - xrl  :: XRL 1 LLC (dba XOMA) || XRL 1 LLC (f/k/a XOMA)
+C2650 canonical=yogasix pasadena lenders=[Newtek Business Services Corp.] industry=[]
+   - cherich enterprises  :: Cherich Enterprises dba Yogasix Pasadena
+   - yogasix pasadena  :: Cherich Enterprises dba Yogasix Pasadena
+C2651 canonical=york woods tree lenders=[Newtek Business Services Corp.] industry=[]
+   - york woods tree  :: York Woods Tree Service, LLC dba York Woods Tree and Products, LLC
+   - york woods tree service  :: York Woods Tree Service, LLC dba York Woods Tree and Products, LLC
+C2652 canonical=yorktel lenders=[Star Mountain Lower Middle-Market Capital Corp] industry=[]
+   - yorktel  :: YTC Holdings, Inc. (dba Yorktel) || York Telecom Corporation (dba Yorktel)
+   - ytc  :: YTC Holdings, Inc. (dba Yorktel)
+C2653 canonical=your digital canvas lenders=[Newtek Business Services Corp.] industry=[]
+   - bgs consulting  :: BGS Consulting LLC dba Your Digital Canvas
+   - your digital canvas  :: BGS Consulting LLC dba Your Digital Canvas
+C2654 canonical=zacapa lenders=[Blackstone, Antares, Apollo] industry=[Telecommunication Services]
+   - ufinet zacapa r l  :: Ufinet Zacapa S.a r.l.
+   - zacapa  :: Zacapa, LLC || Zacapa S.a.r.l
+   - zacapa r l  :: Zacapa S.a r.l.
+C2655 canonical=zamborelli enterprises pacific southern foundation lenders=[SLR] industry=[Diversified Consumer Services]
+   - zamborelli enterprises pacific souther foundation  :: Zamborelli Enterprises Pacific Souther Foundation
+   - zamborelli enterprises pacific southern foundation  :: Zamborelli Enterprises Pacific Southern Foundation
+C2656 canonical=zarya lenders=[Golub, Goldman Sachs, Morgan Stanley] industry=[Real Estate Mgmt. & Development]
+   - eptura  :: Zarya HoldCo, Inc. (dba Eptura)
+   - ioffice  :: Zarya Intermediate, LLC (dba iOFFICE)
+   - zarya  :: Zarya Intermediate, LLC (dba iOFFICE) || Zarya HoldCo, Inc. (dba Eptura)
+C2657 canonical=zebra lenders=[Golub, Newtek Business Services Corp.] industry=[]
+   - shanty  :: Zebra Enterprises, LLC dba Shanty
+   - zebra  :: Zebra Buyer LLC || Zebra Buyer, LLC
+   - zebra enterprises  :: Zebra Enterprises, LLC dba Shanty
+   - zebra house coffee  :: Zebra House Coffee, LLC
+C2658 canonical=zeeba rent a van 5 star rent a van lenders=[Newtek Business Services Corp.] industry=[]
+   - zeeba  :: Zeeba Company, Inc dba Zeeba Rent-A-Van & 5 Star Rent- A-Van
+   - zeeba rent a van 5 star rent a van  :: Zeeba Company, Inc dba Zeeba Rent-A-Van & 5 Star Rent- A-Van
+C2659 canonical=zendesk lenders=[Golub, AB, BlackRock] industry=[Software]
+   - visionary  :: Visionary Buyer, LLC || Visionary Buyer LLC
+   - west dermatology  :: West Dermatology || Visionary Buyer LLC dba West Dermatology
+   - zendesk  :: Zendesk, Inc. || Zendesk Inc.
+   - zendesk zoro  :: ZenDesk, Inc., Zoro TopCo, Inc. and Zoro TopCo, LP
+C2660 canonical=zep lenders=[Goldman Sachs, Stepstone Private Credit Fund Llc, Whitehorse Finance, Inc.] industry=[Chemicals]
+   - acuity specialty products  :: Acuity Specialty Products, Inc. (dba Zep Inc.)
+   - nm z  :: NM Z Holdco Inc. (d/b/a Zep, Inc.) || NM Z Holdco Inc
+   - zep  :: Acuity Specialty Products, Inc. (dba Zep Inc.) || Zep Holdco Inc.
+C2661 canonical=zeppelin lenders=[Goldman Sachs, Barings, Bain Capital] industry=[Air Freight & Logistics]
+   - global critical logistics  :: Zeppelin US Buyer Inc. (dba Global Critical Logistics)
+   - zeppelin  :: Zeppelin US Buyer Inc. (dba Global Critical Logistics) || Zeppelin Holdco II, LP
+C2662 canonical=ziggo lenders=[Churchill, Apollo, Kayne Anderson] industry=[Diversified telecommunication services]
+   - liberty global vodafone ziggo  :: Liberty Global/Vodafone Ziggo
+   - ziggo  :: Ziggo B.V.
+   - ziggo financing partnership  :: Ziggo Financing Partnership
+C2663 canonical=zinnia corporate lenders=[Vista Credit Strategic Lending Corp., Runway Growth Finance Corp., Apollo] industry=[Application]
+   - zinnia corporate  :: Zinnia Corporate Holdings, LLC
+   - zinnia zinnia corporate  :: Zinnia Zinnia Corporate Holdings, LLC
+C2664 canonical=zipari lenders=[Goldman Sachs, Blackstone, Oaktree] industry=[Health Care Technology]
+   - zipari  :: Zodiac Intermediate, LLC (dba Zipari) || mPulse Mobile, Inc. (dba Zipari Inc.)
+   - zodiac  :: Zodiac Intermediate, LLC (dba Zipari) || Zodiac Purchaser, LLC
+C2665 canonical=zmetra clearspan structures lenders=[Newtek Business Services Corp.] industry=[]
+   - zmetra clear span structures  :: Zmetra Clear Span Structures, LLC
+   - zmetra clearspan structures  :: Zmetra Clearspan Structures LLC

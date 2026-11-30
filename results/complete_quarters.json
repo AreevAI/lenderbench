@@ -1,0 +1,194 @@
+{
+ "events_all": 1192,
+ "events_complete_quarters": 1161,
+ "models": {
+  "Random": {
+   "seeds": 1,
+   "mrr_all": 0.07694484091568297,
+   "mrr_complete_quarters": 0.0774924561603137,
+   "hit@10_all": 0.17869127516778524,
+   "hit@10_complete_quarters": 0.18001722652885443
+  },
+  "Co-lender frequency": {
+   "seeds": 1,
+   "mrr_all": 0.17476408631782464,
+   "mrr_complete_quarters": 0.16033979774036286,
+   "hit@10_all": 0.3649328859060403,
+   "hit@10_complete_quarters": 0.35314384151593453
+  },
+  "Co-lending graph walk": {
+   "seeds": 1,
+   "mrr_all": 0.1762914036241285,
+   "mrr_complete_quarters": 0.1606560775720393,
+   "hit@10_all": 0.35822147651006714,
+   "hit@10_complete_quarters": 0.3462532299741602
+  },
+  "Popularity, all time": {
+   "seeds": 1,
+   "mrr_all": 0.18245580031655748,
+   "mrr_complete_quarters": 0.16644040824921322,
+   "hit@10_all": 0.37080536912751677,
+   "hit@10_complete_quarters": 0.36003445305770887
+  },
+  "LightGBM, name features": {
+   "seeds": 1,
+   "mrr_all": 0.1960781531880651,
+   "mrr_complete_quarters": 0.18429450496644612,
+   "hit@10_all": 0.4085570469798658,
+   "hit@10_complete_quarters": 0.3979328165374677
+  },
+  "ModernBERT-large": {
+   "seeds": 3,
+   "mrr_all": 0.20108692538051712,
+   "mrr_complete_quarters": 0.1871186134120771,
+   "hit@10_all": 0.4513422818791946,
+   "hit@10_complete_quarters": 0.43956359460235434
+  },
+  "Popularity, recent quarters": {
+   "seeds": 1,
+   "mrr_all": 0.21012372943983004,
+   "mrr_complete_quarters": 0.20472651635855071,
+   "hit@10_all": 0.44043624161073824,
+   "hit@10_complete_quarters": 0.4315245478036176
+  },
+  "ModernBERT-base": {
+   "seeds": 5,
+   "mrr_all": 0.21487643513587917,
+   "mrr_complete_quarters": 0.20334621837609004,
+   "hit@10_all": 0.45151006711409397,
+   "hit@10_complete_quarters": 0.43979328165374676
+  },
+  "Logistic regression": {
+   "seeds": 1,
+   "mrr_all": 0.21532592938005388,
+   "mrr_complete_quarters": 0.2065824367956292,
+   "hit@10_all": 0.43288590604026844,
+   "hit@10_complete_quarters": 0.42291128337639966
+  },
+  "Tranche-0.15B": {
+   "seeds": 3,
+   "mrr_all": 0.21601871336621667,
+   "mrr_complete_quarters": 0.2071425062184705,
+   "hit@10_all": 0.4384787472035794,
+   "hit@10_complete_quarters": 0.4277921332184898
+  },
+  "Tranche-2B": {
+   "seeds": 3,
+   "mrr_all": 0.21861088117659008,
+   "mrr_complete_quarters": 0.20531272244927426,
+   "hit@10_all": 0.44407158836689037,
+   "hit@10_complete_quarters": 0.43095033017513634
+  },
+  "LightGBM, history features": {
+   "seeds": 1,
+   "mrr_all": 0.22713178853498864,
+   "mrr_complete_quarters": 0.2164195501341191,
+   "hit@10_all": 0.4983221476510067,
+   "hit@10_complete_quarters": 0.48751076658053405
+  },
+  "Qwen3.5-0.8B LoRA": {
+   "seeds": 1,
+   "mrr_all": 0.20768449575470135,
+   "mrr_complete_quarters": 0.19679927424732338,
+   "hit@10_all": 0.4463087248322148,
+   "hit@10_complete_quarters": 0.43324720068906114
+  },
+  "Tranche-0.15B + pre-training": {
+   "seeds": 5,
+   "mrr_all": 0.21568840398015937,
+   "mrr_complete_quarters": 0.206849275628808,
+   "hit@10_all": 0.44244966442953026,
+   "hit@10_complete_quarters": 0.4315245478036176
+  },
+  "ModernBERT-base + pre-training": {
+   "seeds": 3,
+   "mrr_all": 0.2235009985972237,
+   "mrr_complete_quarters": 0.21254727313781083,
+   "hit@10_all": 0.4697986577181208,
+   "hit@10_complete_quarters": 0.4587998851564743
+  },
+  "Claude Haiku 5.5, zero-shot": {
+   "seeds": 1,
+   "mrr_all": 0.18629401732397732,
+   "mrr_complete_quarters": 0.17825480544701922,
+   "hit@10_all": 0.3699664429530201,
+   "hit@10_complete_quarters": 0.35917312661498707
+  },
+  "Claude Sonnet 5.5, zero-shot": {
+   "seeds": 1,
+   "mrr_all": 0.18170627943968498,
+   "mrr_complete_quarters": 0.17133506321627037,
+   "hit@10_all": 0.42197986577181207,
+   "hit@10_complete_quarters": 0.4099913867355728
+  },
+  "Claude Opus 5.5, zero-shot": {
+   "seeds": 1,
+   "mrr_all": 0.19791899906698693,
+   "mrr_complete_quarters": 0.1882516275008967,
+   "hit@10_all": 0.4110738255033557,
+   "hit@10_complete_quarters": 0.4005167958656331
+  },
+  "Claude Haiku 5.5, 8 examples": {
+   "seeds": 1,
+   "mrr_all": 0.1927443498295226,
+   "mrr_complete_quarters": 0.18581716841452064,
+   "hit@10_all": 0.40604026845637586,
+   "hit@10_complete_quarters": 0.3944875107665805
+  },
+  "Claude Sonnet 5.5, 8 examples": {
+   "seeds": 1,
+   "mrr_all": 0.2052590684120557,
+   "mrr_complete_quarters": 0.1950469973818886,
+   "hit@10_all": 0.436241610738255,
+   "hit@10_complete_quarters": 0.42377260981912146
+  },
+  "Claude Opus 5.5, 8 examples": {
+   "seeds": 1,
+   "mrr_all": 0.2263080907666329,
+   "mrr_complete_quarters": 0.21364041078475376,
+   "hit@10_all": 0.4513422818791946,
+   "hit@10_complete_quarters": 0.4392764857881137
+  },
+  "Claude Opus 5.5, 8 examples to 2025": {
+   "seeds": 1,
+   "mrr_all": 0.26403989398425665,
+   "mrr_complete_quarters": 0.2520834513028141,
+   "hit@10_all": 0.4697986577181208,
+   "hit@10_complete_quarters": 0.45564168819982775
+  },
+  "Claude Opus 5.5, 8 rolling examples": {
+   "seeds": 1,
+   "mrr_all": 0.2631975337531334,
+   "mrr_complete_quarters": 0.2545997015708685,
+   "hit@10_all": 0.47231543624161076,
+   "hit@10_complete_quarters": 0.4599483204134367
+  },
+  "Tranche-GBM, yearly refit": {
+   "seeds": 1,
+   "mrr_all": 0.30252268974041147,
+   "mrr_complete_quarters": 0.29564474944623464,
+   "hit@10_all": 0.5671140939597316,
+   "hit@10_complete_quarters": 0.5564168819982773
+  },
+  "Tranche-GBM, quarterly refit": {
+   "seeds": 1,
+   "mrr_all": 0.30016856172279277,
+   "mrr_complete_quarters": 0.29470649989282865,
+   "hit@10_all": 0.5746644295302014,
+   "hit@10_complete_quarters": 0.5641688199827735
+  },
+  "refit to 2025: lr": {
+   "mrr_all": 0.26133350614076556,
+   "mrr_complete_quarters": 0.2532395120608266
+  },
+  "refit to 2025: lgb": {
+   "mrr_all": 0.2704498562191447,
+   "mrr_complete_quarters": 0.26335730954128933
+  },
+  "refit to 2025: Tranche-0.15B": {
+   "seeds": 3,
+   "mrr_all": 0.2561460947047503,
+   "mrr_complete_quarters": 0.2481471731295782
+  }
+ }
+}

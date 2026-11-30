@@ -1,0 +1,47 @@
+n,field,first_verdict,second_verdict,agree,what_the_correct_value_is,parser_pattern
+2,borrower,n,n,yes,"952 Boston Post Road Realty, LLC and HNA LLC dba Styles International",leading street number/address dropped from name
+6,maturity,n,n,yes,2023-07-16,date before the word 'Maturity'
+32,borrower,n,n,yes,"FCM Industries Holdco, LLC (parsed name is right; the resolved 'AFC Industries, Inc.' is a different company)",entity resolution: near-identical short name matched to a different company
+47,maturity,n,n,yes,2028-07-24,date before the word 'Maturity'
+48,maturity,n,n,yes,2026-11-29,date before the word 'Maturity'
+51,borrower,n,n,yes,"Contract Datascan, LP ('Contract' is part of the company name)",first word of name stripped as if it were a label
+56,borrower,n,n,yes,Salt US Holdco LLC,label 'Investment' glued to name; start of name lost after industry label
+71,borrower,unsure,y,no,Soteria Flexibles Corp - right company; only the canonical label carries the industry text 'Paper & Plastic Packaging Products & Materials',industry label glued to canonical name (cosmetic)
+78,pik,n,n,yes,False (Rate PIK 0.00%),PIK 0.00% treated as PIK
+86,seniority,unsure,unsure,yes,"Line says only 'Secured Debt'; lien rank not stated (Main Street secured debt is mostly first lien, but that is outside the line)",'Secured Debt' assumed first lien
+88,seniority,unsure,unsure,yes,Line says only 'Secured Debt'; lien rank not stated,'Secured Debt' assumed first lien
+97,pik,n,n,yes,False (Rate PIK 0.00%),PIK 0.00% treated as PIK
+105,pik,n,n,yes,False (Rate PIK 0.00%),PIK 0.00% treated as PIK
+109,pik,n,n,yes,"False (one rate, 8.73%, under header 'Cash Interest Rate / PIK Rate')",column header 'PIK Rate' treated as PIK
+135,borrower,n,n,yes,"Aramsco, Inc.",parsed name differs from the line by one letter
+138,pik,n,n,yes,False (Rate PIK 0.00%),PIK 0.00% treated as PIK
+148,seniority,unsure,unsure,yes,Line says only 'Secured Debt'; lien rank not stated,'Secured Debt' assumed first lien
+151,maturity,n,n,yes,2025-09 (day not given; use month-end 2025-09-30),month/year maturity
+162,borrower,n,n,yes,Superior Intermediate LLC (parsed name has industry 'Capital Goods' in front; resolved name is right),industry label glued to front of name
+174,seniority,unsure,unsure,yes,Line says only 'Secured Debt'; lien rank not stated,'Secured Debt' assumed first lien
+188,borrower,n,n,yes,Voeller,label 'Investment' glued to name
+191,seniority,unsure,unsure,yes,Line says only 'Secured Debt'; lien rank not stated,'Secured Debt' assumed first lien
+194,spread,n,n,yes,650 bps total (200 cash + 450 PIK),split cash + PIK spread
+198,seniority,unsure,n,no,first_lien ('Senior loan' is Golub's label for senior secured / first lien loans),Golub 'Senior loan' not mapped
+209,borrower,n,n,yes,"BW Industries, Inc. (resolved 'Helix Acquisition Holdings' is MW Industries, a different company)",entity resolution: near-identical short name matched to a different company
+218,spread,n,n,yes,275 bps,three-decimal spread
+235,maturity,n,n,yes,2031-09-15 as filed (parsed 2031-09-05),maturity differs from the line
+244,borrower,n,n,yes,"Subsero Holdings - Illinois, Inc",industry label glued to front of name
+266,borrower,n,n,yes,"FR Refuel, LLC (US convenience-store chain; resolved '4Refuel' is a different, Canadian company)",entity resolution: shared word matched to a different company
+267,spread,n,n,yes,910 bps,spread rounded / decimal lost
+269,facility,unsure,n,no,equipment financing (stated in the line; needs its own category or map to term_loan),'Equipment Financing' not mapped
+275,pik,n,n,yes,False (Rate PIK 0.00%),PIK 0.00% treated as PIK
+284,borrower,n,n,yes,"Atlas Purchaser, Inc (Alvaria); resolved 'Atlas US Finco' is a different company",entity resolution: shared word matched to a different company
+293,facility,unsure,n,no,equipment financing (stated in the line),'Equipment Financing' not mapped
+301,spread,n,n,yes,826 bps cash + 325 bps PIK = 1151 total (parsed 1059 matches neither),split cash + PIK spread
+302,seniority,unsure,unsure,yes,Line says only 'Secured Debt'; lien rank not stated,'Secured Debt' assumed first lien
+303,maturity,n,n,yes,2030-09-30,date before the word 'Maturity'
+306,borrower,n,n,yes,Varinem German Midco GMBH (parsed name kept '| One stop 2'; resolved name is right),pipe separator and tranche label left in name
+311,borrower,n,n,yes,"Studio Bidco B.V. (resolved '2045 Studio, Inc.' is a different company; parsed name also keeps '(Delayed Draw) (Netherlands)')",entity resolution: shared word matched to a different company
+320,seniority,unsure,unsure,yes,Line says only 'Secured Loan'; lien rank not stated,'Secured Debt' assumed first lien
+332,pik,n,n,yes,"False (one rate, 0.50%, under header 'Cash IR / PIK Rate')",column header 'PIK Rate' treated as PIK
+335,seniority,unsure,n,no,senior / first_lien (section heading 'Senior loans' is in the line),section heading 'Senior loans' ignored
+345,spread,unsure,y,no,"Blank is acceptable: fixed 13.75% PIK coupon, no reference rate. The 13.75% belongs in a fixed-rate field, not spread_bps",fixed-rate PIK labelled 'Spread'
+354,seniority,unsure,n,no,first_lien ('Senior loan'),Golub 'Senior loan' not mapped
+356,borrower,n,n,yes,ManTech International CP,label 'Investment' glued to name
+359,spread,n,n,yes,575 bps,spread without reference-rate prefix

@@ -1,0 +1,44 @@
+{
+ "all features, fitted to 2024": {
+  "pinball": 24.1890170918914,
+  "mae": 71.93453833154021,
+  "pik_auroc": 0.8345762247099919,
+  "maturity_mae": 1.0147946307340405
+ },
+ "all features, fitted to 2025": {
+  "pinball": 21.48758666939484,
+  "mae": 63.23562855355195,
+  "pik_auroc": 0.8648527009788142,
+  "maturity_mae": 0.9883636396866318
+ },
+ "without borrower's existing loans": {
+  "pinball": 23.839563623583047,
+  "mae": 69.97965158912625,
+  "pik_auroc": 0.7796684430773633,
+  "maturity_mae": 1.1728559632626
+ },
+ "without lender pricing": {
+  "pinball": 22.018594675985263,
+  "mae": 64.49666057354597,
+  "pik_auroc": 0.8558722891853547,
+  "maturity_mae": 0.9925901663998171
+ },
+ "without market and industry extras": {
+  "pinball": 21.341659402245227,
+  "mae": 62.59386793029335,
+  "pik_auroc": 0.8681491946540769,
+  "maturity_mae": 0.991252263895702
+ },
+ "without loan size": {
+  "pinball": 23.230466009695093,
+  "mae": 69.67920375746452,
+  "pik_auroc": 0.853729270240948,
+  "maturity_mae": 0.9927856272612926
+ },
+ "no added features, fitted to 2025": {
+  "pinball": 23.772344495919878,
+  "mae": 69.85239897038457,
+  "pik_auroc": 0.766965318263648,
+  "maturity_mae": 1.1792682888144057
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "config": {
+  "trees": 400,
+  "lr": 0.03,
+  "leaves": 15,
+  "mcs": 50,
+  "col": 0.7,
+  "seeds": 5,
+  "resid": false,
+  "drop": [
+   "sv"
+  ]
+ },
+ "pit": false,
+ "full_test": {
+  "Tranche-Terms-GBM, yearly refit": {
+   "n": 2237,
+   "pinball": 21.48758666939484,
+   "mae": 63.23562855355195,
+   "coverage_80": 0.7487706750111757,
+   "pik_auroc": 0.8648527009788142,
+   "n_pik_rows": 2371
+  },
+  "Tranche-Terms-GBM, quarterly refit": {
+   "n": 2237,
+   "pinball": 21.081831229503535,
+   "mae": 61.99791689040193,
+   "coverage_80": 0.7563701385784533,
+   "pik_auroc": 0.8639108456430249,
+   "n_pik_rows": 2371
+  },
+  "LightGBM (released, fitted to 2024)": {
+   "n": 2237,
+   "pinball": 30.549491933608056,
+   "mae": 86.35550309432112,
+   "coverage_80": 0.7152436298614215,
+   "pik_auroc": 0.652473264422905,
+   "n_pik_rows": 2371
+  }
+ },
+ "sample": {
+  "Tranche-Terms-GBM, yearly refit": {
+   "n": 945,
+   "pinball": 21.5138911378842,
+   "mae": 64.41778776351079,
+   "coverage_80": 0.746031746031746,
+   "pik_auroc": 0.8655486399262333,
+   "n_pik_rows": 1000
+  },
+  "Tranche-Terms-GBM, quarterly refit": {
+   "n": 945,
+   "pinball": 21.070412766567927,
+   "mae": 62.93628393378964,
+   "coverage_80": 0.7555555555555555,
+   "pik_auroc": 0.8635315813739051,
+   "n_pik_rows": 1000
+  },
+  "LightGBM (released, fitted to 2024)": {
+   "n": 945,
+   "pinball": 30.763870369008487,
+   "mae": 86.88056421868752,
+   "coverage_80": 0.708994708994709,
+   "pik_auroc": 0.6036047717842323,
+   "n_pik_rows": 1000
+  },
+  "Claude Opus 5.5, zero-shot": {
+   "n": 945,
+   "pinball": 33.161992945326276,
+   "mae": 90.16878306878307,
+   "coverage_80": 0.7216931216931217,
+   "pik_auroc": 0.7345550945136008,
+   "n_pik_rows": 1000
+  },
+  "Claude Opus 5.5, 8 examples (2022-2024)": {
+   "n": 945,
+   "pinball": 29.747283950617284,
+   "mae": 82.93068783068783,
+   "coverage_80": 0.7396825396825397,
+   "pik_auroc": 0.7862926463808206,
+   "n_pik_rows": 1000
+  },
+  "Claude Opus 5.5, 8 examples, rolling": {
+   "n": 945,
+   "pinball": 25.848342151675485,
+   "mae": 73.76137566137567,
+   "coverage_80": 0.764021164021164,
+   "pik_auroc": 0.8043309128630705,
+   "n_pik_rows": 1000
+  },
+  "Claude Opus 5.5, rolling + borrower loans": {
+   "n": 945,
+   "pinball": 23.418818342151674,
+   "mae": 67.41957671957672,
+   "coverage_80": 0.7947089947089947,
+   "pik_auroc": 0.8305094513600738,
+   "n_pik_rows": 1000
+  }
+ },
+ "tests_sample": [
+  {
+   "a": "Tranche-Terms-GBM, yearly refit",
+   "b": "LightGBM (released, fitted to 2024)",
+   "n": 945,
+   "diff": -9.249979231124286,
+   "ci_cluster": [
+    -10.913686920137923,
+    -7.627476360721952
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0022
+  },
+  {
+   "a": "Tranche-Terms-GBM, yearly refit",
+   "b": "Claude Opus 5.5, zero-shot",
+   "n": 945,
+   "diff": -11.64810180744208,
+   "ci_cluster": [
+    -14.202964534971892,
+    -9.186640446365034
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0022
+  },
+  {
+   "a": "Tranche-Terms-GBM, yearly refit",
+   "b": "Claude Opus 5.5, 8 examples (2022-2024)",
+   "n": 945,
+   "diff": -8.233392812733085,
+   "ci_cluster": [
+    -10.362540731243184,
+    -6.142781162196755
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0022
+  },
+  {
+   "a": "Tranche-Terms-GBM, yearly refit",
+   "b": "Claude Opus 5.5, 8 examples, rolling",
+   "n": 945,
+   "diff": -4.334451013791285,
+   "ci_cluster": [
+    -6.440422156015802,
+    -2.3233060028251806
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0022
+  },
+  {
+   "a": "Tranche-Terms-GBM, yearly refit",
+   "b": "Claude Opus 5.5, rolling + borrower loans",
+   "n": 945,
+   "diff": -1.904927204267476,
+   "ci_cluster": [
+    -3.9016893260528698,
+    -0.05355971070629828
+   ],
+   "p_cluster": 0.0438,
+   "p_holm": 0.0438
+  },
+  {
+   "a": "Tranche-Terms-GBM, quarterly refit",
+   "b": "LightGBM (released, fitted to 2024)",
+   "n": 945,
+   "diff": -9.69345760244056,
+   "ci_cluster": [
+    -11.401897471857103,
+    -8.008956663436843
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0022
+  },
+  {
+   "a": "Tranche-Terms-GBM, quarterly refit",
+   "b": "Claude Opus 5.5, zero-shot",
+   "n": 945,
+   "diff": -12.09158017875835,
+   "ci_cluster": [
+    -14.669385849990018,
+    -9.58205769151471
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0022
+  },
+  {
+   "a": "Tranche-Terms-GBM, quarterly refit",
+   "b": "Claude Opus 5.5, 8 examples (2022-2024)",
+   "n": 945,
+   "diff": -8.676871184049357,
+   "ci_cluster": [
+    -10.839821316692547,
+    -6.552653029129841
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0022
+  },
+  {
+   "a": "Tranche-Terms-GBM, quarterly refit",
+   "b": "Claude Opus 5.5, 8 examples, rolling",
+   "n": 945,
+   "diff": -4.777929385107558,
+   "ci_cluster": [
+    -6.90423858030305,
+    -2.7630976022925124
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0022
+  },
+  {
+   "a": "Tranche-Terms-GBM, quarterly refit",
+   "b": "Claude Opus 5.5, rolling + borrower loans",
+   "n": 945,
+   "diff": -2.348405575583748,
+   "ci_cluster": [
+    -4.328479143008147,
+    -0.47165049568041684
+   ],
+   "p_cluster": 0.0142,
+   "p_holm": 0.0284
+  },
+  {
+   "a": "Tranche-Terms-GBM, quarterly refit",
+   "b": "Tranche-Terms-GBM, yearly refit",
+   "n": 945,
+   "diff": -0.44347837131627216,
+   "ci_cluster": [
+    -0.6515399764226462,
+    -0.24084028946031472
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0022
+  }
+ ],
+ "tests_full": [
+  {
+   "a": "Tranche-Terms-GBM, yearly refit",
+   "b": "LightGBM (released, fitted to 2024)",
+   "n": 2237,
+   "diff": -9.06190526421322,
+   "ci_cluster": [
+    -10.301222022670851,
+    -7.8780373845008125
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0006000000000000001
+  },
+  {
+   "a": "Tranche-Terms-GBM, quarterly refit",
+   "b": "LightGBM (released, fitted to 2024)",
+   "n": 2237,
+   "diff": -9.467660704104523,
+   "ci_cluster": [
+    -10.727299061392353,
+    -8.256499288965186
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0006000000000000001
+  },
+  {
+   "a": "Tranche-Terms-GBM, quarterly refit",
+   "b": "Tranche-Terms-GBM, yearly refit",
+   "n": 2237,
+   "diff": -0.4057554398913016,
+   "ci_cluster": [
+    -0.5428455996016871,
+    -0.2743433520894202
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0006000000000000001
+  }
+ ]
+}

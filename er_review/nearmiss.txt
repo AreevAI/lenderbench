@@ -1,0 +1,1350 @@
+P0000
+   A: legal support usls :: US Legal Support USLS Acquisition, Inc. :: lenders=[Apollo] industry=[Business Services]
+   B: usls :: USLS Acquisition, Inc. || USLS Acquisition, Inc. (f/k/a US Legal Support, Inc.) :: lenders=[Barings, Apollo, Carlyle] industry=[Legal Services]
+P0001
+   A: minds :: Minds Buyer, LLC :: lenders=[Stepstone Private Credit Fund Llc] industry=[Advertising]
+   B: service minds :: Service Minds Company, LLC || Service Minds Company LLC :: lenders=[Stellus] industry=[]
+P0002
+   A: allied power :: Allied Power Group :: lenders=[Audax] industry=[Energy Equipment & Services]
+   B: allied power investment :: Allied Power Group Investment :: lenders=[Audax] industry=[Energy Equipment & Services]
+P0003
+   A: eyesouth eye care :: Eyesouth Eye Care Holdco LLC || EyeSouth Eye Care Holdco LLC :: lenders=[SLR, Oaktree, Churchill] industry=[Health Care Providers & Services]
+   B: eyesouth scp eye care services :: EyeSouth SCP Eye Care Services, LLC :: lenders=[Apollo] industry=[Health Care Providers & Services]
+P0004
+   A: riaz and son and uddin family realty :: Riaz and Son Inc and Uddin Family Realty :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: riaz son :: Riaz & Son, Inc. :: lenders=[Newtek Business Services Corp.] industry=[]
+P0005
+   A: poly wood :: Poly-Wood, LLC || Poly-Wood LLC :: lenders=[OHA, Apollo, Aps Bdc, Llc] industry=[Consumer Goods]
+   B: polywood poly wood :: Polywood Poly-Wood, LLC || Polywood, Poly-Wood, LLC :: lenders=[Apollo] industry=[Household Durables]
+P0006
+   A: magne 2023 :: MAGNE 2023-36 || MAGNE 2023-34 :: lenders=[Ares] industry=[]
+   B: magne 2026 :: MAGNE 2026-55 :: lenders=[Ares] industry=[]
+P0007
+   A: greensboro plastic surgical associates pa :: Greensboro Plastic Surgical Associates, PA :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: rti surgical :: RTI Surgical, Inc. || RTI Surgical, Inc. and Pioneer Surgical Technology, Inc. :: lenders=[Ares, Golub, 26North Bdc, Inc.] industry=[Life Sciences Tools & Services]
+P0008
+   A: pegasus :: Pegasus BidCo B.V. || Pegasus Bidco BV :: lenders=[Golub, Blue Owl, Antares] industry=[Beverages]
+   B: pegasus investment :: Pegasus Investment :: lenders=[Audax] industry=[Capital Equipment]
+P0009
+   A: island :: Island Bidco AB :: lenders=[Golub] industry=[]
+   B: island medical management :: Island Medical Management Holdings, LLC. || Island Medical Management Holdings, LLC :: lenders=[Bain Capital, Cion Investment Corp] industry=[]
+P0010
+   A: denali :: Denali Intermediate Holdings, Inc. || Denali Midco 2, LLC :: lenders=[Golub, OHA, Blackstone] industry=[Consumer Services]
+   B: denali water solutions :: Denali Water Solutions || Denali Water Solutions LLC :: lenders=[Audax, FS KKR] industry=[Commercial Services & Supplies]
+P0011
+   A: red range :: Red Range Intermediate Inc. :: lenders=[Portman Ridge Finance Corp, BC Partners] industry=[]
+   B: red range industrial conglomerates :: Red Range Intermediate Inc. Industrial Conglomerates :: lenders=[BC Partners] industry=[]
+P0012
+   A: c speed :: C Speed LLC || C Speed, LLC :: lenders=[Lafayette Square Usa, Inc.] industry=[]
+   B: speed 3 r l :: Speed Midco 3 S.a r.l. :: lenders=[OHA] industry=[]
+P0013
+   A: foy commerce :: Foy Commerce LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: tidal commerce :: Tidal Commerce Inc || Tidal commerce Inc :: lenders=[Newtek Business Services Corp.] industry=[]
+P0014
+   A: c5mi :: C5MI Acquisition, LLC || C5MI Holdco, LLC :: lenders=[PennantPark] industry=[IT Services]
+   B: flsd c5mi :: FLSD C5MI Acquisition, LLC :: lenders=[PennantPark] industry=[IT Services]
+P0015
+   A: bbcms 2025 c35 e :: BBCMS 2025-C35 E :: lenders=[Blackstone] industry=[]
+   B: bbcms 2025 c35 jrr :: BBCMS 2025-C35 JRR :: lenders=[Blackstone] industry=[]
+P0016
+   A: era minerals :: ERA II Minerals, LLC :: lenders=[Fs Energy & Power Fund] industry=[Upstream]
+   B: metals mining minerals technologies :: Metals & Mining Minerals Technologies Inc. :: lenders=[First Eagle Private Credit Fund, Blackstone] industry=[Metals & Mining]
+P0017
+   A: sound manufacturing :: Sound Manufacturing Inc || Sound Manufacturing, Inc. and Monster Power Equipment Inc. :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: sound manufacturing monster power equipment :: Sound Manufacturing, Inc. & Monster Power Equipment, Inc. :: lenders=[Newtek Business Services Corp.] industry=[]
+P0018
+   A: cargo omni :: Cargo Omni :: lenders=[Bain Capital] industry=[Transportation]
+   B: omni :: Omni Intermediate Holdings, LLC :: lenders=[Morgan Stanley, Barings, Fidelity] industry=[Transportation]
+P0019
+   A: hanger amendment no 2 incremental term loan massmutual spv facility :: Hanger Inc. Amendment No. 2 Incremental Term Loan | MassMutual SPV I Facility :: lenders=[Stepstone Private Credit Fund Llc] industry=[Health Care]
+   B: hanger hanger :: Hanger Hanger, Inc. :: lenders=[Apollo] industry=[Health Care Providers & Services]
+P0020
+   A: beach :: Beach Acquisition Bidco LLC || Beach Acquisition Bidco, LLC :: lenders=[Goldman Sachs, Oaktree, Benefit Street] industry=[Textiles, Apparel & Luxury Goods]
+   B: miami beach medical :: Miami Beach Medical Group LLC :: lenders=[FS KKR] industry=[Health Care Equipment & Services]
+P0021
+   A: associated springs :: Associated Springs || Associated Springs, LLC :: lenders=[OFS, Audax, Stepstone Private Credit Fund Llc] industry=[Capital Equipment]
+   B: associated springs investment :: Associated Springs Investment :: lenders=[Audax] industry=[Capital Equipment]
+P0022
+   A: howden hig finance :: Howden Group HIG Finance 2 Limited :: lenders=[Apollo] industry=[Insurance]
+   B: howden uk refinance :: Howden UK Refinance PLC :: lenders=[Stone Point] industry=[]
+P0023
+   A: parts :: Ag Parts, LLC || AG Parts LLC :: lenders=[SLR, Fidelity] industry=[Trading Companies & Distributors]
+   B: universal turbine parts :: Universal Turbine Parts, LLC :: lenders=[Prospect] industry=[Aerospace & Defense]
+P0024
+   A: trugreen :: TruGreen LP || Trugreen :: lenders=[Great Elm Capital Corp., Crescent, Fs Specialty Lending Fund] industry=[Consumer Services]
+   B: trugreen partnership :: TruGreen Limited Partnership || Trugreen Limited Partnership :: lenders=[Carlyle, OFS, HPS] industry=[Consumer Services]
+P0025
+   A: benefit street partners :: Benefit Street Partners, LLC :: lenders=[Blackstone] industry=[]
+   B: benefit street partners bsp 2020 21a class er :: Benefit Street Partners, LLC BSP 2020-21A - Class ER :: lenders=[Blackstone] industry=[]
+P0026
+   A: intermedia :: Intermedia Holdings, Inc. || Intermedia Holdings, INC. :: lenders=[Main Street, Monroe, Portman Ridge Finance Corp] industry=[High Tech Industries]
+   B: intermedia net :: Intermedia Cloud Communications, Inc. (d/b/a Intermedia.net, Inc.) :: lenders=[Whitehorse Finance, Inc.] industry=[]
+P0027
+   A: mv receivables :: MV Receivables II, LLC :: lenders=[Monroe] industry=[]
+   B: wood receivables :: Wood Group Receivables LLC (FKA John Wood Group PLC) :: lenders=[FS KKR] industry=[Capital Goods]
+P0028
+   A: heartland veterinary partners :: Heartland Veterinary Partners, LLC || Heartland Veterinary Partners LLC :: lenders=[Morgan Stanley, Golub, Churchill] industry=[Health Care Providers & Services]
+   B: southern veterinary partners :: Southern Veterinary Partners, LLC || Southern Veterinary Partners LLC :: lenders=[Churchill, Oaktree, Antares] industry=[Health Care Providers & Services]
+P0029
+   A: creek :: Creek Parent, Inc. || Creek Parent, Inc. (dba Catalent) :: lenders=[Golub, Oaktree, Apollo] industry=[Pharmaceuticals]
+   B: creek archery :: Creek Outdoors LLC dba Creek Archery :: lenders=[Newtek Business Services Corp.] industry=[]
+P0030
+   A: the hertz :: The Hertz Corporation :: lenders=[Monroe] industry=[]
+   B: the hertz senior secured loans :: The Hertz Corporation, Senior Secured Loans LLC :: lenders=[Monroe] industry=[]
+P0031
+   A: pegasus :: Pegasus BidCo B.V. || Pegasus Bidco BV :: lenders=[Golub, Blue Owl, Antares] industry=[Beverages]
+   B: sscp pegasus :: SSCP Pegasus Midco Limited :: lenders=[Barings] industry=[Healthcare & Pharmaceuticals]
+P0032
+   A: new england country day school :: New England Country Day School, Inc. :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: new england tree :: Chris Landscaping Inc dba New England Tree Co. :: lenders=[Newtek Business Services Corp.] industry=[]
+P0033
+   A: sapphire oy :: Sapphire Bidco Oy || Sapphire Bidco Oy. :: lenders=[Golub] industry=[]
+   B: sapphire software :: Sapphire Software Buyer, Inc. || Sapphire Software Buyer, Inc :: lenders=[Jefferies Credit Partners Bdc Inc., AB, Ares] industry=[Software]
+P0034
+   A: faza contractors :: Faza Contractors Inc. :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: mvt contractors :: MVT Contractors LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0035
+   A: ardonagh 3 ardonagh ardonagh :: Ardonagh Midco 3 PLC, Ardonagh Group Finco Pty Limited, Ardonagh Finco LLC and Ardonagh Finco B.V. :: lenders=[Ares] industry=[]
+   B: ardonagh 3 ardonagh ardonagh ardonagh :: Ardonagh Midco 3 Limited, Ardonagh Group Finco Pty Limited, Ardonagh Finco LLC, Ardonagh Finco B.V. :: lenders=[Ares] industry=[]
+P0036
+   A: tank :: Tank Holding Corp. || Tank Holding Corp :: lenders=[Morgan Stanley, Barings, Carlyle] industry=[Capital Equipment]
+   B: tank revolver :: Tank Holding Corp Revolver :: lenders=[BC Partners] industry=[Tech]
+P0037
+   A: aal delaware :: AAL Delaware :: lenders=[Golub] industry=[]
+   B: wawona delaware :: Wawona Delaware Holdings, LLC :: lenders=[Barings] industry=[Beverage & Food]
+P0038
+   A: basha home improvement :: Basha Home Improvement LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: titan home improvement :: Titan Home Improvement, LLC (Renuity) || Titan Home Improvement, LLC :: lenders=[BlackRock, Stone Point, Pgim Private Credit Fund] industry=[Construction and Engineering]
+P0039
+   A: m files metatiedot r l :: M-Files MetaTiedot Midco S.a r.l. :: lenders=[Apollo] industry=[Software]
+   B: metatiedot oy metatiedot :: Metatiedot Bidco Oy & Metatiedot US, LLC || Metatiedot Bidco Oy Metatiedot US, LLC :: lenders=[Golub] industry=[]
+P0040
+   A: 144 9 lightspeed :: 144.9 Lightspeed Buyer Inc. :: lenders=[PennantPark] industry=[Healthcare Technology]
+   B: by lightspeed :: By Lightspeed Buyer Inc. :: lenders=[PennantPark] industry=[Healthcare Providers and Services]
+P0041
+   A: protection one :: Protection One (aka Prime Security Services) :: lenders=[Churchill] industry=[]
+   B: superhero fire protection :: SuperHero Fire Protection, LLC :: lenders=[Stepstone Private Credit Fund Llc, Crescent, First Eagle Private Credit Fund] industry=[Construction & Engineering]
+P0042
+   A: hunter douglas :: Hunter Douglas Inc || Hunter Douglas :: lenders=[Benefit Street, Crescent, Fidelity] industry=[Financial Services]
+   B: hunter uk :: Hunter UK Bidco, Ltd. || Hunter UK Bidco Ltd :: lenders=[Blackstone] industry=[]
+P0043
+   A: endeavor :: Endeavor Bidco LLC and Endeavor TopCo, Inc. || Endeavor Group Holdings, Inc. and EOC Borrower, LLC :: lenders=[Ares, BlackRock] industry=[Entertainment]
+   B: endeavor endeavor operating :: Endeavor Endeavor Operating Co LLC :: lenders=[Apollo] industry=[Hotels, Restaurants & Leisure]
+P0044
+   A: hka mount olympus :: HKA Mount Olympus Bidco Limited :: lenders=[Apollo] industry=[Commercial Services & Supplies]
+   B: olympus :: Olympus US Bidco LLC (Phaidon International) :: lenders=[Churchill] industry=[]
+P0045
+   A: ardonagh ardonagh :: Ardonagh Ardonagh Group Finco Pty Ltd :: lenders=[Apollo] industry=[]
+   B: ardonagh the :: Ardonagh Group Ltd/The :: lenders=[FS KKR] industry=[Insurance]
+P0046
+   A: confluent :: Confluent Holdings LLC :: lenders=[Msd Investment Corp.] industry=[Containers, Packaging & Glass]
+   B: containers packaging glass confluent :: Containers, Packaging & Glass Confluent Holdings LLC :: lenders=[Msd Investment Corp.] industry=[Containers, Packaging & Glass]
+P0047
+   A: vertex companies :: Vertex Companies, Inc. :: lenders=[Stepstone Private Credit Fund Llc] industry=[Construction & Engineering]
+   B: vertex companies the delayed draw term loan b :: Vertex Companies, Inc., The Delayed Draw Term Loan-B :: lenders=[Stepstone Private Credit Fund Llc] industry=[Construction And Engineering]
+P0048
+   A: diligent telecommunications :: Diligent Corporation - Telecommunications :: lenders=[Carlyle] industry=[Telecommunications]
+   B: telecommunications substantial :: Telecommunications Substantial Holdco Limited :: lenders=[Bain Capital] industry=[Telecommunications]
+P0049
+   A: elevate hd :: Elevate HD Parent, Inc. || Elevate HD Parent Inc. :: lenders=[First Eagle Private Credit Fund, Stepstone Private Credit Fund Llc] industry=[Health Care Providers & Services]
+   B: elevate textiles :: Elevate Textiles, Inc. || Elevate Textiles, Inc. (fka International Textile Group, Inc.) :: lenders=[Monroe, Great Elm Capital Corp.] industry=[Textiles]
+P0050
+   A: capital equipment alliance laundry systems :: Capital Equipment Alliance Laundry Systems, LLC. :: lenders=[Bain Capital] industry=[]
+   B: machinery alliance laundry systems :: Machinery Alliance Laundry Systems, LLC || Machinery Alliance Laundry Systems LLC :: lenders=[BlackRock] industry=[]
+P0051
+   A: student transportation of america :: Student Transportation of America, Inc. :: lenders=[Ares] industry=[]
+   B: student transportation of america student transportation of america :: Student Transportation of America Student Transportation of America Holdings Inc :: lenders=[Apollo] industry=[Ground Transportation]
+P0052
+   A: npav lessor :: NPAV Lessor Corp. :: lenders=[Whitehorse Finance, Inc.] industry=[]
+   B: wh lessor :: WH Lessor Corp. :: lenders=[Whitehorse Finance, Inc.] industry=[]
+P0053
+   A: bank computer services :: Bank Computer Services, Inc. :: lenders=[Morgan Stanley] industry=[]
+   B: nex computer :: Nex Computer LLC and Kosmaz Technologies LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0054
+   A: aurelia netherlands :: Aurelia Netherlands Midco 2 B.V. || Aurelia Netherlands B.V. :: lenders=[Blue Owl, OHA, Oaktree] industry=[Interactive Media & Services]
+   B: ola netherlands :: OLA Netherlands BV (aka Olacabs / ANI Tech) :: lenders=[Silver Point] industry=[Technology]
+P0055
+   A: hg insights :: HG Insights, Inc. || HG Insights, Inc :: lenders=[Bain Capital] industry=[High Tech Industries]
+   B: scripta insights :: Scripta Insights, Inc. :: lenders=[Wti Fund X, Inc., Wti Fund Xi, Inc.] industry=[]
+P0056
+   A: regatta xxiv funding :: Regatta XXIV Funding Ltd || Regatta XXIV Funding Ltd. :: lenders=[Carlyle] industry=[]
+   B: regatta xxix funding :: Regatta XXIX Funding, Ltd. :: lenders=[Blackstone] industry=[]
+P0057
+   A: primeflight :: PrimeFlight Acquisition, LLC || Primeflight Acquisition, LLC :: lenders=[Stepstone Private Credit Fund Llc, Apollo, Adams Street Credit Solutions Fund] industry=[Diversified Support Services]
+   B: primeflight primeflight :: Primeflight PrimeFlight Acquisition, LLC || PrimeFlight PrimeFlight Acquisition, LLC :: lenders=[Apollo] industry=[Air Freight & Logistics]
+P0058
+   A: bluebird :: Bluebird Parent, INC || Bluebird Parent, Inc. :: lenders=[Twin Brook, PennantPark] industry=[Professional Services]
+   B: bluebird bio :: bluebird bio, Inc. :: lenders=[Hercules Capital, Inc.] industry=[Drug Discovery & Development]
+P0059
+   A: grade a computer services :: Grade A Computer Services LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: systems software computer services :: Systems Software Computer Services, Inc. :: lenders=[Stepstone Private Credit Fund Llc] industry=[Software]
+P0060
+   A: textiles apparel :: Textiles, Apparel and Luxury Goods WH Borrower, LLC || Textiles, Apparel and Luxury Goods Team Acquisition Corporation :: lenders=[BlackRock, Antares] industry=[Textiles, Apparel and Luxury Goods]
+   B: tr apparel :: TR Apparel, LLC || TR Apparel LLC :: lenders=[First Eagle Private Credit Fund] industry=[Textiles, Apparel, & Luxury Goods]
+P0061
+   A: galway galway :: Galway Galway Borrower LLC :: lenders=[Apollo] industry=[]
+   B: insurance brokers galway :: Insurance Brokers Galway Borrower LLC :: lenders=[Stepstone Private Credit Fund Llc] industry=[]
+P0062
+   A: business legends hospitality :: Business Legends Hospitality Holding Company :: lenders=[Msd Investment Corp.] industry=[]
+   B: legends hospitality stadium coinvest :: Legends Hospitality Holding Company, LLC, Stadium Coinvest (B)-III, L.P. and ASM Buyer, Inc. :: lenders=[Ares] industry=[]
+P0063
+   A: t e a m public choices l l c :: T E A M Public Choices, L L C :: lenders=[Monroe] industry=[]
+   B: team public choices :: TEAM Public Choices, LLC || Team Public Choices, LLC :: lenders=[Monroe, Main Street] industry=[]
+P0064
+   A: hunter communications :: Hunter Communications :: lenders=[Benefit Street] industry=[Diversified Telecommunication Services]
+   B: hunter communications technologies :: Hunter Communications & Technologies LLC || Hunter Communications & Technologies, LLC :: lenders=[AB, Benefit Street] industry=[Diversified Telecommunication Services]
+P0065
+   A: stanton carpet :: Stanton Carpet || Stanton Carpet Intermediate Holdings II, Inc. :: lenders=[Bain Capital, Antares] industry=[Consumer Goods]
+   B: thornton carpet :: Thornton Carpet, LLC :: lenders=[First Eagle Private Credit Fund] industry=[Household Durables]
+P0066
+   A: crane 1 service :: Crane 1 Service ,Inc. :: lenders=[PennantPark] industry=[Commercial Service & Supplies]
+   B: crane 1 services :: Crane 1 Services, Inc. || Crane 1 Services, Inc :: lenders=[PennantPark] industry=[Commercial Services & Supplies]
+P0067
+   A: synaemedia americas :: Synaemedia Americas Holdings, Inc :: lenders=[BC Partners] industry=[Information Technology]
+   B: synamedia americas :: Synamedia Americas Holdings, Inc. || Synamedia Americas Holdings, Inc :: lenders=[BC Partners, Portman Ridge Finance Corp, Brightwood Capital Corp I] industry=[Interactive Media & Services]
+P0068
+   A: gainwell :: Gainwell Acquisition Corp. || Gainwell Acquisition Corp :: lenders=[BlackRock, Palmer Square Capital Bdc Inc., Morgan Stanley] industry=[Health Care Technology]
+   B: gainwell gainwell :: Gainwell Gainwell Acquisition Corp. || Gainwell Gainwell Acquisition Corp. (Milano Acquisition Corp) :: lenders=[Apollo] industry=[Health Care Technology]
+P0069
+   A: nfa sscp spring :: NFA Group SSCP Spring Bidco Limited :: lenders=[Apollo] industry=[Education]
+   B: sscp spring :: SSCP Spring Bidco 3 Limited || SSCP Spring Bidco Limited :: lenders=[Barings, Apollo] industry=[Healthcare]
+P0070
+   A: banks computer services :: Banks Computer Services, Inc. :: lenders=[Morgan Stanley] industry=[]
+   B: grade a computer services :: Grade A Computer Services LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0071
+   A: legacy roof contractors :: Legacy Roof Contractors LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: mvt contractors :: MVT Contractors LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0072
+   A: helios software :: Helios Software Holdings, Inc. || Helios Software Holdings, Inc. (ION Corporate Solutions Finance S.a r.l.) :: lenders=[HPS, Blue Owl] industry=[Software]
+   B: helios uk :: Helios UK Bidco Limited :: lenders=[Msd Investment Corp.] industry=[Materials]
+P0073
+   A: white :: White Bidco Limited :: lenders=[Barings] industry=[Technology]
+   B: white caps stewardship :: White Caps Stewardship LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0074
+   A: ems linq :: EMS LINQ, LLC :: lenders=[Golub] industry=[]
+   B: linq :: Linq, Inc. :: lenders=[Sixth Street] industry=[Education]
+P0075
+   A: galway :: Galway Borrower LLC || Galway Borrower, LLC :: lenders=[Morgan Stanley, New Mountain, Stone Point] industry=[Financials]
+   B: galway partners :: Galway Partners Holdings LLC :: lenders=[FS KKR] industry=[Insurance]
+P0076
+   A: colt 2025 5 b2 :: COLT 2025-5 B2 :: lenders=[Blackstone] industry=[]
+   B: colt 2025 inv2 b2 :: COLT 2025-INV2 B2 :: lenders=[Blackstone] industry=[]
+P0077
+   A: computer services :: Computer Services, Inc. || Computer Services, Inc. (dba CSI) :: lenders=[Blue Owl, Goldman Sachs, Ares] industry=[Financial Services]
+   B: grade a computer services :: Grade A Computer Services LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0078
+   A: commercial services supplies dealer tire financial :: Commercial Services & Supplies Dealer Tire Financial, LLC :: lenders=[BlackRock] industry=[]
+   B: dealer tire :: Dealer Tire, LLC || Dealer Tire Holdings, LLC :: lenders=[Blue Owl, BlackRock, Owl Rock Capital Corp] industry=[Commercial Services & Supplies]
+P0079
+   A: air freight :: Air Freight and Logistics Air Transport Services Group Inc || Air Freight and Logistics GB ALt Buyer Inc. :: lenders=[BlackRock] industry=[]
+   B: air freight logistics :: Air Freight & Logistics :: lenders=[Audax] industry=[]
+P0080
+   A: faropoint atlantic :: Faropoint Atlantic :: lenders=[Blackstone] industry=[]
+   B: pf atlantic :: PF Atlantic Holdco 2, LLC :: lenders=[Carlyle, Silver Capital Holdings Llc] industry=[Leisure Products & Services]
+P0081
+   A: pegasus :: Pegasus BidCo B.V. || Pegasus Bidco BV :: lenders=[Golub, Blue Owl, Antares] industry=[Beverages]
+   B: pegasus global enterprise mekone blocker :: Pegasus Global Enterprise Holdings, LLC, Mekone Blocker Acquisition, Inc. and Mekone Parent, LLC || Pegasus Global Enterprise Holdings, LLC / Mekone Blocker Acquisition, Inc. :: lenders=[Ares, Varagon Capital Corp] industry=[Software]
+P0082
+   A: ascend plastic surgery partners mso :: Ascend Plastic Surgery Partners MSO LLC :: lenders=[Twin Brook] industry=[]
+   B: surgery partners :: Surgery Partners Holdings, LLC || Surgery Partners Holdings LLC :: lenders=[BlackRock] industry=[Healthcare Providers and Services]
+P0083
+   A: baked goods :: Baked Goods Holdings, LLC || Ultimate Baked Goods Midco LLC :: lenders=[Golub, Blue Owl, SLR] industry=[Packaged Foods & Meats]
+   B: scp baked goods :: SCP Baked Goods Holdings, LLC :: lenders=[Monroe] industry=[]
+P0084
+   A: bx 2021 aria e :: BX 2021-ARIA E :: lenders=[Blackstone] industry=[]
+   B: bx 2021 aria g :: BX 2021-ARIA G :: lenders=[Blackstone] industry=[]
+P0085
+   A: carolina center for autism services :: Carolina Center for Autism Services, LLC :: lenders=[Muzinich Corporate Lending Income Fund, Inc.] industry=[Health Care Services]
+   B: center for autism :: Center for Autism and Related Disorders, LLC :: lenders=[Varagon Capital Corp, Ares] industry=[Health Care Providers & Services]
+P0086
+   A: allen media :: Allen Media, LLC || Allen Media, LLC. :: lenders=[OFS, Cion Investment Corp] industry=[Cable and Other Subscription Programming]
+   B: ma allen :: MA Allen LLC dba Premier Martial Arts :: lenders=[Newtek Business Services Corp.] industry=[]
+P0087
+   A: augusta sportswear investment :: Augusta Sportswear Investment :: lenders=[Audax] industry=[Consumer Goods]
+   B: team augusta sportswear :: Team Acquisition, LLC, Augusta Sportswear, Inc., and Team Holding, LLC :: lenders=[Ares] industry=[]
+P0088
+   A: staples :: Staples, Inc. || Staples, Inc :: lenders=[Oaktree, HPS, OFS] industry=[Office Services & Supplies]
+   B: staples canada ulc :: Staples Canada ULC :: lenders=[Main Street] industry=[]
+P0089
+   A: lightspeed buyter :: Lightspeed Buyter, Inc. :: lenders=[Morgan Stanley] industry=[]
+   B: lightspeed systems :: Lightspeed Systems, LLC || Lightspeed Systems :: lenders=[Fidelity] industry=[Application Software]
+P0090
+   A: schlesinger global :: Schlesinger Global, Inc. || Schlesinger Global, LLC :: lenders=[PennantPark, Apollo] industry=[Business Services]
+   B: schlesinger schlesinger global :: Schlesinger Group Schlesinger Global, LLC :: lenders=[Apollo] industry=[High Tech Industries]
+P0091
+   A: food mart :: Usman Jalil, LLC dba Food Mart :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: stop n save food mart :: Sujata Inc dba Stop N Save Food Mart and Dhruvesh Patel :: lenders=[Newtek Business Services Corp.] industry=[]
+P0092
+   A: sapphire telecom :: Sapphire Telecom, Inc. || Sapphire Telecom Inc :: lenders=[Churchill] industry=[]
+   B: tmf sapphire :: TMF Sapphire Bidco B.V. || TMF Sapphire Bidco, BV :: lenders=[New Mountain, Blue Owl] industry=[]
+P0093
+   A: edison as :: Edison Bidco AS || Edison Bidco, AS :: lenders=[Blackstone] industry=[]
+   B: walker edison :: Walker Edison :: lenders=[Bain Capital] industry=[Consumer Goods]
+P0094
+   A: dealer :: Auto CRM LLC (dba Dealer Holdings) :: lenders=[Fidus Investment Corp] industry=[Information Technology Services]
+   B: proactive dealer solutions :: Proactive Dealer Solutions, LLC :: lenders=[Star Mountain Lower Middle-Market Capital Corp] industry=[]
+P0095
+   A: midland :: Midland Acquisition, LLC || Midland Acquisition, L.P. :: lenders=[Goldman Sachs, Antares] industry=[Oil, Gas & Consumable Fuels]
+   B: rochester midland :: Rochester Midland Corporation :: lenders=[Apollo] industry=[Chemicals]
+P0096
+   A: zeus fire security :: Zeus Fire & Security :: lenders=[Bain Capital] industry=[Construction & Building]
+   B: zeus fire security first lien senior secured loan :: Zeus Fire & Security First Lien Senior Secured Loan :: lenders=[Bain Capital] industry=[Construction & Building]
+P0097
+   A: flynn restaurant :: Flynn Restaurant Group LP || Flynn Restaurant Group, LP :: lenders=[Blackstone, HPS, Oaktree] industry=[Restaurants]
+   B: flynn restaurant flynn restaurant :: FLYNN RESTAURANT Flynn Restaurant Group LP || FLYNN RESTAURANT GROUP Flynn Restaurant Group LP :: lenders=[Apollo] industry=[Hotels, Restaurants & Leisure]
+P0098
+   A: octagon :: Octagon 78, Ltd. || Octagon 52 Ltd :: lenders=[Blackstone, HPS, Sixth Street] industry=[]
+   B: octagon investment partners :: Octagon Investment Partners 39, Ltd. || Octagon Investment Partners 41, Ltd. :: lenders=[Prospect, Blackstone, OFS] industry=[]
+P0099
+   A: project marron b 625 :: Project Marron B+625 :: lenders=[FS KKR] industry=[]
+   B: project marron c 625 :: Project Marron C+625 :: lenders=[FS KKR] industry=[]
+P0100
+   A: iron mountain :: Iron Mountain Inc :: lenders=[Crescent, Blackstone] industry=[Capital Goods]
+   B: iron mountain manassas :: Iron Mountain Manassas :: lenders=[Blackstone] industry=[]
+P0101
+   A: automotive crash champions champions financing :: Automotive Crash Champions Champions Financing Inc :: lenders=[Apollo] industry=[]
+   B: champions financing :: Champions Financing Inc. :: lenders=[Great Elm Capital Corp.] industry=[Automobiles]
+P0102
+   A: hilb thg :: Hilb Group Thg Acquisition, LLC :: lenders=[Apollo] industry=[Insurance]
+   B: insurance hilb thg :: Insurance Hilb Group Thg Acquisition, LLC :: lenders=[Apollo] industry=[]
+P0103
+   A: brewmasters tavern :: Bellas Sports Pub, Inc dba Brewmasters Tavern :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: tavern :: Tavern Holdings, LLC :: lenders=[Brightwood Capital Corp I] industry=[]
+P0104
+   A: potter :: Potter Buyer, LLC :: lenders=[Morgan Stanley] industry=[Building Products]
+   B: potter electric signal :: Potter Electric Signal Company :: lenders=[Crescent] industry=[Capital Goods]
+P0105
+   A: hwh unlimited :: HWH Unlimited, Inc. :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: unlimited investors :: Unlimited Investors Group, Inc. :: lenders=[Newtek Business Services Corp.] industry=[]
+P0106
+   A: concert golf partners l l c :: Concert Golf Partners Holdco L L C :: lenders=[Bain Capital] industry=[]
+   B: hotel gaming leisure concert golf partners :: Hotel, Gaming & Leisure Concert Golf Partners Holdco || Hotel, Gaming & Leisure Concert Golf Partners Holdco LLC :: lenders=[Bain Capital] industry=[]
+P0107
+   A: encore :: Encore Holdings, LLC || Encore Holdings, LLC. :: lenders=[Morgan Stanley, Golub, Apollo] industry=[Commercial Services & Supplies]
+   B: wash encore :: Wash Encore Holdings, LLC :: lenders=[Ares] industry=[]
+P0108
+   A: abc plumbing :: ABC Investment Holdco Inc. (dba ABC Plumbing) || RPC ABC Investment Holdings LLC (dba ABC Plumbing) :: lenders=[Goldman Sachs] industry=[Diversified Consumer Services]
+   B: peltram plumbing :: Peltram Plumbing Holdings, LLC || Peltram Plumbing Holdings LLC :: lenders=[Stellus] industry=[]
+P0109
+   A: flsd osp embedded :: FLSD OSP Embedded Purchaser, LLC :: lenders=[PennantPark] industry=[Aerospace and Defense]
+   B: osp embedded aggregator :: OSP Embedded Aggregator, LP :: lenders=[PennantPark] industry=[Aerospace and Defense]
+P0110
+   A: broad river :: Broad River Ltd :: lenders=[Blackstone] industry=[]
+   B: broad river 2020 :: Broad River Ltd 2020-1 :: lenders=[Blackstone] industry=[]
+P0111
+   A: dermatology :: Dermatology Intermediate Holdings III, Inc. || Dermatology Intermediate Holdings III, Inc :: lenders=[First Eagle Private Credit Fund, Blue Owl, Churchill] industry=[Health Care Providers & Services]
+   B: west dermatology management :: West Dermatology Management Holdings, LLC || West Dermatology Management Holdings, LLC. :: lenders=[AB, Cion Investment Corp] industry=[Healthcare]
+P0112
+   A: keystone :: Keystone Bidco B.V. || Keystone Purchaser, LLC :: lenders=[Barings, Silver Capital Holdings Llc, Onex Direct Lending Bdc Fund] industry=[Ground Transportation]
+   B: machinery mrc keystone :: Machinery-MRC Keystone Acquisition LLC (Automated Handing Solutions) :: lenders=[Kayne Anderson] industry=[]
+P0113
+   A: circor cube industrials :: Circor Cube Industrials Buyer, Inc. :: lenders=[Apollo] industry=[Machinery]
+   B: circor cube industrials cube a d :: Circor Cube Industrials Buyer, Inc./Cube A&D Buyer Inc. :: lenders=[Apollo] industry=[]
+P0114
+   A: hunter :: Hunter Holdco 3 Limited :: lenders=[New Mountain] industry=[]
+   B: hunter uk :: Hunter UK Bidco, Ltd. || Hunter UK Bidco Ltd :: lenders=[Blackstone] industry=[]
+P0115
+   A: monitorus sapphire aggregator s a r l :: Monitorus Holding Llc Sapphire Aggregator S A R L :: lenders=[Stellus] industry=[]
+   B: sapphire oy :: Sapphire Bidco Oy || Sapphire Bidco Oy. :: lenders=[Golub] industry=[]
+P0116
+   A: ardonagh 3 ardonagh :: Ardonagh Midco 3 Limited, Ardonagh Group Finco Pty Limited, and MDCP Co-Investors (Jade I), L.P. :: lenders=[Ares] industry=[]
+   B: ardonagh the :: Ardonagh Group Ltd/The :: lenders=[FS KKR] industry=[Insurance]
+P0117
+   A: cardinal :: Cardinal Parent, Inc. || Cardinal Parent, Inc. and Packers Software Intermediate Holdings, Inc. :: lenders=[New Mountain, Ares, Antares] industry=[IT Services]
+   B: project cardinal :: Project Cardinal Acquisition, LLC :: lenders=[Ares] industry=[]
+P0118
+   A: denali 2 :: Denali Midco 2 LLC 2 :: lenders=[OHA] industry=[]
+   B: denali water solutions :: Denali Water Solutions || Denali Water Solutions LLC :: lenders=[Audax, FS KKR] industry=[Commercial Services & Supplies]
+P0119
+   A: amcp clean :: AMCP Clean Acquisition Company, LLC || AMCP Clean Acquisition Co LLC :: lenders=[Ares, Bain Capital, Investcorp] industry=[Hotels, Restaurants & Leisure]
+   B: business amcp clean :: Business AMCP Clean Acquisition Company, LLC :: lenders=[Bain Capital] industry=[]
+P0120
+   A: walker edison :: Walker Edison :: lenders=[Bain Capital] industry=[Consumer Goods]
+   B: walker edison furniture ddtl :: Walker Edison Furniture Company LLC - DDTL :: lenders=[PennantPark] industry=[Wholesale]
+P0121
+   A: spartan :: Spartan Bidco Pty Ltd (StarRez) || Spartan Bidco PTY LTD :: lenders=[BlackRock, Antares, Golub] industry=[Internet]
+   B: spartan college :: Spartan College LLC :: lenders=[Msd Investment Corp.] industry=[Consumer]
+P0122
+   A: associations :: Associations, Inc. || Associations Inc. :: lenders=[New Mountain, Morgan Stanley, OHA] industry=[Construction & Building]
+   B: commercial services supplies associa associations :: Commercial Services & Supplies Associa Associations Inc. :: lenders=[Apollo] industry=[]
+P0123
+   A: admiral s cove :: Admiral's Cove Holdings LLC :: lenders=[Benefit Street] industry=[Multifamily]
+   B: ds admiral :: DS Admiral Bidco, LLC || DS Admiral Bidco LLC :: lenders=[New Mountain, HPS, Ares] industry=[Software]
+P0124
+   A: business insight global :: Business Insight Global :: lenders=[Audax] industry=[]
+   B: insight :: Insight, LLC || Insight Borrower, LLC :: lenders=[Main Street, Crescent, SLR] industry=[Software & Services]
+P0125
+   A: compex legal services :: Compex Legal Services, Inc. || Compex Legal Services, Inc :: lenders=[PennantPark, Ares, Churchill] industry=[Professional Services]
+   B: magna legal services :: Magna Legal Services LLC || Magna Legal Services :: lenders=[FS KKR, Audax] industry=[Commercial & Professional Services]
+P0126
+   A: white :: White Bidco Limited :: lenders=[Barings] industry=[Technology]
+   B: white lotus home :: Panditos LLC dba White Lotus Home :: lenders=[Newtek Business Services Corp.] industry=[]
+P0127
+   A: brown :: Brown Group Holding, LLC || Brown Group Holding LLC :: lenders=[Goldman Sachs, Ares, Golub] industry=[Construction & Engineering]
+   B: brown root revolver :: Brown & Root Revolver :: lenders=[Msd Investment Corp.] industry=[Commercial & Professional Services]
+P0128
+   A: lightspeed :: Lightspeed Buyer, Inc. || Lightspeed Buyer Inc. :: lenders=[Morgan Stanley, PennantPark, Crescent] industry=[Health Care Technology]
+   B: lightspeed systems :: Lightspeed Systems, LLC || Lightspeed Systems :: lenders=[Fidelity] industry=[Application Software]
+P0129
+   A: banks computer services :: Banks Computer Services, Inc. :: lenders=[Morgan Stanley] industry=[]
+   B: computer services :: Computer Services, Inc. || Computer Services, Inc. (dba CSI) :: lenders=[Blue Owl, Goldman Sachs, Ares] industry=[Financial Services]
+P0130
+   A: kenco :: Kenco || Kenco Group, Inc. :: lenders=[Churchill, Audax, Adams Street Credit Solutions Fund] industry=[Transportation]
+   B: kenco investment :: Kenco Investment :: lenders=[Audax] industry=[Transportation]
+P0131
+   A: bristol :: Bristol LLC :: lenders=[Benefit Street] industry=[Multifamily]
+   B: bristol hospice delayed draw term loan :: Bristol Hospice Delayed Draw Term Loan :: lenders=[Portman Ridge Finance Corp] industry=[Healthcare & Pharmaceuticals]
+P0132
+   A: alera alera :: Alera Group Alera Group, Inc. || Alera Group Alera Group Intermediate Holdings, Inc. :: lenders=[Apollo] industry=[Insurance]
+   B: alera investment :: Alera Investment :: lenders=[Audax] industry=[Banking, Finance, Insurance & Real Estate]
+P0133
+   A: acp maverick :: ACP Maverick Holdings, Inc. :: lenders=[Churchill] industry=[]
+   B: maverick gaming :: Maverick Gaming LLC :: lenders=[Great Elm Capital Corp.] industry=[Casinos & Gaming]
+P0134
+   A: consolidated machine :: Consolidated Machine and Tool Holdings, LLC :: lenders=[Star Mountain Lower Middle-Market Capital Corp] industry=[]
+   B: consolidated machine tool :: Consolidated Machine & Tool Holdings, LLC :: lenders=[Star Mountain Lower Middle-Market Capital Corp] industry=[]
+P0135
+   A: comfort :: Comfort Buyer, LLC || Comfort Buyer, LLC (dba Suncrest Hospice) :: lenders=[Stepstone Private Credit Fund Llc, Blue Owl] industry=[Health Care Services]
+   B: visual comfort vc gb :: Visual Comfort VC GB Holdings I Corp :: lenders=[Apollo] industry=[Building Products]
+P0136
+   A: business heartland investment :: Business Heartland Investment :: lenders=[Audax] industry=[]
+   B: heartland home services investment :: Heartland Home Services Investment :: lenders=[Morgan Stanley] industry=[Diversified Consumer Services]
+P0137
+   A: pf growth partners :: PF Growth Partners, LLC || PF Growth Partners LLC :: lenders=[AB, Carlyle, Stepstone Private Credit Fund Llc] industry=[Consumer Non-Cyclical]
+   B: pf growth partners one :: PF Growth Partners, LLC One :: lenders=[AB] industry=[Consumer Non-Cyclical]
+P0138
+   A: cyber advisors :: Cyber Advisors, LLC :: lenders=[Stepstone Private Credit Fund Llc] industry=[IT Consulting & Other Services]
+   B: cyber cyber :: Cyber US Bidco LLC, Cyber Bidco Limited, and Cyber Midco Limited :: lenders=[Ares] industry=[]
+P0139
+   A: arcus biosciences :: Arcus Biosciences, Inc. :: lenders=[Hercules Capital, Inc.] industry=[Drug Discovery & Development]
+   B: yuva biosciences :: Yuva Biosciences, Inc. :: lenders=[Venture Lending & Leasing Ix, Inc., Wti Fund X, Inc.] industry=[]
+P0140
+   A: acrisure acrisure finance :: Acrisure LLC / Acrisure Finance Inc. :: lenders=[Muzinich Corporate Lending Income Fund, Inc.] industry=[Insurance]
+   B: acrisure fin :: Acrisure LLC / Fin Inc. :: lenders=[Muzinich Corporate Lending Income Fund, Inc.] industry=[Insurance]
+P0141
+   A: sunoco :: Sunoco LP :: lenders=[Blackstone] industry=[]
+   B: sunoco homestead :: Vege Investments, LLC dba Sunoco Homestead :: lenders=[Newtek Business Services Corp.] industry=[]
+P0142
+   A: monitorus sapphire aggregator r l :: Monitorus Holding, LLC Sapphire Aggregator S.a r.l. || Monitorus Holding, LLC, Sapphire Aggregator S.a r.l. :: lenders=[Stellus] industry=[]
+   B: sapphire aggregator r l :: Sapphire Aggregator S.A R L. :: lenders=[Stellus] industry=[]
+P0143
+   A: berry global vybond :: Berry Global Vybond Buyer, LLC :: lenders=[Apollo] industry=[Containers & Packaging]
+   B: bery global vybond :: Bery Global Vybond Buyer, LLC :: lenders=[Apollo] industry=[Containers & Packaging]
+P0144
+   A: faropoint atlantic :: Faropoint Atlantic :: lenders=[Blackstone] industry=[]
+   B: gfp atlantic :: GFP Atlantic Holdco 2, LLC || GFP Atlantic Holdco , LLC :: lenders=[Golub] industry=[]
+P0145
+   A: ascent :: Ascent Midco, LLC || Ascent Holdings LLC and First Ascent, LLC :: lenders=[Monroe, Newtek Business Services Corp.] industry=[]
+   B: ascent lifting :: Ascent Lifting, Inc || Ascent Lifting, Inc. :: lenders=[Twin Brook] industry=[]
+P0146
+   A: diligent :: Diligent Corporation || Diligent Corporation (fka Diamond Merger Sub II, Corp.) :: lenders=[New Mountain, Morgan Stanley, Goldman Sachs] industry=[Professional Services]
+   B: diligent delivery systems :: Diligent Delivery Systems :: lenders=[Gladstone] industry=[]
+P0147
+   A: aspen dental admi :: Aspen Dental- ADMI Corp :: lenders=[Crescent] industry=[Health Care Equipment and Services]
+   B: aspen dental management :: Aspen Dental Management Inc. || Aspen Dental Management Inc :: lenders=[HPS, First Eagle Private Credit Fund] industry=[Health Care Providers & Services]
+P0148
+   A: gp tiger :: Gp Tiger Intermediate, LLC :: lenders=[Andalusian Credit Company, Llc] industry=[]
+   B: tiger :: Tiger Acquisition, LLC (dba Sabre Industries) || Tiger 21, LLC :: lenders=[Stellus, Blackstone, Goldman Sachs] industry=[Wireless Telecommunication Services]
+P0149
+   A: insurance brokers world insurance associates a r :: Insurance Brokers World Insurance Associates A&R :: lenders=[Stepstone Private Credit Fund Llc] industry=[Insurance Brokers]
+   B: liberty insurance brokers :: Liberty Company Insurance Brokers LLC :: lenders=[Barings] industry=[]
+P0150
+   A: natural partners :: Natural Partners, Inc. || Natural Partners, LLC :: lenders=[Blue Owl, Msd Investment Corp., Apollo] industry=[Healthcare & Pharmaceuticals]
+   B: natural partners natural partners :: Natural Partners Natural Partners, Inc. :: lenders=[Apollo] industry=[Personal Products]
+P0151
+   A: coller evergreen cfo :: Coller Evergreen CFO I, L.P. :: lenders=[Stone Point] industry=[]
+   B: evergreen ix :: Evergreen IX Borrower , LLC :: lenders=[Golub] industry=[]
+P0152
+   A: rarebreed veterinary partners :: Rarebreed Veterinary Partners, Inc. :: lenders=[Apollo, New Mountain] industry=[Health Care Providers & Services]
+   B: western veterinary partners :: Western Veterinary Partners LLC || Western Veterinary Partners, LLC :: lenders=[Twin Brook, SLR] industry=[Diversified Consumer Services]
+P0153
+   A: palmetto solar :: Palmetto Solar, LLC :: lenders=[HPS] industry=[]
+   B: palmetto te :: Palmetto TE Borrower LLC :: lenders=[HPS] industry=[]
+P0154
+   A: alliance laundry systems :: Alliance Laundry Systems LLC || Alliance Laundry Systems, LLC :: lenders=[Ares, Morgan Stanley, Palmer Square Capital Bdc Inc.] industry=[Machinery]
+   B: capital equipment alliance laundry :: Capital Equipment Alliance Laundry :: lenders=[Bain Capital] industry=[]
+P0155
+   A: benson crane service :: JJBen, Corporation dba Benson Crane Service :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: crane 1 service :: Crane 1 Service ,Inc. :: lenders=[PennantPark] industry=[Commercial Service & Supplies]
+P0156
+   A: coral :: Coral-US Co-Borrower LLC || Coral-Us Co-Borrower LLC :: lenders=[Antares, AB, Crescent] industry=[Telecommunication Services]
+   B: texas corral texas coral restaurants :: Texcor, Inc.dba Texas Corral,Texas Coral Restaurants II, Inc. :: lenders=[Newtek Business Services Corp.] industry=[]
+P0157
+   A: faza contractors :: Faza Contractors Inc. :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: jesus and son s landscape contractors :: Jesus and Son's Landscape Contractors, LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0158
+   A: island :: Island Bidco AB :: lenders=[Golub] industry=[]
+   B: rhode island tennis management :: Rhode Island Tennis Management LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0159
+   A: paradigm :: Paradigm Parent, LLC || Paradigm Parent LLC :: lenders=[FS KKR, Agl Private Credit Income Fund, Onex Direct Lending Bdc Fund] industry=[Health Care Equipment & Services]
+   B: patterson companies paradigm :: Patterson Companies Paradigm Parent, LLC :: lenders=[Apollo] industry=[Health Care Providers & Services]
+P0160
+   A: victory :: Victory Buyer, LLC || Victory Buyer LLC :: lenders=[Blackstone, Benefit Street, Antares] industry=[Industrials]
+   B: victory capital :: Victory Capital Holdings Inc :: lenders=[Barings] industry=[]
+P0161
+   A: cifc funding 2022 vi :: CIFC Funding 2022-VI, Ltd. :: lenders=[Barings] industry=[]
+   B: cifc funding 2025 vi :: CIFC Funding 2025-VI Ltd :: lenders=[Ares] industry=[]
+P0162
+   A: crane 1 services :: Crane 1 Services, Inc. || Crane 1 Services, Inc :: lenders=[PennantPark] industry=[Commercial Services & Supplies]
+   B: flsd crane 1 services :: FLSD Crane 1 Services, Inc. :: lenders=[PennantPark] industry=[Commercial Services & Supplies]
+P0163
+   A: aptus 1724 :: Aptus 1724 Gmbh :: lenders=[Bain Capital] industry=[Media]
+   B: aptus 1829 :: Aptus 1829. GmbH :: lenders=[Barings] industry=[Chemicals, Plastics, and Rubber]
+P0164
+   A: champion air :: Champion Air, LLC || Champion Air LLC :: lenders=[SLR] industry=[Airlines]
+   B: champion elevator operating :: Champion Elevator Operating Corporation || Champion Elevator Operating Corporation. :: lenders=[Varagon Capital Corp] industry=[Commercial Services & Supplies]
+P0165
+   A: charter communications operating :: Charter Communications Operating, LLC :: lenders=[Benefit Street, Ares, Apollo] industry=[Cable]
+   B: media charter communications cco cco capital :: Media Charter Communications CCO Holdings LLC / CCO Holdings Capital Corp :: lenders=[Apollo] industry=[]
+P0166
+   A: independent life :: Independent Life LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: independent power producers energy traders natgasoline :: Independent Power Producers & Energy Traders Natgasoline LLC :: lenders=[Fidelity, Palmer Square Capital Bdc Inc.] industry=[Chemicals]
+P0167
+   A: signco america sparkle :: Signco America LP & Sparkle corporation Inc. :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: sparkle 2 :: Sparkle Holdco 2 Corp. 2 :: lenders=[HPS] industry=[]
+P0168
+   A: erie construction :: Erie Construction :: lenders=[Churchill] industry=[]
+   B: erie construction mid west :: Erie Construction Mid-west, LLC || Erie Construction Mid-West, LLC :: lenders=[SLR, Churchill] industry=[Building Products]
+P0169
+   A: broad river :: Broad River Ltd :: lenders=[Blackstone] industry=[]
+   B: broad river 2020 1 class er :: Broad River Ltd 2020-1 - Class ER :: lenders=[Blackstone] industry=[]
+P0170
+   A: neptune :: Neptune Bidco US Inc. || Neptune Bidco US Inc :: lenders=[Golub, Ares, Blue Owl] industry=[Communication Services]
+   B: sk neptune husky finance :: SK Neptune Husky Finance SARL :: lenders=[Benefit Street] industry=[Chemicals]
+P0171
+   A: clearwater :: CLEARWATER GROUP, LLC :: lenders=[Capital Southwest Corp] industry=[]
+   B: clearwater outdoor design ccd exca :: CCD Construction Services LLC dba Clearwater Outdoor Design, CCD Exca :: lenders=[Newtek Business Services Corp.] industry=[]
+P0172
+   A: aal delaware :: AAL Delaware :: lenders=[Golub] industry=[]
+   B: acuren delaware :: Acuren Delaware Holdco, Inc. || Acuren Delaware Holdco Inc. :: lenders=[Antares, First Eagle Private Credit Fund, BlackRock] industry=[Commercial Services and Supplies]
+P0173
+   A: pars :: PARS Group LLC :: lenders=[Apollo] industry=[Hotels, Restaurants & Leisure]
+   B: pars pars :: PARS PARS Group LLC :: lenders=[Apollo] industry=[Hotels, Restaurants & Leisure]
+P0174
+   A: material :: Material Holdings, LLC :: lenders=[Carlyle, Blackstone] industry=[Business Services]
+   B: naumann hobbs material handling :: Naumann/Hobbs Material Handling Corporation II, Inc. :: lenders=[Stellus] industry=[]
+P0175
+   A: vessco water :: Vessco Water :: lenders=[Bain Capital, Audax] industry=[Utilities]
+   B: vessco water unitranche ddtl :: Vessco Water Unitranche DDTL :: lenders=[Audax] industry=[]
+P0176
+   A: relativity :: Relativity Intermediate Holdco, LLC || RELATIVITY INTERMEDIATE HOLDCO LLC :: lenders=[Golub, New Mountain, Blue Owl] industry=[Software]
+   B: relativity oda senior secured loans :: Relativity ODA LLC, Senior Secured Loans LLC || Relativity ODA LLC, Senior Secured Loans LLC (Revolver) :: lenders=[Monroe] industry=[]
+P0177
+   A: harford gold :: Harford Gold Group, LLC :: lenders=[Chicago Atlantic Bdc, Inc.] industry=[]
+   B: hartford gold :: Hartford Gold Group, LLC :: lenders=[Chicago Atlantic Bdc, Inc.] industry=[Finance and Insurance]
+P0178
+   A: iron main investments :: Iron-Main Investments, LLC :: lenders=[Main Street] industry=[]
+   B: iron throne investments :: Iron Throne Investments LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0179
+   A: liftforward s p v l l c :: Liftforward S P V I I, L L C :: lenders=[Monroe] industry=[]
+   B: liftforward spv :: Liftforward SPV II, LLC || Liftforward SPV II LLC :: lenders=[Monroe] industry=[]
+P0180
+   A: escala family dentistry :: Saul Escala DDS, P.C dba Escala Family Dentistry :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: riccobene associates family dentistry :: Riccobene Associates Family Dentistry :: lenders=[Audax] industry=[Health Care Providers & Services]
+P0181
+   A: cbam 2018 :: CBAM 2018-8 Ltd :: lenders=[Blackstone] industry=[]
+   B: cbam 2018 8 class e1r :: CBAM 2018-8 Ltd - Class E1R :: lenders=[Blackstone] industry=[]
+P0182
+   A: ubeo :: UBEO, LLC || Ubeo, LLC :: lenders=[Antares, PennantPark, Churchill] industry=[Technology Hardware, Storage and Peripherals]
+   B: ubeo llcc :: UBEO, LLCC :: lenders=[Antares] industry=[Technology Hardware, Storage and Peripherals]
+P0183
+   A: a2z automation :: A2Z Automation Group LLC :: lenders=[Newtek Business Services Corp.] industry=[Professional, Scientific, and Technical Services]
+   B: inspire automation :: Systec Corporation (dba Inspire Automation) || SYSTEC CORPORATION (DBA INSPIRE AUTOMATION) :: lenders=[Capital Southwest Corp] industry=[]
+P0184
+   A: onedigital :: OneDigital Borrower LLC || OneDigital Borrower, LLC :: lenders=[Blue Owl, HPS, Ares] industry=[Insurance]
+   B: onedigital achilles :: OneDigital Holdings, Achilles Holdco :: lenders=[Ares] industry=[]
+P0185
+   A: audax credit bdc :: Audax Credit BDC, Inc. || AUDAX CREDIT BDC, INC. :: lenders=[Audax] industry=[Banking, Finance, Insurance & Real Estate]
+   B: ptfl inv audax credit bdc :: Ptfl Inv Audax Credit BDC, Inc. || Ptfl Inv Audax Credit BDC, Inc. (dba NCNA Inv Metals & Mining Dynatect) :: lenders=[Audax, Antares] industry=[Capital Equipment]
+P0186
+   A: hyperion :: Hyperion :: lenders=[Churchill] industry=[]
+   B: hyperion refinance r l :: Hyperion Refinance S.a r.l. || Hyperion Refinance S.a r.l (dba Howden Group) :: lenders=[Blue Owl, Ares, Blackstone] industry=[]
+P0187
+   A: american airlines :: American Airlines, Inc. || American Airlines Inc :: lenders=[Blackstone, Blue Owl, Crescent] industry=[Transportation]
+   B: american airlines aadvan :: American Airlines/aadvan :: lenders=[Muzinich Corporate Lending Income Fund, Inc.] industry=[Airlines]
+P0188
+   A: sunrise :: Sunrise Acquisition Bidco Limited || Sunrise HoldCo III B.V. :: lenders=[Barings, Churchill] industry=[]
+   B: sunrise diner :: Freedom Toast LLC dba Sunrise Diner :: lenders=[Newtek Business Services Corp.] industry=[]
+P0189
+   A: forward keystone :: Forward Keystone Holdings, LP :: lenders=[Ares] industry=[]
+   B: mrc keystone :: MRC Keystone Acquisition LLC (Automated Handing Solutions) || MRC Keystone Acquisition LLC :: lenders=[Kayne Anderson] industry=[Machinery]
+P0190
+   A: by lj avalon :: By LJ Avalon Holdings, LLC :: lenders=[PennantPark] industry=[Environmental]
+   B: lj avalon :: LJ Avalon Holdings, LLC || LJ Avalon Holdings, LLC (Ardurra) :: lenders=[Morgan Stanley, BlackRock, PennantPark] industry=[Construction & Engineering]
+P0191
+   A: emergence mobility technologies :: Emergence Mobility Technologies, Inc :: lenders=[Crestline Lending Solutions, Llc] industry=[]
+   B: g 3 mobility :: G-3 Mobility Buyer LLC :: lenders=[Varagon Capital Corp] industry=[IT Services]
+P0192
+   A: planet :: Planet US Buyer LLC || Planet US Buyer, LLC :: lenders=[HPS, Redwood Enhanced Income Corp., BlackRock] industry=[Consumer Services]
+   B: planet dds delayed draw loan :: Planet DDS - Delayed Draw Loan :: lenders=[Commonwealth Credit Partners Bdc I, Inc.] industry=[Software]
+P0193
+   A: integrative nutrition :: Integrative Nutrition, LLC :: lenders=[PennantPark] industry=[Consumer Services]
+   B: nutrition 101 :: Nutrition 101 Buyer, LLC (101 Inc) || Nutrition 101 Buyer LLC (a/k/a 101, Inc.) :: lenders=[Churchill] industry=[]
+P0194
+   A: gainwell :: Gainwell Acquisition Corp. || Gainwell Acquisition Corp :: lenders=[BlackRock, Palmer Square Capital Bdc Inc., Morgan Stanley] industry=[Health Care Technology]
+   B: health care technology gainwell :: Health Care Technology Gainwell Acquisition Corp. :: lenders=[Antares] industry=[Health Care Technology]
+P0195
+   A: itp aero propulsion bc newco :: ITP Aero Propulsion BC Newco LLC :: lenders=[Apollo] industry=[Aerospace & Defense]
+   B: propulsion bc newco :: Propulsion BC Newco, LLC || Propulsion BC Newco LLC :: lenders=[Apollo] industry=[Aerospace & Defense]
+P0196
+   A: by infinity home services :: By Infinity Home Services Holdco, Inc. :: lenders=[PennantPark] industry=[Commercial Services & Supplies]
+   B: infinity home services d s amalco :: Infinity Home Services HoldCo, Inc., D&S Amalco and IHS Parent Holdings, L.P. :: lenders=[Ares] industry=[]
+P0197
+   A: hanger amendment no 2 incremental term loan massmutual spv facility :: Hanger Inc. Amendment No. 2 Incremental Term Loan | MassMutual SPV I Facility :: lenders=[Stepstone Private Credit Fund Llc] industry=[Health Care]
+   B: massmutual spv facility :: MassMutual SPV I Facility :: lenders=[Stepstone Private Credit Fund Llc] industry=[Health Care]
+P0198
+   A: liberty tire recycling ltr :: Liberty Tire Recycling LTR Intermediate Holdings, Inc. :: lenders=[Apollo] industry=[Commercial Services & Supplies]
+   B: wpn recycling :: WPN Recycling Company LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0199
+   A: media associations :: Media Associations Inc. :: lenders=[Apollo] industry=[]
+   B: real estate management development associa associations :: Real Estate Management & Development Associa Associations Inc. :: lenders=[Apollo] industry=[]
+P0200
+   A: aurora bc :: Aurora BC Group Holdings, Inc. :: lenders=[Antares] industry=[]
+   B: aurora lux :: Aurora Lux FinCo S.A.R.L. (Luxembourg) || Aurora Lux Finco S.A.R.L. :: lenders=[Carlyle, Oaktree, Golub] industry=[Software]
+P0201
+   A: 196 24 sweep :: 196.24% Sweep Purchaser LLC :: lenders=[Goldman Sachs] industry=[Commercial Services & Supplies]
+   B: sweep :: Sweep Purchaser LLC || Sweep Purchaser, LLC :: lenders=[Morgan Stanley, Goldman Sachs] industry=[Commercial Services & Supplies]
+P0202
+   A: consilio compusoft :: Consilio Midco Limited, Compusoft US LLC, and Consilio Investment Holdings, L.P. :: lenders=[Ares] industry=[]
+   B: gi consilio :: GI Consilio Parent, LLC || GI Consilio Parent LLC (Skopima Consilio Parent LLC) :: lenders=[BlackRock, Blackstone, Barings] industry=[Professional Services]
+P0203
+   A: hw lochner industrials :: HW Lochner Industrials :: lenders=[BC Partners] industry=[]
+   B: hw lochner industrials one :: HW Lochner Industrials One :: lenders=[BC Partners] industry=[]
+P0204
+   A: champions :: Champions Holdco, Inc. :: lenders=[Fortress Private Lending Fund] industry=[Automobilers & Components]
+   B: champions financing :: Champions Financing Inc. :: lenders=[Great Elm Capital Corp.] industry=[Automobiles]
+P0205
+   A: elmwood warehouse orchid :: Elmwood Warehouse Orchid 1, Ltd. :: lenders=[Ares] industry=[]
+   B: orchid :: Orchid Merger Sub II, LLC :: lenders=[Palmer Square Capital Bdc Inc.] industry=[Software]
+P0206
+   A: diversified consumer services ultra clean :: Diversified Consumer Services Ultra Clean Holdco LLC :: lenders=[Apollo] industry=[]
+   B: ultra clean :: Ultra Clean Holdco LLC || Ultra Clean Holdings, Inc. :: lenders=[Monroe, Apollo, Ares] industry=[Diversified Consumer Services]
+P0207
+   A: nrg controls :: NRG Controls :: lenders=[Crescent] industry=[Commercial & Professional Services]
+   B: vibration mountings amp controls :: Vibration Mountings amp; Controls, Inc :: lenders=[Whitehorse Finance, Inc.] industry=[]
+P0208
+   A: kodiak :: Kodiak Buyer, LLC || Kodiak :: lenders=[Morgan Stanley, Golub, Churchill] industry=[Diversified Consumer Services]
+   B: kodiak kodiak bp :: Kodiak Kodiak BP, LLC :: lenders=[Apollo] industry=[Building Products]
+P0209
+   A: verus 2024 5 b2 :: VERUS 2024-5 B2 :: lenders=[Blackstone] industry=[]
+   B: verus 2025 3 b2 :: VERUS 2025-3 B2 :: lenders=[Blackstone] industry=[]
+P0210
+   A: ai circle :: AI Circle Bidco Limited :: lenders=[HPS] industry=[]
+   B: grand circle grand circle :: Grand Circle Corporation, Grand Circle LLC and The Grand Circle River Cruise Lines LLC :: lenders=[Fortress Private Lending Fund] industry=[Consumer Services]
+P0211
+   A: madison park funding series 2025 65a :: Madison Park Funding Ltd, Series 2025 -65A :: lenders=[Sixth Street] industry=[]
+   B: madison park funding series 2025 65a structured credit :: Madison Park Funding Ltd, Series 2025 -65A Structured Credit :: lenders=[Sixth Street] industry=[]
+P0212
+   A: vero biotech :: VERO Biotech LLC || Vero Biotech Inc. :: lenders=[Monroe, Runway Growth Finance Corp.] industry=[Health Care Technology]
+   B: verp biotech :: Verp Biotech Inc. :: lenders=[Monroe] industry=[]
+P0213
+   A: michael baker :: Michael Baker :: lenders=[Msd Investment Corp.] industry=[Construction & Building]
+   B: michael baker international :: Michael Baker International, LLC || Michael Baker International LLC :: lenders=[New Mountain, Benefit Street, Palmer Square Capital Bdc Inc.] industry=[Professional Services]
+P0214
+   A: american educational services :: Fimac Inc dba American Educational Services :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: empowering families educational services :: Empowering Families Educational Services :: lenders=[Newtek Business Services Corp.] industry=[]
+P0215
+   A: chicago :: Chicago US Midco III, LP :: lenders=[Churchill, Ares] industry=[]
+   B: joyce outdoor advertising chicago :: Joyce Outdoor Advertising Chicago LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0216
+   A: nielsen :: Neptune Bidco US, Inc. (dba Nielsen) || Nielsen Holdings Ltd :: lenders=[Oaktree] industry=[]
+   B: nielsen finance :: Nielsen Finance LLC (VNU, Inc.) :: lenders=[Cifc Direct Lending Evergreen Fund] industry=[]
+P0217
+   A: ares :: Ares Holdings, LLC :: lenders=[Antares] industry=[Commercial Services and Supplies]
+   B: ares strategic income fund :: ARES STRATEGIC INCOME FUND :: lenders=[Ares] industry=[]
+P0218
+   A: fager r f fager :: Fager R.F. Fager Company, LLC :: lenders=[Apollo] industry=[Construction & Building]
+   B: r f fager :: R.F. Fager Company, LLC || R.F. Fager Company LLC :: lenders=[Apollo, Audax] industry=[Building Products]
+P0219
+   A: champion :: Champion Acquisition LLC (Numerix) :: lenders=[BlackRock] industry=[]
+   B: champion services acquireco :: Champion Services Acquireco LLC :: lenders=[Stellus] industry=[]
+P0220
+   A: north haven spartan :: North Haven Spartan US Holdco LLC || North Haven Spartan US Holdco, LLC :: lenders=[Churchill, Monroe, Stepstone Private Credit Fund Llc] industry=[Leisure Facilities]
+   B: spartan cp :: Spartan CP, LLC :: lenders=[Commonwealth Credit Partners Bdc I, Inc., John Hancock Comvest Private Income Fund, Amg Comvest Senior Lending Fund] industry=[Consumer Services]
+P0221
+   A: shelby automotive :: Shelby Automotive Holdings Corp. :: lenders=[OHA] industry=[Finance]
+   B: spectrum automotive shelby 2021 :: Spectrum Automotive Shelby 2021 Holdings Corp. :: lenders=[Apollo] industry=[Financial Services]
+P0222
+   A: premier tires :: Premier Tires And Service Acquisition, LLC :: lenders=[Stepstone Private Credit Fund Llc] industry=[Auto Parts And Equipment]
+   B: premier tires service :: Premier Tires & Service Acquisition, LLC || Premier Tires & Service Acquisition LLC :: lenders=[Stepstone Private Credit Fund Llc] industry=[Auto Parts & Equipment]
+P0223
+   A: unison global investment :: Unison Global Investment :: lenders=[Audax] industry=[Software]
+   B: unison global investment type :: Unison Global Investment Type :: lenders=[Audax] industry=[Software]
+P0224
+   A: 1 home and lawn :: 1 Home and Lawn LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: n1 home an lawn :: 2'N1 Home and lawn LLC dba N1 Home an Lawn LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0225
+   A: allia insurance brokers nv :: AlliA Insurance Brokers NV :: lenders=[Barings] industry=[Insurance]
+   B: insurance brokers galway :: Insurance Brokers Galway Borrower LLC :: lenders=[Stepstone Private Credit Fund Llc] industry=[]
+P0226
+   A: ptfl audax credit bdc :: Ptfl Audax Credit BDC, Inc. :: lenders=[Audax] industry=[]
+   B: ptfl inv audax private credit fund bnk lns ncna inv commercial services supplies certified collision :: Ptfl Inv Audax Private Credit Fund, LLC BNK LNS: NCNA Inv Commercial Services & Supplies Certified Collision Group :: lenders=[Audax] industry=[]
+P0227
+   A: hobbs and associates :: Hobbs And Associates :: lenders=[Audax] industry=[]
+   B: hobbs associates :: Hobbs & Associates, LLC || Hobbs & Associates Inc :: lenders=[Fidelity, HPS, Stepstone Private Credit Fund Llc] industry=[Diversified Support Services]
+P0228
+   A: harris computer germany :: Harris Computer Germany HoldCo GmbH :: lenders=[Kennedy Lewis Capital Co] industry=[]
+   B: nex computer :: Nex Computer LLC and Kosmaz Technologies LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0229
+   A: palmetto exterminators :: Palmetto Exterminators || Palmetto Exterminators (Delayed Draw) :: lenders=[Churchill] industry=[]
+   B: palmetto te :: Palmetto TE Borrower LLC :: lenders=[HPS] industry=[]
+P0230
+   A: anasazi medical payment solutions :: Anasazi Medical Payment Solutions, Inc. :: lenders=[Crestline Lending Solutions, Llc] industry=[]
+   B: fortis payment solutions :: Fortis Payment Solutions :: lenders=[BC Partners] industry=[Financials]
+P0231
+   A: media planet :: Media Planet US Buyer LLC :: lenders=[Antares] industry=[]
+   B: red planet :: Red Planet Borrower, LLC || Red Planet :: lenders=[Morgan Stanley, Crescent, HPS] industry=[Software and Services]
+P0232
+   A: companion plus care :: Companion Plus Care, LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: plus :: Plus Bidco, LLC :: lenders=[26North Bdc, Inc., Ares] industry=[Food Products]
+P0233
+   A: tank :: Tank Holding Corp. || Tank Holding Corp :: lenders=[Morgan Stanley, Barings, Carlyle] industry=[Capital Equipment]
+   B: tank one :: Tank Holdings, LLC One :: lenders=[BC Partners] industry=[Industrials]
+P0234
+   A: avad :: AVAD, LLC :: lenders=[Apollo] industry=[Electronic Equipment, Instruments & Components]
+   B: avad surf opco :: AVAD, LLC Surf Opco, LLC :: lenders=[Apollo] industry=[Manufacturing]
+P0235
+   A: bx frontier member :: BX Frontier Member I LLC :: lenders=[Goldman Sachs] industry=[Oil, Gas & Consumable Fuels]
+   B: sempra bx frontier member :: Sempra BX Frontier Member I LLC :: lenders=[Apollo] industry=[Oil, Gas & Consumable Fuels]
+P0236
+   A: abacus dermatology management :: Abacus Dermatology Management, LLC :: lenders=[Prospect] industry=[Professional Services]
+   B: pinnacle dermatology management :: Pinnacle Dermatology Management, LLC || Pinnacle Dermatology Management LLC :: lenders=[AB] industry=[Healthcare]
+P0237
+   A: machinery service logic :: Machinery Service Logic Acquisition Inc. :: lenders=[BlackRock] industry=[]
+   B: service logic :: Service Logic Acquisition, Inc. || Saber Parent Holdings Corp. (dba Service Logic) :: lenders=[FS KKR, Ares, Antares] industry=[Commercial & Professional Services]
+P0238
+   A: mi windows :: MI Windows and Doors, LLC || Mi Windows and Doors, LLC :: lenders=[Goldman Sachs, Blackstone, First Eagle Private Credit Fund] industry=[Building Products]
+   B: mi windows miwd :: MI Windows MIWD Holdco II LLC :: lenders=[Apollo] industry=[Construction & Engineering]
+P0239
+   A: 3bc matrix :: 3BC Matrix Acquisition, LLC :: lenders=[Twin Brook] industry=[]
+   B: matrix :: Matrix Parent, Inc. || Matrix Buyer, LLC :: lenders=[Morgan Stanley, Monroe, Barings] industry=[Software]
+P0240
+   A: davis laboratories :: Davis Laboratories, Inc. :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: genesys telecommunications laboratories :: Genesys Telecommunications Laboratories Inc :: lenders=[Bain Capital] industry=[High Tech Industries]
+P0241
+   A: abacus :: ABACUS Holdings I LLC :: lenders=[Crescent] industry=[Software]
+   B: abacus dermatology management :: Abacus Dermatology Management, LLC :: lenders=[Prospect] industry=[Professional Services]
+P0242
+   A: 360 training :: 360 Training || 360 Training (Delayed Draw) :: lenders=[Churchill] industry=[]
+   B: f45 training murabella :: Glorious Training Group Inc dba F45 Training Murabella :: lenders=[Newtek Business Services Corp.] industry=[]
+P0243
+   A: sho shoes for crews :: SHO Holding I Corporation, Shoes For Crews (Europe) Limited and Never Slip TopCo, Inc. :: lenders=[Ares] industry=[]
+   B: shoes for crews global :: Shoes for Crews Global, LLC || Shoes For Crews Global, LLC and Shoes For Crews Holdings, LLC :: lenders=[Golub, Ares, SLR] industry=[Diversified Consumer Services]
+P0244
+   A: bcp renaissance :: BCP Renaissance Parent L.L.C. || BCP Renaissance, LLC :: lenders=[Ares, Benefit Street] industry=[Energy]
+   B: renaissance senior secured loans :: Renaissance Holding Corp., Senior Secured Loans LLC :: lenders=[Monroe] industry=[]
+P0245
+   A: concord :: Concord III, LLC || Concord III, L.L.C. :: lenders=[Crescent, Varagon Capital Corp] industry=[Software & Services]
+   B: concord global :: Concord Global Acquisition, LLC :: lenders=[Antares] industry=[Software]
+P0246
+   A: brookfield properties retail :: Brookfield Properties Retail Holding LLC :: lenders=[BlackRock, Oaktree] industry=[Retail REITs]
+   B: brookfield wec :: Brookfield WEC Holdings Inc. || Brookfield WEC Holdings, Inc. :: lenders=[Blackstone, Goldman Sachs, Ares] industry=[Machinery]
+P0247
+   A: cooper s hawk term loan cra funding :: Cooper's Hawk Intermediate Holding,LLC - Term Loan CRA Funding 1, LLC :: lenders=[John Hancock Comvest Private Income Fund] industry=[]
+   B: hawk :: Hawk Parent Holdings LLC :: lenders=[Silver Point] industry=[Financial Services]
+P0248
+   A: grant thornton :: Grant Thornton :: lenders=[Bain Capital] industry=[]
+   B: grant thornton uk pacioli uk :: Grant Thornton UK Pacioli UK Midco Limited :: lenders=[Apollo] industry=[Professional Services]
+P0249
+   A: fortis payment solutions financials :: Fortis Payment Solutions Financials :: lenders=[BC Partners] industry=[]
+   B: vanco payment solutions :: Vanco Payment Solutions, LLC :: lenders=[Morgan Stanley, Golub, Benefit Street] industry=[Software]
+P0250
+   A: colt 2024 6 b2 :: COLT 2024-6 B2 :: lenders=[Blackstone] industry=[]
+   B: colt 2025 6 b1 :: COLT 2025-6 B1 :: lenders=[Blackstone] industry=[]
+P0251
+   A: bella :: Bella Holding Company, LLC || Bella Holding Co., LLC :: lenders=[New Mountain, Benefit Street, OHA] industry=[Healthcare]
+   B: bella conmpany :: Bella Holding Conmpany LLC :: lenders=[BlackRock] industry=[Insurance]
+P0252
+   A: peak utility services investment :: Peak Utility Services Investment :: lenders=[Sound Point Direct Lending Bdc] industry=[Construction & Building]
+   B: unified utility services :: Unified Utility Services LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0253
+   A: lower :: Lower Holding Company :: lenders=[TriplePoint] industry=[]
+   B: sako and partners lower :: Sako and Partners Lower Holdings LLC || Sako and Partners Lower Holdings LLC. :: lenders=[AB, Antares] industry=[Services]
+P0254
+   A: aurora parts accessories :: Aurora Parts & Accessories LLC :: lenders=[Antares] industry=[]
+   B: parts :: Ag Parts, LLC || AG Parts LLC :: lenders=[SLR, Fidelity] industry=[Trading Companies & Distributors]
+P0255
+   A: acp maverick :: ACP Maverick Holdings, Inc. :: lenders=[Churchill] industry=[]
+   B: maverick power :: Maverick Power, LLC :: lenders=[Agl Private Credit Income Fund, Lord Abbett Private Credit Fund, Lord Abbett Private Credit Fund S] industry=[Electrical Equipment]
+P0256
+   A: flsd systems planning :: FLSD Systems Planning And Analysis, Inc. :: lenders=[PennantPark] industry=[Aerospace and Defense]
+   B: ncna port comp flsd systems planning :: NCNA Port Comp FLSD Systems Planning and Analysis, Inc :: lenders=[PennantPark] industry=[Aerospace & Defense]
+P0257
+   A: octane financing :: Octane Financing, LLC :: lenders=[Commonwealth Credit Partners Bdc I, Inc.] industry=[Consumer Services]
+   B: octane financing revolving credit line :: Octane Financing - Revolving Credit Line :: lenders=[Commonwealth Credit Partners Bdc I, Inc.] industry=[Consumer Services]
+P0258
+   A: brightstar :: BrightStar Group Holdings, Inc. || Brightstar Group Holdings, Inc. :: lenders=[Ares, Brightwood Capital Corp I] industry=[]
+   B: brightstar healthcare of brightsta :: Healthcare Interventions, Inc dba Brightstar Healthcare of & Brightsta :: lenders=[Newtek Business Services Corp.] industry=[]
+P0259
+   A: ewc growth partners :: EWC Growth Partners LLC || EWC Growth Partners, LLC :: lenders=[Golub] industry=[]
+   B: pf growth partners two :: PF Growth Partners, LLC Two :: lenders=[AB] industry=[Consumer Non-Cyclical]
+P0260
+   A: by kinetic :: By Kinetic Purchaser, LLC :: lenders=[PennantPark] industry=[Personal Products]
+   B: kinetic engines systems :: Kinetic Engines Systems Inc :: lenders=[Fidelity] industry=[Aerospace & Defense]
+P0261
+   A: sapphire aggregator r l :: Sapphire Aggregator S.A R L. :: lenders=[Stellus] industry=[]
+   B: sapphire oy :: Sapphire Bidco Oy || Sapphire Bidco Oy. :: lenders=[Golub] industry=[]
+P0262
+   A: insight :: Insight, LLC || Insight Borrower, LLC :: lenders=[Main Street, Crescent, SLR] industry=[Software & Services]
+   B: insight capital solutions :: Insight Capital Solutions, LLC :: lenders=[SLR] industry=[Financial Services]
+P0263
+   A: breeze :: Breeze Buyer, Inc. :: lenders=[Crescent] industry=[Transportation]
+   B: ocean breeze ocean beach resort ocean breeze lanc :: Ocean Breeze Holdings, LLC, Ocean Beach Resort LLC & Ocean Breeze LanC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0264
+   A: celerion mms :: Celerion MMS Bidco LLC :: lenders=[Onex Direct Lending Bdc Fund] industry=[]
+   B: celerion one :: Celerion Buyer, Inc.One :: lenders=[26North Bdc, Inc.] industry=[Pharmaceuticals]
+P0265
+   A: forest :: Forest Buyer, LLC :: lenders=[Barings, Monroe] industry=[Healthcare]
+   B: nottingham forest fc nottingham forest football club :: Nottingham Forest FC Nottingham Forest Football Club Limited :: lenders=[Apollo] industry=[Hotels, Restaurants & Leisure]
+P0266
+   A: accommodations plus technologies :: Accommodations Plus Technologies LLC || Accommodations Plus Technologies LLC and Accommodations Plus Technologies Holdings LLC :: lenders=[Goldman Sachs, Ares, Blue Owl] industry=[Software]
+   B: beta plus technologies :: Beta Plus Technologies, Inc. || Beta Plus Technologies, Inc :: lenders=[PennantPark, BC Partners, Portman Ridge Finance Corp] industry=[Business Services]
+P0267
+   A: alp delaware :: ALP Delaware, LLC :: lenders=[Benefit Street] industry=[Multifamily]
+   B: delaware valley management :: Delaware Valley Management Holdings, Inc. || Delaware Valley Management Holdings Inc :: lenders=[AB] industry=[Healthcare]
+P0268
+   A: allied universal :: Allied Universal Holdco LLC || Allied Universal Holdco, LLC :: lenders=[HPS, Apollo, Morgan Stanley] industry=[Commercial Services & Supplies]
+   B: vallied universal :: vAllied Universal Holdco LLC :: lenders=[OHA] industry=[]
+P0269
+   A: crossfit 1976 :: Battle Forged Fitness, LLC dba CrossFit 1976 :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: crossfit iq :: Crossfit iQ LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0270
+   A: fanatics commerce :: Fanatics Commerce Intermediate Holdco, LLC :: lenders=[Goldman Sachs] industry=[Textiles, Apparel & Luxury Goods]
+   B: foy commerce :: Foy Commerce LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0271
+   A: trident :: Trident Bidco Limited :: lenders=[New Mountain, Apollo] industry=[]
+   B: trident tpi :: Trident TPI Holdings, Inc. || Trident TPI Holding, Inc. :: lenders=[Oaktree, Blackstone, Ares] industry=[Containers and Packaging]
+P0272
+   A: heartland american properties :: Heartland American Properties LLC and Skaggs RV Outlet LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: heartland ppc :: Heartland PPC Buyer LLC || HeartLand PPC Buyer, LLC :: lenders=[AB, Antares] industry=[Commercial Services and Supplies]
+P0273
+   A: k1 speed :: K1 Speed Inc. || K1 Speed, Inc :: lenders=[Msd Investment Corp., Redwood Enhanced Income Corp.] industry=[Hotel, Gaming & Leisure]
+   B: speed :: Speed Midco 3 Sarl :: lenders=[Ares] industry=[]
+P0274
+   A: alp delaware :: ALP Delaware, LLC :: lenders=[Benefit Street] industry=[Multifamily]
+   B: brazos delaware :: Brazos Delaware II, LLC || Brazos Delaware II LLC :: lenders=[Antares, Ares, Fs Energy & Power Fund] industry=[Oil, Gas and Consumable Fuels]
+P0275
+   A: ptfl audax credit bdc :: Ptfl Audax Credit BDC, Inc. :: lenders=[Audax] industry=[]
+   B: ptfl inv audax private credit fund :: Ptfl Inv Audax Private Credit Fund, LLC :: lenders=[Audax] industry=[]
+P0276
+   A: onex :: Onex Corporation || ONEX CORP :: lenders=[Barings, AB] industry=[Professional Services]
+   B: onex tsg :: Onex TSG Intermediate Corp. :: lenders=[Blackstone, Goldman Sachs] industry=[Health Care Providers & Services]
+P0277
+   A: nationwide :: Nationwide Acquisition, LLC :: lenders=[Pgim Private Credit Fund] industry=[]
+   B: nationwide legal services :: Nationwide Legal Services, LLC :: lenders=[Barings] industry=[]
+P0278
+   A: keystone agency investors :: Keystone Agency Investors || Keystone Agency Investors (Delayed Draw) :: lenders=[Morgan Stanley] industry=[]
+   B: mrc keystone :: MRC Keystone Acquisition LLC (Automated Handing Solutions) || MRC Keystone Acquisition LLC :: lenders=[Kayne Anderson] industry=[Machinery]
+P0279
+   A: speed 3 r l :: Speed Midco 3 S.a r.l. :: lenders=[OHA] industry=[]
+   B: vfs global speed 3 r l :: VFS Global Speed Midco 3 S.A R.L. :: lenders=[Apollo] industry=[Professional Services]
+P0280
+   A: codiak biosciences :: Codiak Biosciences, Inc. :: lenders=[Hercules Capital, Inc.] industry=[Drug Discovery & Development]
+   B: pacira biosciences :: Pacira Biosciences, Inc. || Pacira BioSciences Inc :: lenders=[Apollo, Silver Point] industry=[Pharmaceuticals]
+P0281
+   A: cube industrials :: Cube Industrials Buyer, Inc. || Cube Industrials Buyer Inc. (Circor) :: lenders=[Ares, Goldman Sachs, Stepstone Private Credit Fund Llc] industry=[Capital Goods]
+   B: machinery cube industrials :: Machinery Cube Industrials Buyer Inc. (Circor) :: lenders=[BlackRock] industry=[]
+P0282
+   A: kings :: Kings Buyer, LLC || Kings Buyer LLC :: lenders=[Oaktree, Ares] industry=[Environmental & Facilities Services]
+   B: kings mountain :: Kings Mountain I LLC :: lenders=[Venture Lending & Leasing Ix, Inc.] industry=[]
+P0283
+   A: a a crane :: A&A Crane and Rigging, LLC :: lenders=[SLR] industry=[Commercial Services & Supplies]
+   B: extreme steel crane rigging :: Extreme Steel Crane & Rigging, LLC || Extreme Steel Crane & Rigging LLC :: lenders=[SLR] industry=[Commercial Services & Supplies]
+P0284
+   A: c c contracting :: C&C Contracting :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: r k contracting :: R & K Contracting Inc :: lenders=[Newtek Business Services Corp.] industry=[]
+P0285
+   A: cast crew :: Cast & Crew LLC || Cast & Crew :: lenders=[Ares, FS KKR, Churchill] industry=[Media & Entertainment]
+   B: other cast crew :: Other Cast & Crew, LLC :: lenders=[Sixth Street] industry=[]
+P0286
+   A: flsd output services :: FLSD Output Services Group, Inc. :: lenders=[PennantPark] industry=[Business Services]
+   B: output services media :: Output Services Group - Media :: lenders=[Carlyle] industry=[Advertising, Printing & Publishing]
+P0287
+   A: hunter fan :: Hunter Fan Company :: lenders=[OFS] industry=[]
+   B: hunter uk :: Hunter UK Bidco, Ltd. || Hunter UK Bidco Ltd :: lenders=[Blackstone] industry=[]
+P0288
+   A: idemia america :: Idemia America Corp || Idemia America Corp. :: lenders=[Blackstone] industry=[]
+   B: idemia s :: Idemia Group S.A.S. :: lenders=[Palmer Square Capital Bdc Inc., Ares] industry=[Internet Software and Services]
+P0289
+   A: k2 intelligence :: K2 Intelligence Holdings, Inc. :: lenders=[Benefit Street] industry=[Business Services]
+   B: pegasus business intelligence :: Pegasus Business Intelligence, LP. :: lenders=[Crestline Lending Solutions, Llc] industry=[]
+P0290
+   A: bass pro great american outdoors :: Bass Pro - Great American Outdoors Group LLC :: lenders=[Crescent] industry=[Consumer Discretionary]
+   B: gsm outdoors :: GSM Outdoors :: lenders=[Churchill, Msd Investment Corp.] industry=[High Tech Industries]
+P0291
+   A: ig investor :: IG Investor, LLC :: lenders=[Main Street] industry=[]
+   B: westlands power investor :: Westlands Power Company Investor, LLC :: lenders=[HPS] industry=[]
+P0292
+   A: alaska oy :: Alaska Bidco Oy :: lenders=[Sixth Street] industry=[Financial Services]
+   B: remote alaska solutions :: Remote Alaska Solutions Inc :: lenders=[Newtek Business Services Corp.] industry=[]
+P0293
+   A: ally :: Ally Inc :: lenders=[Crescent] industry=[Health Care Equipment and Services]
+   B: ally medical :: Ally Medical Holdings, LLC :: lenders=[Lafayette Square Usa, Inc.] industry=[]
+P0294
+   A: flsd loving tan :: FLSD Loving Tan Intermediate II, Inc. :: lenders=[PennantPark] industry=[Personal Products]
+   B: ncna port comp flsd loving tan :: NCNA Port Comp FLSD Loving Tan Intermediate II Inc :: lenders=[PennantPark] industry=[Personal Products]
+P0295
+   A: cherry :: Cherry :: lenders=[Audax] industry=[]
+   B: cherry technologies :: Cherry Technologies, Inc. || Cherry Technologies Inc. :: lenders=[Eagle Point Trinity Senior Secured Lending Co, TriplePoint] industry=[]
+P0296
+   A: carolina center for autism services :: Carolina Center for Autism Services, LLC :: lenders=[Muzinich Corporate Lending Income Fund, Inc.] industry=[Health Care Services]
+   B: carolina gps services :: Francis L Bailey Jr dba Carolina GPS Services :: lenders=[Newtek Business Services Corp.] industry=[]
+P0297
+   A: galaxy universal :: Galaxy Universal LLC :: lenders=[FS KKR, Apollo] industry=[Consumer Durables & Apparel]
+   B: sequential brands galaxy universal :: Sequential Brands Group, Inc. Galaxy Universal LLC :: lenders=[Apollo] industry=[Textiles, Apparel & Luxury Goods]
+P0298
+   A: j k ingredients :: J&K Ingredients, LLC :: lenders=[Kayne Anderson, Benefit Street] industry=[Food]
+   B: sw ingredients :: SW Ingredients Holdings, LLC || SW Ingredients Holdings, LLC (Spice World) :: lenders=[HPS, Churchill, Monroe] industry=[]
+P0299
+   A: logic :: Logic Acquisition, Inc. || Logic Acquisition Inc. :: lenders=[Crescent, BlackRock] industry=[Commercial & Professional Service]
+   B: pool logic design :: Pool Logic Design and Construction Inc :: lenders=[Newtek Business Services Corp.] industry=[]
+P0300
+   A: buyercascade acquiror :: BUYERCASCADE ACQUIROR, INC. :: lenders=[Crescent] industry=[Health Care Equipment and Services]
+   B: cascade acquiror :: Cascade Acquiror, Inc. || Cascade Acquiror, Inc :: lenders=[Golub, 26North Bdc, Inc., Ccs Ix Portfolio Holdings, Llc] industry=[Pharmaceuticals]
+P0301
+   A: gateway auto service :: Gateway Auto Service and Collision #2 Inc || Gateway Auto Service and Collision 2 Inc :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: gateway services gateway :: Gateway Services Gateway US Holdings, Inc. :: lenders=[Apollo] industry=[Healthcare & Pharmaceuticals]
+P0302
+   A: breeze :: Breeze Buyer, Inc. :: lenders=[Crescent] industry=[Transportation]
+   B: ocean breeze ocean beach resort ocean breeze :: Ocean Breeze Holdings, LLC, Ocean Beach Resort LLC & Ocean Breeze :: lenders=[Newtek Business Services Corp.] industry=[]
+P0303
+   A: petco :: PETCO || Petco :: lenders=[Bain Capital] industry=[Retail]
+   B: petco petco health :: Petco Petco Health and Wellness Company, Inc. :: lenders=[Apollo] industry=[Specialty Retail]
+P0304
+   A: elysium :: Elysium BidCo Limited :: lenders=[Sixth Street] industry=[Pharmaceuticals]
+   B: elysium infrastructure :: Elysium Infrastructure :: lenders=[BC Partners] industry=[Industrials]
+P0305
+   A: american trailer rental :: American Trailer Rental Group, LLC || American Trailer Rental Group :: lenders=[Fidelity, Bain Capital, Antares] industry=[Air Freight and Logistics]
+   B: american trailer rental one :: American Trailer Rental Group, LLC One :: lenders=[Fidelity] industry=[Automotive Parts & Equipment]
+P0306
+   A: h p u s foot :: H&P U.S. Foot and Ankle Specialists :: lenders=[Audax] industry=[Healthcare]
+   B: u s foot :: U.S. Foot and Ankle Specialists || U.S. Foot And Ankle Specialists :: lenders=[Audax] industry=[Healthcare & Pharmaceuticals]
+P0307
+   A: cold spring brewing :: Cold Spring Brewing Company || Cold Spring Brewing, Co. :: lenders=[Benefit Street, Churchill, Varagon Capital Corp] industry=[Food & Beverage]
+   B: cold spring brewing comapny :: Cold Spring Brewing Comapny :: lenders=[Pgim Private Credit Fund] industry=[]
+P0308
+   A: savatree :: Quercus Intermediate Holdings, LLC (dba SavATree) || CI (Quercus) Intermediate Holdings, LLC (dba SavATree) :: lenders=[Goldman Sachs, FS KKR, Golub] industry=[Consumer Services]
+   B: savatree investment type :: SavATree Investment Type :: lenders=[Audax] industry=[Diversified Consumer Services]
+P0309
+   A: ask analytical systems keco :: ASK Analytical Systems Keco Holdings, LLC :: lenders=[Main Street] industry=[]
+   B: keco :: Keco Holdings, LLC :: lenders=[Main Street] industry=[]
+P0310
+   A: grant thornton advisors :: Grant Thornton Advisors LLC || Grant Thornton Advisors, LLC :: lenders=[Antares, BlackRock, Ares] industry=[Professional Services]
+   B: grant thornton llp :: Grant Thornton LLP :: lenders=[HPS, First Eagle Private Credit Fund] industry=[Professional Services]
+P0311
+   A: magna legal services :: Magna Legal Services LLC || Magna Legal Services :: lenders=[FS KKR, Audax] industry=[Commercial & Professional Services]
+   B: nationwide legal services :: Nationwide Legal Services, LLC :: lenders=[Barings] industry=[]
+P0312
+   A: horne chiropractic center p a :: Horne Chiropractic Center, P.A :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: moore chiropractic center p a :: Moore Chiropractic Center, P.A. :: lenders=[Newtek Business Services Corp.] industry=[]
+P0313
+   A: gmf revolver 12 :: GMF Parent, Inc.Revolver 12/25 :: lenders=[Stepstone Private Credit Fund Llc] industry=[Food Distributors]
+   B: marketplace events funded revolver 12 19 2024 maturity 12 19 2030 :: Marketplace Events Acquisition, LLC - Funded Revolver Acquisition 12/19/2024 Maturity 12/19/2030 :: lenders=[PennantPark] industry=[Media]
+P0314
+   A: media associations associations :: Media Associations Inc. Associations Inc. :: lenders=[Apollo] industry=[]
+   B: real estate management development associations :: Real Estate Management & Development Associations, Inc. :: lenders=[Morgan Stanley] industry=[]
+P0315
+   A: blue raven solutions investment :: Blue Raven Solutions Investment :: lenders=[Audax] industry=[Aerospace & Defense]
+   B: blue raven solutions triman industries :: Blue Raven Solutions, LLC, Triman Industries, Inc., and Crestwood Technology Group, LLC :: lenders=[Ares] industry=[]
+P0316
+   A: beach :: Beach Acquisition Bidco LLC || Beach Acquisition Bidco, LLC :: lenders=[Goldman Sachs, Oaktree, Benefit Street] industry=[Textiles, Apparel & Luxury Goods]
+   B: sketchers beach :: Sketchers Beach Acquisition Bidco LLC :: lenders=[Apollo] industry=[Specialty Retail]
+P0317
+   A: unique :: Unique Bidco AB (Sweden) :: lenders=[Redwood Enhanced Income Corp.] industry=[]
+   B: unique home solutions :: Unique Home Solutions Inc. and Unique Home Solutions of Ohio :: lenders=[Newtek Business Services Corp.] industry=[]
+P0318
+   A: pixelle receivables spe :: Pixelle Receivables SPE, LLC :: lenders=[Silver Point] industry=[Paper & Packaging]
+   B: tpsi receivables :: TPSI Receivables LLC (Tropicana Products Inc) :: lenders=[FS KKR] industry=[Food, Beverage & Tobacco]
+P0319
+   A: pavement :: Pavement Bidco, LLC :: lenders=[Ares] industry=[]
+   B: pavement america interco :: Pavement America Interco, LLC :: lenders=[Fidelity] industry=[Environmental & Facilities Services]
+P0320
+   A: icon publishing :: ICON Publishing Ltd :: lenders=[Churchill] industry=[]
+   B: xanedu publishing :: XanEdu Publishing, Inc. || XanEdu Publishing, Inc :: lenders=[Monroe] industry=[]
+P0321
+   A: ineos :: Ineos AG :: lenders=[Oaktree] industry=[Commodity Chemicals]
+   B: ineos styrolution :: INEOS Styrolution US Holding LLC :: lenders=[Goldman Sachs] industry=[Chemicals]
+P0322
+   A: business inmar :: Business Inmar :: lenders=[Audax] industry=[]
+   B: inmar :: Inmar, Inc. || Inmar Inc. :: lenders=[Blackstone, Msd Investment Corp., Kennedy Lewis Capital Co] industry=[High Tech]
+P0323
+   A: pf atlantic :: PF Atlantic Holdco 2, LLC :: lenders=[Carlyle, Silver Capital Holdings Llc] industry=[Leisure Products & Services]
+   B: virgin atlantic :: Virgin Atlantic :: lenders=[Msd Investment Corp.] industry=[Transportation]
+P0324
+   A: quantum :: Quantum Bidco Limited || Quantum Bidco, Ltd. :: lenders=[Oaktree, Blackstone] industry=[Food Distributors]
+   B: quantum leap :: Quantum Leap Buyer LLC :: lenders=[Diameter Credit Co] industry=[Aerospace & Defense]
+P0325
+   A: monroe engineering :: Monroe Engineering Group || Monroe Engineering Group LLC :: lenders=[BC Partners, Oaktree] industry=[Industrials]
+   B: monroe engineering industrials :: Monroe Engineering Group Industrials :: lenders=[BC Partners] industry=[]
+P0326
+   A: all states parts :: All States Ag Parts, LLC || All States Ag Parts LLC :: lenders=[SLR] industry=[Trading Companies & Distributors]
+   B: parts :: Ag Parts, LLC || AG Parts LLC :: lenders=[SLR, Fidelity] industry=[Trading Companies & Distributors]
+P0327
+   A: granite :: Granite Holdings US Acquisition Co. :: lenders=[Morgan Stanley] industry=[]
+   B: project granite :: Project Granite Buyer, Inc. || Project Granite Buyer,Inc. :: lenders=[PennantPark, Fs Specialty Lending Fund] industry=[Professional Services]
+P0328
+   A: hwh unlimited :: HWH Unlimited, Inc. :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: tricare unlimited :: Tricare Unlimited LLC and Geron Enterprises LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0329
+   A: centre storage :: Centre Storage and Matthew Wayne Vines :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: dnt storage :: DNT Storage and Properties LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0330
+   A: chris angels cleaning service :: Chris' Angels Cleaning Service LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: tk cleaning :: TK Cleaning and Lawn Service LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0331
+   A: varsity brands :: Varsity Brands, Inc. || Varsity Brands :: lenders=[Antares, Ares, Morgan Stanley] industry=[Textiles, Apparel and Luxury Goods]
+   B: varsity brands hercules achievement :: Varsity Brands Holding Co., Inc., Hercules Achievement, Inc. and BCPE Hercules Holdings, LP :: lenders=[Ares, Apollo] industry=[]
+P0332
+   A: aviation institute of maintenance :: Aviation Institute of Maintenance :: lenders=[Msd Investment Corp.] industry=[Consumer Services]
+   B: roof maintenance :: Company Roof Maintenance, LLC :: lenders=[Stepstone Private Credit Fund Llc] industry=[Homebuilding]
+P0333
+   A: arrow :: Arrow Buyer, Inc. (dba Archer Technologies) || Arrow Buyer, Inc. :: lenders=[Golub, Goldman Sachs, Sixth Street] industry=[Software]
+   B: arrow international :: Arrow International, Inc :: lenders=[Main Street] industry=[]
+P0334
+   A: avalon investment :: Avalon Investment :: lenders=[Audax] industry=[Healthcare & Pharmaceuticals]
+   B: lj avalon :: LJ Avalon Holdings, LLC || LJ Avalon Holdings, LLC (Ardurra) :: lenders=[Morgan Stanley, BlackRock, PennantPark] industry=[Construction & Engineering]
+P0335
+   A: coolsys :: CoolSys, Inc. || Coolsys, Inc. :: lenders=[Blue Owl, Antares, Audax] industry=[Commercial Services and Supplies]
+   B: coolsys investment :: CoolSys Investment :: lenders=[Audax] industry=[Services]
+P0336
+   A: diligent :: Diligent Corporation || Diligent Corporation (fka Diamond Merger Sub II, Corp.) :: lenders=[New Mountain, Morgan Stanley, Goldman Sachs] industry=[Professional Services]
+   B: diligent one stop :: Diligent Corporation | One stop 3 || Diligent Corporation | One stop 2 :: lenders=[Golub] industry=[]
+P0337
+   A: legacy com lotus :: Legacy.com Lotus Topco Inc. :: lenders=[Apollo] industry=[Diversified Consumer Services]
+   B: lotus :: Lotus Topco, Inc. || Lotus Topco Inc. :: lenders=[Golub, Apollo] industry=[Healthcare & Pharmaceuticals]
+P0338
+   A: 850 third avenue mezz :: 850 Third Avenue Mezz I, LLC :: lenders=[HPS] industry=[]
+   B: 850 third avenue owner :: 850 Third Avenue Owner LLC :: lenders=[HPS] industry=[]
+P0339
+   A: bcpe empire :: BCPE Empire Holdings, Inc. || BCPE Empire Holdings, Inc. (dba Imperial-Dade) :: lenders=[Blue Owl, New Mountain, BlackRock] industry=[Distributors]
+   B: empire :: Empire Bidco AB || EMPIRE BIDCO AB :: lenders=[Oaktree] industry=[Life Sciences]
+P0340
+   A: lmi renaissance :: LMI Renaissance :: lenders=[Churchill] industry=[]
+   B: renaissance senior secured loans :: Renaissance Holding Corp., Senior Secured Loans LLC :: lenders=[Monroe] industry=[]
+P0341
+   A: touchtunes interactive :: TouchTunes Interactive :: lenders=[Churchill] industry=[]
+   B: touchtunes interactive networks :: TouchTunes Interactive Networks, Inc. || TouchTunes Interactive Networks, Inc :: lenders=[Kennedy Lewis Capital Co, Churchill] industry=[]
+P0342
+   A: safe securities :: Safe Securities Inc. :: lenders=[Wti Fund X, Inc., Venture Lending & Leasing Ix, Inc., Wti Fund Xi, Inc.] industry=[]
+   B: south street securities :: South Street Securities Holdings, Inc || South Street Securities Holdings, Inc. :: lenders=[BC Partners, Portman Ridge Finance Corp] industry=[Banking, Finance, Insurance & Real Estate]
+P0343
+   A: galderma sunshine luxembourg vii :: Galderma Sunshine Luxembourg VII SARL :: lenders=[Apollo] industry=[Pharmaceuticals]
+   B: sunshine sub :: Sunshine Sub, LLC :: lenders=[Golub] industry=[]
+P0344
+   A: nsi industries wildcat buyerco :: NSi Industries Wildcat BuyerCo, Inc. :: lenders=[Apollo] industry=[Consumer Goods]
+   B: wildcat buyerco :: Wildcat Buyerco, Inc. || Wildcat Buyerco, Inc :: lenders=[PennantPark, Ares, Stepstone Private Credit Fund Llc] industry=[Electronic Equipment, Instruments, and Components]
+P0345
+   A: prgx :: PRGX :: lenders=[Bain Capital] industry=[]
+   B: prgx global :: PRGX Global, Inc. || PRGX Global, Inc :: lenders=[Oaktree, Stepstone Private Credit Fund Llc, Monroe] industry=[Data Processing & Outsourced Services]
+P0346
+   A: delivery hero :: Delivery Hero FinCo LLC || Delivery Hero Finco LLC :: lenders=[Fs Specialty Lending Fund, Apollo, Oaktree] industry=[Consumer Services]
+   B: jnp delivery :: JNP Delivery Inc :: lenders=[Newtek Business Services Corp.] industry=[]
+P0347
+   A: mobile rn :: Mobile RN Holdings LLC d/b/a Mobile IV Nurses || Mobile RN Holdings LLC :: lenders=[Rand Capital Corp] industry=[]
+   B: the mobile health doc :: Dr. Karissa Walton, PLLC dba The Mobile Health Doc :: lenders=[Newtek Business Services Corp.] industry=[]
+P0348
+   A: avad surf opco :: AVAD, LLC Surf Opco, LLC :: lenders=[Apollo] industry=[Manufacturing]
+   B: surf opco :: Surf Opco, LLC :: lenders=[Apollo] industry=[]
+P0349
+   A: kaman :: Kaman Corporation || Kaman Corp :: lenders=[Apollo, Benefit Street, BlackRock] industry=[Aerospace & Defense]
+   B: kaman space :: Kaman Space Inc :: lenders=[FS KKR] industry=[Capital Goods]
+P0350
+   A: dermatology :: Dermatology Intermediate Holdings III, Inc. || Dermatology Intermediate Holdings III, Inc :: lenders=[First Eagle Private Credit Fund, Blue Owl, Churchill] industry=[Health Care Providers & Services]
+   B: integrated dermatology :: Integrated Dermatology LLC || Integrated Dermatology, LLC :: lenders=[Kayne Anderson] industry=[Health care providers & services]
+P0351
+   A: fe advance :: FE Advance, LLC :: lenders=[SLR] industry=[Diversified Financial Services]
+   B: vtc advance :: VTC Buyer Corp. Advance :: lenders=[Stepstone Private Credit Fund Llc] industry=[Environmental & Facilities Services]
+P0352
+   A: motel :: My Sainath Inc dba Motel 6 :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: the great gatsby motel inn :: The Great Gatsby Motel Inn Corporation :: lenders=[Newtek Business Services Corp.] industry=[]
+P0353
+   A: consilio :: Consilio Midco Limited || Consilio Midco Limited (dba Cyncly) :: lenders=[Golub, Goldman Sachs, FS KKR] industry=[Software]
+   B: consilio compusoft :: Consilio Midco Limited, Compusoft US LLC, and Consilio Investment Holdings, L.P. :: lenders=[Ares] industry=[]
+P0354
+   A: island :: Island Bidco AB :: lenders=[Golub] industry=[]
+   B: long island barber institute :: Long Island Barber Institute Inc :: lenders=[Newtek Business Services Corp.] industry=[]
+P0355
+   A: advance transit :: Advance Transit LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: fe advance :: FE Advance, LLC :: lenders=[SLR] industry=[Diversified Financial Services]
+P0356
+   A: scp beverage :: SCP Beverage Buyer, LLC :: lenders=[Twin Brook] industry=[]
+   B: usual beverage :: Usual Beverage Co. :: lenders=[Venture Lending & Leasing Ix, Inc.] industry=[]
+P0357
+   A: octagon investment partners :: Octagon Investment Partners 39, Ltd. || Octagon Investment Partners 41, Ltd. :: lenders=[Prospect, Blackstone, OFS] industry=[]
+   B: octagon investment partners xiv :: Octagon Investment Partners XIV, Ltd. :: lenders=[Prospect] industry=[]
+P0358
+   A: covenant surgical partners :: Covenant Surgical Partners, Inc. || Covenant Surgical Partners Inc. :: lenders=[New Mountain, Blackstone, Nexpoint Capital, Inc.] industry=[Healthcare]
+   B: rti surgical :: RTI Surgical, Inc. || RTI Surgical, Inc. and Pioneer Surgical Technology, Inc. :: lenders=[Ares, Golub, 26North Bdc, Inc.] industry=[Life Sciences Tools & Services]
+P0359
+   A: pye barker fire :: Pye-Barker Fire and Safety, LLC :: lenders=[Golub] industry=[]
+   B: pye barker pye barker fire safety :: Pye-Barker Pye-Barker Fire & Safety LLC :: lenders=[Apollo] industry=[Commercial Services & Supplies]
+P0360
+   A: luv 2 play az :: Luv 2 Play AZ LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: luv 2 play temecula :: Luv 2 Play Temecula, LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0361
+   A: cs harvey :: CS Harvey, LTD || CS Harvey, LTD. :: lenders=[Benefit Street] industry=[Multifamily]
+   B: harvey tool :: Harvey Tool Company, LLC :: lenders=[Antares, Ares, Senior Credit Investments, Llc] industry=[Industrial Conglomerates]
+P0362
+   A: debt servicesconsumer southern veterinary partners l l c :: Debt ServicesConsumer Southern Veterinary Partners L L C :: lenders=[Msd Investment Corp.] industry=[]
+   B: western veterinary partners :: Western Veterinary Partners LLC || Western Veterinary Partners, LLC :: lenders=[Twin Brook, SLR] industry=[Diversified Consumer Services]
+P0363
+   A: bgf bobby q s :: BGF Bobby Q's Inc :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: bobby q s :: Bobby Q's Inc :: lenders=[Newtek Business Services Corp.] industry=[]
+P0364
+   A: cool :: Cool Buyer, Inc. (Universal Air Conditioner, L.L.C.) || Cool Buyer, Inc. :: lenders=[Churchill, Apollo] industry=[]
+   B: universal air conditioner cool :: Universal Air Conditioner Cool Buyer, Inc. :: lenders=[Apollo] industry=[Automobile Components]
+P0365
+   A: onex :: Onex Corporation || ONEX CORP :: lenders=[Barings, AB] industry=[Professional Services]
+   B: onex baltimore :: Onex Baltimore Buyer, Inc. :: lenders=[Blackstone] industry=[]
+P0366
+   A: knowledge pro :: Knowledge Pro Buyer, Inc. || Knowledge Pro Buyer, Inc :: lenders=[Benefit Street, Blackstone] industry=[Business Services]
+   B: medical knowledge :: CSC MKG Topco LLC (dba Medical Knowledge Group) || CSC MKG Topco LLC. (dba Medical Knowledge Group) :: lenders=[Blue Owl, Blackstone, Owl Rock Capital Corp] industry=[]
+P0367
+   A: janus :: Janus Bidco Limited :: lenders=[Oaktree] industry=[Application Software]
+   B: janus international :: Janus International Group, LLC :: lenders=[Blue Owl, Blackstone] industry=[]
+P0368
+   A: surf :: Surf Holdings, LLC :: lenders=[Blackstone] industry=[]
+   B: surf r l :: Surf Holdings S.a r.l. :: lenders=[Ares] industry=[]
+P0369
+   A: castle :: Castle US Holding Corporation || Castle, Inc. :: lenders=[Palmer Square Capital Bdc Inc., First Eagle Private Credit Fund] industry=[Professional Services]
+   B: castle rock bakery :: Erin Dewey dba Castle Rock Bakery :: lenders=[Newtek Business Services Corp.] industry=[]
+P0370
+   A: big creek travel :: Big Creek Travel LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: creek :: Creek Parent, Inc. || Creek Parent, Inc. (dba Catalent) :: lenders=[Golub, Oaktree, Apollo] industry=[Pharmaceuticals]
+P0371
+   A: premise health amendment no 1 delayed draw term loan :: Premise Health Holding Corp. Amendment No. 1 Delayed Draw Term Loan :: lenders=[Stepstone Private Credit Fund Llc] industry=[Health Care Services]
+   B: premise health amendment no 2 incremental term loan :: Premise Health Holding Corp. Amendment No. 2 Incremental Term Loan :: lenders=[Stepstone Private Credit Fund Llc] industry=[Health Care Services]
+P0372
+   A: carlisle foodservice investment :: Carlisle Foodservice Investment :: lenders=[Audax] industry=[]
+   B: foodservice :: FoodService Holdings, LLC || FoodService :: lenders=[FS KKR, Carlyle] industry=[Capital Goods]
+P0373
+   A: vantage :: Vantage Bidco GMBH || Vantage Bidco GMBH, Inc. :: lenders=[Golub] industry=[]
+   B: vantage one stop :: Vantage Bidco GMBH, One stop || Vantage Bidco GMBH., One stop :: lenders=[Golub] industry=[]
+P0374
+   A: magnetite xix :: Magnetite XIX, Limited :: lenders=[Barings] industry=[]
+   B: magnetite xxxii :: Magnetite XXXII Ltd :: lenders=[Blackstone] industry=[]
+P0375
+   A: mold die :: Mold & Die Company :: lenders=[Fidelity] industry=[Aerospace & Defense]
+   B: mold rite :: Mold-Rite :: lenders=[Audax] industry=[Chemicals, Plastics & Rubber]
+P0376
+   A: sapphire convention :: Sapphire Convention, Inc. :: lenders=[Carlyle] industry=[Telecommunications]
+   B: tmf sapphire :: TMF Sapphire Bidco B.V. || TMF Sapphire Bidco, BV :: lenders=[New Mountain, Blue Owl] industry=[]
+P0377
+   A: ptfl inv audax credit bdc :: Ptfl Inv Audax Credit BDC, Inc. || Ptfl Inv Audax Credit BDC, Inc. (dba NCNA Inv Metals & Mining Dynatect) :: lenders=[Audax, Antares] industry=[Capital Equipment]
+   B: ptfl inv audax private credit subsidiary :: Ptfl Inv Audax Private Credit Subsidiary, LLC :: lenders=[Audax] industry=[]
+P0378
+   A: high street :: High Street Buyer, Inc. || High Street Buyer, Inc :: lenders=[Morgan Stanley, Blackstone, Ares] industry=[Insurance]
+   B: high street technologies :: High Street Technologies LLC and Merchant Connections LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0379
+   A: quest :: Quest Bidco (GoApe) LLC || Quest Bidco LLC :: lenders=[Muzinich Bdc, Inc.] industry=[Leisure Facilities]
+   B: quest resource management l l c :: Quest Resource Management Group, L L C :: lenders=[Monroe] industry=[]
+P0380
+   A: quest :: Quest Bidco (GoApe) LLC || Quest Bidco LLC :: lenders=[Muzinich Bdc, Inc.] industry=[Leisure Facilities]
+   B: quest software :: Quest Software US Holdings Inc. || Quest Software US Holdings, Inc. :: lenders=[Fidus Investment Corp, Morgan Stanley, Blackstone] industry=[Software]
+P0381
+   A: cp iris :: CP Iris Holdco I, Inc || CP Iris Holdco I, Inc. :: lenders=[BlackRock, Prospect, First Eagle Private Credit Fund] industry=[Chemicals]
+   B: cp iris holco :: CP Iris Holco I, Inc. :: lenders=[First Eagle Private Credit Fund] industry=[Professional Services]
+P0382
+   A: steward partners global advisory steward partners investment advisory steward partners :: Steward Partners Global Advisory, LLC, Steward Partners Investment Advisory, LLC, Steward Partners Intermediate II, LLC, and Steward Partners New Holdings, LLC :: lenders=[Ares] industry=[]
+   B: steward partners investment :: Steward Partners Investment :: lenders=[Audax] industry=[Banking, Finance, Insurance & Real Estate]
+P0383
+   A: a one refrigeration :: A-One Refrigeration and Heating, Inc. :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: american refrigeration :: American Refrigeration || American Refrigeration, LLC :: lenders=[Stellus, Crescent, Pgim Private Credit Fund] industry=[Commercial & Professional Services]
+P0384
+   A: imo investor :: IMO Investor Holdings, Inc. || IMO Investor Holdings, Inc. (fka Intelligent Medical Objects, Inc.) :: lenders=[Goldman Sachs, New Mountain, Antares] industry=[Health Care Technology]
+   B: westlands power investor :: Westlands Power Company Investor, LLC :: lenders=[HPS] industry=[]
+P0385
+   A: heritage grocers :: Heritage Grocers Group, LLC (F/K/A Tony's Fresh Market / Cardenas Markets) || Heritage Grocers Group, LLC. (F/K/A Tony's Fresh Market / Cardenas Markets) :: lenders=[OFS, Fidelity, Crestline Lending Solutions, Llc] industry=[Food]
+   B: heritage power :: Heritage Power, LLC || Heritage Power, LLC. :: lenders=[Cion Investment Corp] industry=[]
+P0386
+   A: higginbotham higginbotham insurance agency :: Higginbotham Higginbotham Insurance Agency, Inc. :: lenders=[Apollo] industry=[Insurance]
+   B: higginbotham insurance agency hig operations :: Higginbotham Insurance Agency, Inc., HIG Operations Holdings, Inc., and HIG Intermediate, Inc. :: lenders=[Ares] industry=[]
+P0387
+   A: alaska motor home :: Alaska Motor Home Inc :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: alaska oy :: Alaska Bidco Oy :: lenders=[Sixth Street] industry=[Financial Services]
+P0388
+   A: schlesinger schlesinger global :: Schlesinger Group Schlesinger Global, LLC :: lenders=[Apollo] industry=[High Tech Industries]
+   B: sd schlesinger global :: SD Schlesinger Global, LLC :: lenders=[PennantPark] industry=[Professional Services]
+P0389
+   A: executive fitness nutrition :: Executive Fitness & Nutrition Inc. :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: nutrition 101 :: Nutrition 101 Buyer, LLC (101 Inc) || Nutrition 101 Buyer LLC (a/k/a 101, Inc.) :: lenders=[Churchill] industry=[]
+P0390
+   A: centria subsidiary :: Centria Subsidiary Holdings, LLC || Centria Subsidiary Holdings, LLC. :: lenders=[Crescent] industry=[Health Care]
+   B: disa subsidiary :: DISA Holdings Acquisition Subsidiary Corp. :: lenders=[Golub] industry=[]
+P0391
+   A: kodiak bp :: Kodiak BP LLC || Kodiak BP, LLC :: lenders=[Blackstone, Crescent, Fidelity] industry=[Materials]
+   B: kodiak cakes :: Kodiak Cakes, LLC :: lenders=[Golub] industry=[]
+P0392
+   A: gdc white plains fee :: GDC White Plains Fee LLC :: lenders=[Benefit Street] industry=[Mixed Use]
+   B: white plains linen :: WHITE PLAINS LINEN LLC :: lenders=[Capital Southwest Corp] industry=[]
+P0393
+   A: paradigm dkd :: Paradigm DKD Group, LLC :: lenders=[Golub] industry=[]
+   B: paradigm management services :: Paradigm Management Services :: lenders=[Crescent] industry=[Commercial & Professional Services]
+P0394
+   A: art of touch :: Art of Touch :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: art of touch therapeutic massage :: Art of Touch Therapeutic Massage and Healing Clinic Audra Erickson LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0395
+   A: ruby :: Ruby Bidco Holdings Limited || Ruby Bidco Pty Ltd :: lenders=[Fortress Private Lending Fund, Barings] industry=[Consumer Services]
+   B: ruby tuesday operations :: Ruby Tuesday Operations LLC || Ruby Tuesday Operations, LLC :: lenders=[TCW, Great Elm Capital Corp.] industry=[Restaurants]
+P0396
+   A: double s industrial contractors :: Double S Industrial Contractors, Inc || Double S Industrial Contractors Inc :: lenders=[SLR] industry=[Commercial Services & Supplies]
+   B: faza contractors :: Faza Contractors Inc. :: lenders=[Newtek Business Services Corp.] industry=[]
+P0397
+   A: allied universal :: Allied Universal Holdco LLC || Allied Universal Holdco, LLC :: lenders=[HPS, Apollo, Morgan Stanley] industry=[Commercial Services & Supplies]
+   B: allied universal one :: Allied Universal Holdco One || Allied Universal Holdco LLC One :: lenders=[Muzinich Corporate Lending Income Fund, Inc.] industry=[Services]
+P0398
+   A: gordon brothers finance :: Gordon Brothers Finance Company :: lenders=[BlackRock] industry=[Diversified Financial Services]
+   B: toll brothers finance :: Toll Brothers Finance Corp :: lenders=[Blackstone] industry=[]
+P0399
+   A: abbott laboratories :: Abbott Laboratories :: lenders=[Blackstone] industry=[]
+   B: laboratories :: Laboratories Bidco LLC and Laboratories Topco LLC :: lenders=[Ares] industry=[]
+P0400
+   A: howden hyperion refinance :: Howden Group Hyperion Refinance Sarl :: lenders=[Apollo] industry=[Insurance]
+   B: hyperion refinance r l :: Hyperion Refinance S.a r.l. || Hyperion Refinance S.a r.l (dba Howden Group) :: lenders=[Blue Owl, Ares, Blackstone] industry=[]
+P0401
+   A: champions :: Champions Holdco, Inc. :: lenders=[Fortress Private Lending Fund] industry=[Automobilers & Components]
+   B: crash champions investment :: Crash Champions Investment :: lenders=[Audax] industry=[]
+P0402
+   A: carlisle foodservice products :: Carlisle FoodService Products, Inc. :: lenders=[Benefit Street] industry=[Consumer]
+   B: foodservice :: FoodService Holdings, LLC || FoodService :: lenders=[FS KKR, Carlyle] industry=[Capital Goods]
+P0403
+   A: orchid :: Orchid Merger Sub II, LLC :: lenders=[Palmer Square Capital Bdc Inc.] industry=[Software]
+   B: orchid energy solutions :: ORCHID ENERGY SOLUTIONS :: lenders=[Newtek Business Services Corp.] industry=[]
+P0404
+   A: keystone :: Keystone Bidco B.V. || Keystone Purchaser, LLC :: lenders=[Barings, Silver Capital Holdings Llc, Onex Direct Lending Bdc Fund] industry=[Ground Transportation]
+   B: keystone agency investors :: Keystone Agency Investors || Keystone Agency Investors (Delayed Draw) :: lenders=[Morgan Stanley] industry=[]
+P0405
+   A: redwood :: Redwood Purchaser, INC || Redwood Buyer, LLC :: lenders=[Stone Point, Twin Brook] industry=[]
+   B: redwood mso :: Redwood MSO, LLC (Smile Partners) || Redwood MSO LLC :: lenders=[Kayne Anderson, Manulife Private Credit Fund, Cifc Direct Lending Evergreen Fund] industry=[Health care providers & services]
+P0406
+   A: lav gear :: LAV Gear Holdings, Inc. || LAV GEAR HOLDINGS INC :: lenders=[PennantPark, Cion Investment Corp, Varagon Capital Corp] industry=[Capital Equipment]
+   B: lav gear priority tl :: LAV Gear Holdings, Inc. - Priority TL Acquisition :: lenders=[PennantPark] industry=[Leisure, Amusement, Motion Pictures, Entertainment]
+P0407
+   A: silver :: Silver Midco 1 GmbH and Silver Bidco GmbH :: lenders=[Ares] industry=[]
+   B: silver corporate :: Silver Corporate Holdings LLC :: lenders=[Stellus] industry=[]
+P0408
+   A: rapid :: Rapid Buyer LLC :: lenders=[Barings, Manulife Private Credit Fund] industry=[]
+   B: rapid trucking and :: Rapid Trucking and :: lenders=[Newtek Business Services Corp.] industry=[]
+P0409
+   A: air freight logistics pla :: Air Freight & Logistics Pla Buyer, LLC :: lenders=[Fidelity] industry=[]
+   B: worldwide freight logistics :: Worldwide Freight Logistics Limited :: lenders=[TriplePoint] industry=[]
+P0410
+   A: bamboo :: Bamboo US BidCo LLC || Bamboo US BidCo LLC (aka Baxter) :: lenders=[Golub, Blue Owl, Goldman Sachs] industry=[Pharmaceuticals]
+   B: bamboo leaf thai eatery :: Art Food Attitude Inc. dba Bamboo Leaf Thai Eatery :: lenders=[Newtek Business Services Corp.] industry=[]
+P0411
+   A: ryan :: Ryan, LLC || Ryan LLC :: lenders=[Antares, Fs Specialty Lending Fund, Kennedy Lewis Capital Co] industry=[Financial Services]
+   B: ryan d thornton :: Ryan D. Thornton and Thornton & Associates LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0412
+   A: aston r l :: Aston FinCo S.a r.l. :: lenders=[New Mountain] industry=[]
+   B: aston r l aston :: Aston FinCo S.a r.l. / Aston US Finco, LLC || Aston FinCo S.a r.l. / Aston US Finco, LLC. :: lenders=[New Mountain] industry=[]
+P0413
+   A: monroe capital income plus :: Monroe Capital Income Plus Corporation :: lenders=[Ares] industry=[]
+   B: plus :: Plus Bidco, LLC :: lenders=[26North Bdc, Inc., Ares] industry=[Food Products]
+P0414
+   A: crowne automotive vari form :: Crowne Automotive Vari-Form Inc. || Crowne Automotive Vari-Form Group, LLC :: lenders=[Apollo] industry=[]
+   B: vari form :: Vari-Form Inc. || Vari-Form Group, LLC :: lenders=[Apollo] industry=[]
+P0415
+   A: galderma sunshine luxembourg vii :: Galderma Sunshine Luxembourg VII SARL :: lenders=[Apollo] industry=[Pharmaceuticals]
+   B: sunshine luxembourg vii :: Sunshine Luxembourg VII Sarl :: lenders=[Oaktree] industry=[]
+P0416
+   A: specialized consumer services quick solid ground solutions acquisitions :: Specialized Consumer Services Quick Solid Ground Solutions Acquisitions Inc :: lenders=[Fidelity] industry=[]
+   B: specialized consumer services roofing services solutions :: Specialized Consumer Services Roofing Services Solutions LLC :: lenders=[Fidelity] industry=[Consumer Services]
+P0417
+   A: mi windows doors :: MI Windows & Doors (Miter) :: lenders=[Crescent] industry=[Materials]
+   B: mi windows miwd :: MI Windows MIWD Holdco II LLC :: lenders=[Apollo] industry=[Construction & Engineering]
+P0418
+   A: planet :: Planet US Buyer LLC || Planet US Buyer, LLC :: lenders=[HPS, Redwood Enhanced Income Corp., BlackRock] industry=[Consumer Services]
+   B: planet smoothie :: Jbelis Stop N' Go, LLC dba Planet Smoothie :: lenders=[Newtek Business Services Corp.] industry=[]
+P0419
+   A: edelman financial engines center :: Edelman Financial Engines Center, LLC || Edelman Financial Engines Center LLC :: lenders=[Palmer Square Capital Bdc Inc., Stone Point, Fortress Private Lending Fund] industry=[Diversified Financial Services]
+   B: edelman financial services the edelman financial center :: Edelman Financial Services The Edelman Financial Center, LLC :: lenders=[Apollo] industry=[]
+P0420
+   A: accuity delivery systems :: Accuity Delivery Systems, LLC :: lenders=[Blackstone] industry=[]
+   B: jnp delivery :: JNP Delivery Inc :: lenders=[Newtek Business Services Corp.] industry=[]
+P0421
+   A: 101 9 sales benchmark index :: 101.9% Sales Benchmark Index LLC || 101.9% Sales Benchmark Index LLC (Revolver) :: lenders=[PennantPark] industry=[Professional Services]
+   B: ales benchmark index :: ales Benchmark Index LLC :: lenders=[PennantPark] industry=[Professional Services]
+P0422
+   A: colt 2024 6 b2 :: COLT 2024-6 B2 :: lenders=[Blackstone] industry=[]
+   B: colt 2025 3 b2 :: COLT 2025-3 B2 :: lenders=[Blackstone] industry=[]
+P0423
+   A: regatta ix funding :: Regatta IX Funding Ltd. :: lenders=[Blackstone] industry=[]
+   B: regatta xxi funding :: Regatta XXI Funding Ltd :: lenders=[Blackstone] industry=[]
+P0424
+   A: victra :: Victra Holdings, LLC || Victra (LSF9 Atlantis Holdings LLC) :: lenders=[Great Elm Capital Corp., Investcorp, Onex Direct Lending Bdc Fund] industry=[Specialty Retail]
+   B: victra finance :: Victra Finance Corp. :: lenders=[Msd Investment Corp.] industry=[Consumer Goods]
+P0425
+   A: everest :: Everest AcquisitionCo, LLC || Everest Midco Limited :: lenders=[Brightwood Capital Corp I, Barings, Cifc Direct Lending Evergreen Fund] industry=[Health Care Providers & Services]
+   B: everest transportation systems :: EVEREST TRANSPORTATION SYSTEMS, LLC :: lenders=[Capital Southwest Corp] industry=[]
+P0426
+   A: armstrong :: Armstrong Bidco Limited || Armstrong Bidco Limited (dba The Access Group) :: lenders=[Golub, Blue Owl, HPS] industry=[]
+   B: armstrong transport :: Armstrong Transport Group (Pele Buyer, LLC) || Armstrong Transport Group, LLC :: lenders=[Barings, Churchill] industry=[Air Freight & Logistics]
+P0427
+   A: pros :: PROS Parent, Inc. || PROS Holdings Inc :: lenders=[FS KKR, New Mountain, Carlyle] industry=[Software & Services]
+   B: wheel pros :: Wheel Pros, Inc. || Wheel Pros, LLC :: lenders=[Morgan Stanley, Monroe, Blackstone] industry=[Automobile Components]
+P0428
+   A: fiber :: Fiber Intermediate Holdings, LLC :: lenders=[Oaktree, Ares] industry=[Alternative Carriers]
+   B: omni fiber :: Omni Fiber, LLC :: lenders=[OHA] industry=[Telecommunications]
+P0429
+   A: grant thornton llp :: Grant Thornton LLP :: lenders=[HPS, First Eagle Private Credit Fund] industry=[Professional Services]
+   B: grant thornton llp of chicago :: Grant Thornton LLP of Chicago :: lenders=[Apollo, First Eagle Private Credit Fund] industry=[Professional Services]
+P0430
+   A: marketplace events :: Marketplace Events, LLC || Marketplace Events Acquisition, LLC :: lenders=[PennantPark] industry=[Media]
+   B: ncna port comp flsd marketplace events :: NCNA Port Comp FLSD Marketplace Events Acquisition, LLC :: lenders=[PennantPark] industry=[Media]
+P0431
+   A: led unlimited :: LED Unlimited, LLC || LED UNLIMITED LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: reservations unlimited :: Reservations Unlimited LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0432
+   A: leaf home lhs :: Leaf Home LHS Borrower LLC :: lenders=[Apollo] industry=[Building Products]
+   B: ncna inv building products leaf home :: NCNA Inv Building Products Leaf Home :: lenders=[Audax] industry=[]
+P0433
+   A: cherry :: Cherry :: lenders=[Audax] industry=[]
+   B: cherry bekaert investment :: Cherry Bekaert Investment :: lenders=[Audax] industry=[Financial Services]
+P0434
+   A: business smartronix :: Business Smartronix :: lenders=[Bain Capital] industry=[]
+   B: smartronix t l :: Smartronix T/L :: lenders=[Bain Capital] industry=[]
+P0435
+   A: elevate textiles :: Elevate Textiles, Inc. || Elevate Textiles, Inc. (fka International Textile Group, Inc.) :: lenders=[Monroe, Great Elm Capital Corp.] industry=[Textiles]
+   B: ih elevate :: IH Elevate Buyer, Inc. and Integrum Elevate Co-Invest LP || IH Elevate Buyer, Inc. :: lenders=[Ares, Antares] industry=[]
+P0436
+   A: g 3 mobility :: G-3 Mobility Buyer LLC :: lenders=[Varagon Capital Corp] industry=[IT Services]
+   B: vantage mobility international :: Vantage Mobility International, LLC :: lenders=[Benefit Street, Goldman Sachs] industry=[Transportation]
+P0437
+   A: husky injection molding sys :: Husky Injection Molding Sys LTD :: lenders=[Muzinich Corporate Lending Income Fund, Inc.] industry=[Capital Goods]
+   B: husky injection molding systems :: Husky Injection Molding Systems Ltd. :: lenders=[Oaktree, Ares, BlackRock] industry=[Machinery]
+P0438
+   A: apple :: Apple Bidco Holdings, Inc. (dba Raptor Technologies) || Apple Bidco, LLC :: lenders=[Goldman Sachs, Ares, OHA] industry=[Software]
+   B: apple sg pte :: Apple SG Bidco Pte. Ltd. :: lenders=[Blackstone] industry=[]
+P0439
+   A: albion financing :: Albion Financing 3 SARL || Albion Financing 3 S.a.r.l :: lenders=[Benefit Street, Palmer Square Capital Bdc Inc., Kennedy Lewis Capital Co] industry=[Business Services]
+   B: albion financing 3 r l :: Albion Financing 3 S.a r.l. (Albion Financing LLC) :: lenders=[Palmer Square Capital Bdc Inc.] industry=[]
+P0440
+   A: pizza hut sunoco :: Bebos Inc dba Pizza Hut & Sunoco :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: sunoco :: Sunoco LP :: lenders=[Blackstone] industry=[]
+P0441
+   A: mi windows doors :: MI Windows & Doors (Miter) :: lenders=[Crescent] industry=[Materials]
+   B: windows :: Windows Acquisition Holdings, Inc. :: lenders=[Blackstone] industry=[]
+P0442
+   A: campany roof maintenance :: Campany Roof Maintenance, LLC || CAMPANY ROOF MAINTENANCE, LLC :: lenders=[Stepstone Private Credit Fund Llc, Capital Southwest Corp] industry=[Homebuilding]
+   B: roof maintenance :: Company Roof Maintenance, LLC :: lenders=[Stepstone Private Credit Fund Llc] industry=[Homebuilding]
+P0443
+   A: project castle :: Project Castle, Inc. || Project Castle, Inc :: lenders=[Carlyle, Portman Ridge Finance Corp, Whitehorse Finance, Inc.] industry=[Capital Equipment]
+   B: project castle t l information technology :: Project Castle T/L Information Technology :: lenders=[BC Partners] industry=[Information Technology]
+P0444
+   A: auto excellance of fort myers :: Auto Excellance of Fort Myers Inc. :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: fort :: Fort B.V. :: lenders=[Stepstone Private Credit Fund Llc] industry=[Health Care Services]
+P0445
+   A: castle :: Castle US Holding Corporation || Castle, Inc. :: lenders=[Palmer Square Capital Bdc Inc., First Eagle Private Credit Fund] industry=[Professional Services]
+   B: eze castle integration :: Eze Castle Integration, Inc. || Eze Castle Integration, Inc. (f/k/a/ H.I.G. ECI Merger Sub, Inc.) :: lenders=[Prospect] industry=[IT Services]
+P0446
+   A: interactive media services real chemistry :: Interactive Media & Services Real Chemistry Intermediate III, Inc. :: lenders=[Morgan Stanley] industry=[]
+   B: media real chemistry 111 :: Media Real Chemistry Intermediate 111, Inc. :: lenders=[Antares] industry=[]
+P0447
+   A: maverick :: Maverick Bidco Inc. || Maverick Acquisition, Inc. :: lenders=[New Mountain, Blackstone, Carlyle] industry=[Aerospace & Defense]
+   B: maverick well service :: Maverick Well Service LLC :: lenders=[Newtek Business Services Corp.] industry=[]
+P0448
+   A: alaska gulf coast expeditions :: Aaron Mahoney dba Alaska Gulf Coast Expeditions :: lenders=[Newtek Business Services Corp.] industry=[]
+   B: alaska oy :: Alaska Bidco Oy :: lenders=[Sixth Street] industry=[Financial Services]
+P0449
+   A: palmetto air :: Palmetto Air Group, Inc :: lenders=[Pgim Private Credit Fund] industry=[]
+   B: palmetto longevity fund :: Palmetto Longevity Fund, LLC :: lenders=[John Hancock Comvest Private Income Fund, Amg Comvest Senior Lending Fund] industry=[]

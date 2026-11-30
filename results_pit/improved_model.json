@@ -1,0 +1,307 @@
+{
+ "year": 2026,
+ "importance": {
+  "Full features, yearly refit": {
+   "lr": 659332.0,
+   "p_size": 47520.0,
+   "hlr": 40405.0,
+   "hlrw": 32861.0,
+   "r1": 27418.0,
+   "d_spread_gap": 26152.0,
+   "ov_max": 24679.0,
+   "p_wide": 21320.0,
+   "ov_mean": 19978.0,
+   "p_medspread": 19670.0,
+   "p_new": 19003.0,
+   "seg_r4": 16142.0,
+   "nm_max": 15996.0,
+   "b_logprin": 15825.0,
+   "ov_cand": 14753.0,
+   "p_medprin": 14699.0,
+   "b_spread": 14424.0,
+   "warm_r4": 13491.0,
+   "nm_prev": 12544.0,
+   "b_ytm": 12211.0,
+   "p_grow4": 11776.0,
+   "nm_top3": 11714.0,
+   "p_grow1": 10897.0,
+   "ind_cos": 10792.0,
+   "hlr4": 10596.0,
+   "coldshare": 10019.0,
+   "d_size_gap": 9560.0,
+   "p_firstlien": 9483.0,
+   "p_logprin": 8597.0,
+   "p_newshare": 8501.0,
+   "co4": 7207.0,
+   "knn": 7028.0,
+   "rall": 6887.0,
+   "r4": 6602.0,
+   "knn_any": 6321.0,
+   "cold_r4": 5394.0,
+   "p_funds": 5117.0,
+   "co": 4976.0,
+   "b_age": 4971.0,
+   "n_inc": 4860.0,
+   "b_firstlien": 4788.0,
+   "b_nlend_ever": 4183.0,
+   "decay": 4164.0,
+   "tenure": 3970.0,
+   "p_newfunds": 1944.0,
+   "b_events": 1213.0,
+   "b_prev_new": 677.0,
+   "cold": 514.0,
+   "since": 228.0,
+   "ever": 0.0,
+   "b_other": 0.0
+  },
+  "Full features, quarterly refit": {
+   "lr": 2014002.0,
+   "p_size": 132892.0,
+   "hlr": 124887.0,
+   "hlrw": 104341.0,
+   "r1": 97709.0,
+   "d_spread_gap": 76413.0,
+   "ov_max": 76132.0,
+   "p_wide": 67912.0,
+   "ov_mean": 63963.0,
+   "p_medspread": 62407.0,
+   "p_new": 59012.0,
+   "seg_r4": 55149.0,
+   "nm_max": 49472.0,
+   "p_medprin": 45427.0,
+   "b_logprin": 44091.0,
+   "b_spread": 42951.0,
+   "ov_cand": 42660.0,
+   "warm_r4": 40223.0,
+   "nm_prev": 38889.0,
+   "p_grow4": 35145.0,
+   "nm_top3": 35114.0,
+   "b_ytm": 35070.0,
+   "p_grow1": 33365.0,
+   "hlr4": 32941.0,
+   "ind_cos": 31519.0,
+   "coldshare": 31234.0,
+   "d_size_gap": 28084.0,
+   "p_newshare": 27827.0,
+   "p_firstlien": 27396.0,
+   "p_logprin": 27366.0,
+   "rall": 22798.0,
+   "r4": 22620.0,
+   "co4": 22055.0,
+   "knn": 19753.0,
+   "knn_any": 17704.0,
+   "b_age": 16939.0,
+   "cold_r4": 15456.0,
+   "b_firstlien": 14911.0,
+   "n_inc": 14687.0,
+   "co": 14414.0,
+   "decay": 14010.0,
+   "p_funds": 14003.0,
+   "tenure": 12008.0,
+   "b_nlend_ever": 11316.0,
+   "p_newfunds": 5384.0,
+   "b_events": 3467.0,
+   "b_prev_new": 2028.0,
+   "cold": 1648.0,
+   "since": 764.0,
+   "b_other": 14.0,
+   "ever": 0.0
+  }
+ },
+ "n": 1192,
+ "mrr": {
+  "History features only, yearly refit": {
+   "mrr": 0.24912239497657448,
+   "hit@1": 0.12919463087248323,
+   "hit@10": 0.5100671140939598,
+   "cold": 0.2636137217623568,
+   "warm": 0.227551797902957
+  },
+  "History features only, quarterly refit": {
+   "mrr": 0.24974459855599282,
+   "hit@1": 0.13003355704697986,
+   "hit@10": 0.5100671140939598,
+   "cold": 0.2648158856573678,
+   "warm": 0.2273107202610443
+  },
+  "Full features, yearly refit": {
+   "mrr": 0.26054146348270607,
+   "hit@1": 0.1342281879194631,
+   "hit@10": 0.5419463087248322,
+   "cold": 0.2873027918203753,
+   "warm": 0.22070675136421303
+  },
+  "Full features, quarterly refit": {
+   "mrr": 0.26443043431798563,
+   "hit@1": 0.13926174496644295,
+   "hit@10": 0.5419463087248322,
+   "cold": 0.2896503507597996,
+   "warm": 0.22689014115929385
+  },
+  "Claude Opus 5.5, 8 examples, rolling": {
+   "mrr": 0.24457497131559136,
+   "hit@1": 0.13590604026845637,
+   "hit@10": 0.44798657718120805,
+   "cold": 0.27575303969521214,
+   "warm": 0.19816586326826435
+  }
+ },
+ "tests": [
+  {
+   "a": "Full features, yearly refit",
+   "b": "Claude Opus 5.5, 8 examples, rolling",
+   "diff": 0.01596649216711473,
+   "ci_cluster": [
+    -0.0018932273518205256,
+    0.03429034390744291
+   ],
+   "p_cluster": 0.085,
+   "p_holm": 0.1038
+  },
+  {
+   "a": "Full features, quarterly refit",
+   "b": "Claude Opus 5.5, 8 examples, rolling",
+   "diff": 0.01985546300239429,
+   "ci_cluster": [
+    0.0015024438486361,
+    0.03813485878304504
+   ],
+   "p_cluster": 0.0346,
+   "p_holm": 0.1038
+  },
+  {
+   "a": "Full features, yearly refit",
+   "b": "History features only, yearly refit",
+   "diff": 0.011419068506131601,
+   "ci_cluster": [
+    0.0007381769000810386,
+    0.022253138471059798
+   ],
+   "p_cluster": 0.0366,
+   "p_holm": 0.1038
+  },
+  {
+   "a": "Full features, quarterly refit",
+   "b": "History features only, quarterly refit",
+   "diff": 0.014685835761992814,
+   "ci_cluster": [
+    0.003807731609407362,
+    0.025680516770956282
+   ],
+   "p_cluster": 0.004999999999999999,
+   "p_holm": 0.020999999999999998
+  },
+  {
+   "a": "Full features, quarterly refit",
+   "b": "Full features, yearly refit",
+   "diff": 0.0038889708352795598,
+   "ci_cluster": [
+    0.001102981050517035,
+    0.007276863170219275
+   ],
+   "p_cluster": 0.0042,
+   "p_holm": 0.020999999999999998
+  }
+ ],
+ "complete_quarters": {
+  "left_out": "2026Q3",
+  "events_left_out": 31,
+  "n": 1161,
+  "borrowers": 1124,
+  "share_cold": 0.6012058570198106,
+  "mrr": {
+   "History features only, yearly refit": {
+    "mrr": 0.23998672763374054,
+    "hit@1": 0.12058570198105081,
+    "hit@10": 0.49784668389319553,
+    "cold": 0.2547447040068484,
+    "warm": 0.21773820169760816
+   },
+   "History features only, quarterly refit": {
+    "mrr": 0.23998672763374054,
+    "hit@1": 0.12058570198105081,
+    "hit@10": 0.49784668389319553,
+    "cold": 0.2547447040068484,
+    "warm": 0.21773820169760816
+   },
+   "Full features, yearly refit": {
+    "mrr": 0.2539613734970851,
+    "hit@1": 0.12919896640826872,
+    "hit@10": 0.5305770887166236,
+    "cold": 0.27851580719924135,
+    "warm": 0.21694410627439598
+   },
+   "Full features, quarterly refit": {
+    "mrr": 0.2539613734970851,
+    "hit@1": 0.12919896640826872,
+    "hit@10": 0.5305770887166236,
+    "cold": 0.27851580719924135,
+    "warm": 0.21694410627439598
+   },
+   "Claude Opus 5.5, 8 examples, rolling": {
+    "mrr": 0.23446184809218323,
+    "hit@1": 0.12747631352282515,
+    "hit@10": 0.43410852713178294,
+    "cold": 0.26754768042843824,
+    "warm": 0.18458299070404932
+   }
+  },
+  "tests": [
+   {
+    "a": "Full features, yearly refit",
+    "b": "Claude Opus 5.5, 8 examples, rolling",
+    "diff": 0.01949952540490189,
+    "ci_cluster": [
+     0.0014233913731272014,
+     0.03778783958360906
+    ],
+    "p_cluster": 0.0322,
+    "p_holm": 0.09419999999999999
+   },
+   {
+    "a": "Full features, quarterly refit",
+    "b": "Claude Opus 5.5, 8 examples, rolling",
+    "diff": 0.01949952540490189,
+    "ci_cluster": [
+     0.0017923567447657137,
+     0.0375859546901519
+    ],
+    "p_cluster": 0.0314,
+    "p_holm": 0.09419999999999999
+   },
+   {
+    "a": "Full features, yearly refit",
+    "b": "History features only, yearly refit",
+    "diff": 0.013974645863344579,
+    "ci_cluster": [
+     0.0030661144661943045,
+     0.024849388078775445
+    ],
+    "p_cluster": 0.009000000000000001,
+    "p_holm": 0.045000000000000005
+   },
+   {
+    "a": "Full features, quarterly refit",
+    "b": "History features only, quarterly refit",
+    "diff": 0.013974645863344579,
+    "ci_cluster": [
+     0.0033253486548718157,
+     0.02467797354239845
+    ],
+    "p_cluster": 0.011000000000000001,
+    "p_holm": 0.045000000000000005
+   },
+   {
+    "a": "Full features, quarterly refit",
+    "b": "Full features, yearly refit",
+    "diff": 0.0,
+    "ci_cluster": [
+     0.0,
+     0.0
+    ],
+    "p_cluster": 1.0,
+    "p_holm": 1.0
+   }
+  ]
+ }
+}

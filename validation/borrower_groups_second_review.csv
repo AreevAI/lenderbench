@@ -1,0 +1,57 @@
+n,group,names_merged,first_verdict,second_verdict,agree,final_recommendation,reason
+2,west nr,insurance west nr | west nr,unsure,y,no,keep_merged,"'insurance' is an industry-label prefix; 'west nr' is a distinctive token, so both are the same West-NR borrower. Low-medium confidence (borrower itself not well known to me)."
+3,bolt,bolt | bolt newco,unsure,unsure,yes,unsure,'Bolt' is generic; cannot tell whether 'Bolt Newco' is the same Bolt.
+5,orthopaedic,orthopaedic | orthopaedic acquire | orthopaedic healthcare pharmaceuticals,unsure,unsure,yes,unsure,Bare 'orthopaedic' is a generic remainder; 'healthcare pharmaceuticals' looks like a glued industry label. Could be several orthopaedic practice groups.
+8,speed,speed | speed 3 r l | vfs global speed 3 r l,y,y,yes,keep_merged,Speed Midco 3 S.a r.l. is the VFS Global borrower; bare 'speed' is most likely the same line truncated.
+10,audax private credit fund,audax private credit fund | audax private credit fund bnk lns ncna inv commercial services supplies certified collision | certified collision,n,n,yes,split,"Filer name leaked into borrower. Keep 'certified collision' + the long glued variant together as Certified Collision; drop bare 'audax private credit fund' (it is the filer, not a borrower)."
+11,fr arsenal,eagle infrastructure services | fr arsenal,y,y,yes,keep_merged,"FR Arsenal Holdings II Corp is the Applied-Cleveland / Eagle Infrastructure Services borrower (First Reserve), to my recollection."
+12,mica tool,accel compression | accel compression accel workover services,y,y,yes,keep_merged,Both names are Accel Compression (second has a co-borrower glued). The group label 'mica tool' is wrong for this cluster - check whether a third unrelated name is in the full cluster.
+19,hills distribution,hills distribution | hills distribution hills ft,y,y,yes,keep_merged,Second name repeats the first with a co-borrower suffix.
+23,athlete,allstar | allstar athlete | athlete,y,y,yes,keep_merged,"Athlete Buyer, LLC (Allstar Holdings) is one borrower; bare tokens are generic but match."
+24,lsb industries,lsb industries | lsl industries,n,n,yes,split,"LSB Industries (public chemicals company) and LSL Industries (LSL Healthcare, medical supplies) are different companies. Each on its own."
+25,heathos,heathos | heathos advance,unsure,unsure,yes,unsure,Borrower not known to me.
+27,spruce,spruce | vantive spruce,y,y,yes,keep_merged,Spruce Bidco is the Vantive (ex-Baxter kidney care) borrower; bare 'spruce' could in principle be another Spruce.
+29,beacon behavioral,beacon behavioral | beacon behavioral services | beacon behavioral support service | beacon behavioral support services | sd beacon behavioral,y,y,yes,keep_merged,Spelling/suffix variants of Beacon Behavioral (Support) Services.
+30,wesco,capital goods paint | paint | wesco | wesco aircraft,n,n,yes,split,"Two companies. Together: 'capital goods paint', 'paint', 'wesco' (Paint Intermediate III / Wesco Group, auto paint distributor). Separate: 'wesco aircraft' (Wesco Aircraft / Incora). Bare 'wesco' is ambiguous - check the filer's industry on those rows."
+32,nti connect,network connex | nti connect,y,y,yes,keep_merged,"NTI Connect, LLC dba Network Connex."
+36,milacron iota,jpw industries milacron iota | milacron iota,unsure,unsure,yes,unsure,JPW Industries and Milacron are different companies; the glued variant is two filing rows run together. Re-parse the glued variant rather than merge or split blindly.
+39,cmt,cmt | machinery cmt,y,y,yes,keep_merged,Industry-label prefix 'machinery'; short name but same token.
+40,amentum government services,amazon | amentum | amentum amazon | amentum government services,y,y,yes,keep_merged,"Amazon Holdco Inc. was the Jacobs spin-off vehicle merged into Amentum (2024); all are Amentum. Bare 'amazon' in a BDC loan book is almost certainly this, not Amazon.com."
+44,display saldon,display saldon | saldon,y,y,yes,keep_merged,'display' looks like a stray label; Saldon Holdings.
+45,harford gold,harford gold | hartford gold,y,y,yes,keep_merged,Typo of (American) Hartford Gold.
+49,mcafee,mcafee | mcafee enterprise,n,n,yes,split,"McAfee Corp (consumer) and McAfee Enterprise (Magenta Buyer, now Trellix) are separate borrowers since 2021. Each on its own."
+50,efs cogen,cogen | efs cogen,y,y,yes,keep_merged,EFS Cogen Holdings I; bare 'cogen' is generic so low confidence.
+52,southeast mechanical,mechanical | southeast mechanical,unsure,unsure,yes,unsure,"Bare 'mechanical' is a generic remainder. Lean split, but cannot tell."
+53,phantom,phantom | valeris,unsure,unsure,yes,unsure,Not known to me that Phantom is the Valeris borrower; if the merge came from an explicit 'dba'/'fka' in a filing it is fine.
+56,mhe,machinery mhe | mhe | onpoint | onpoint industrial services,n,n,yes,split,"Together: 'machinery mhe', 'mhe', 'onpoint' (MHE Intermediate Holdings dba OnPoint Group). Separate: 'onpoint industrial services' (a different industrial services company)."
+58,ccm,ccm | cresset capital management,y,y,yes,keep_merged,"CCM Midco, LLC f/k/a Cresset Capital Management, to my recollection."
+61,long term care,insurance services long term care | long term care,y,y,yes,keep_merged,Industry-label prefix; Long Term Care Group.
+66,ngs,dresser utility solutions | dresser utility solutions l l c | ngs,y,y,yes,keep_merged,"NGS US Finco, fka Dresser Natural Gas Solutions = Dresser Utility Solutions."
+72,samgi,amcp samgi | samgi,y,y,yes,keep_merged,Same distinctive token 'samgi'; 'amcp' is a holdco prefix.
+75,vepf vii,vepf vii | vepf vii wh,y,y,yes,keep_merged,"Same Vista fund-level vehicle; 'wh' suffix. Low confidence, may be a separate warehouse entity."
+76,imo keng,imo keng | keng,y,unsure,no,unsure,"'IMO' may be IMO Investor Holdings (Intelligent Medical Objects), a different borrower that sits next to Keng Acquisition alphabetically - the glued variant may be two rows run together. Re-parse the glued variant."
+77,fortna,fortna | fortna ar,y,y,yes,keep_merged,Fortna; 'ar' suffix probably a receivables facility of the same company.
+80,sharethis,predactiv | sharethis,y,y,yes,keep_merged,ShareThis rebranded as Predactiv (2024).
+86,media,gas media | media,unsure,n,no,split,"Bare 'media' is an industry label, not a company; it should not anchor a merge. 'gas media' on its own; drop/re-parse bare 'media'."
+89,joa joker 3 r l,joa joker | joa joker 3 r l | joker 3 r l,y,y,yes,keep_merged,Joker Holdco 3 S.a r.l. is the JOA casino group borrower.
+91,ffp receivables spv,ffp receivables spv | florida food products | florida foods products,y,y,yes,keep_merged,FFP = Florida Food Products; the receivables SPV is a separate legal entity but the same business.
+93,icon,icon | instructure | media icon,unsure,n,no,split,"Together: 'icon', 'instructure' (Icon Parent is the Instructure borrower). Separate: 'media icon' (industry label Media + another Icon; Instructure is software). Bare 'icon' is ambiguous."
+95,ncr voyix,dragon ncr voyix | ncr voyix,unsure,n,no,split,"Dragon Buyer is the carved-out NCR Voyix digital banking business (Candescent), a different borrower from NCR Voyix Corp. 'dragon ncr voyix' on its own (or with any 'dragon'/'candescent' cluster); 'ncr voyix' on its own."
+96,archduke,archduke | archduke software,y,y,yes,keep_merged,Suffix variant of same distinctive name.
+100,featherstone,featherstone | montalban featherstone,y,y,yes,keep_merged,"Shares a distinctive word; low confidence, borrower not known to me."
+101,boots,boots | multiline retail boots,y,y,yes,keep_merged,Industry-label prefix 'multiline retail'; The Boots Group.
+103,jand j darling ventures,clean air lawn care austin nw | jand j darling ventures,y,y,yes,keep_merged,SBA-style 'X dba Y' pair (J and J Darling Ventures dba Clean Air Lawn Care Austin NW).
+105,all state parts,all state parts | all states parts | parts | trading companies distributors all states parts,unsure,n,no,split,"Together: 'all state parts', 'all states parts', 'trading companies distributors all states parts' (All States Ag Parts). Separate/drop: bare 'parts' (generic remainder)."
+107,pave america,pave america | pave america interco | pave america pave america interco | pave america pavement partners interco | pavement | pavement america interco | pavement partners interco,y,y,yes,keep_merged,Pave America Interco fka Pavement Partners Interco.
+110,madonna,isio madonna | madonna,y,y,yes,keep_merged,Madonna Bidco is the Isio borrower.
+112,sentinel,sentinel | simplisafe,unsure,unsure,yes,unsure,Not known to me that Sentinel is a SimpliSafe entity; several unrelated Sentinel borrowers exist. Lean split.
+113,sparta,sparta | sparta u s,y,y,yes,keep_merged,Sparta U.S. HoldCo (PQ performance chemicals).
+114,elliott aviation,elliott aviation | elliott aviation sp ea,y,y,yes,keep_merged,Suffix variant.
+116,porcelain,building products porcelain | porcelain,y,y,yes,keep_merged,Industry-label prefix on Porcelain Acquisition.
+119,jonah energy south texas,jonah energy south texas | jonah energy south texas mergeco,y,y,yes,keep_merged,'MergeCo' suffix.
+124,summit,insurance summit | summit,unsure,unsure,yes,unsure,Bare 'summit' is generic (many unrelated Summit borrowers). Lean split.
+125,audax credit bdc,audax credit bdc | dynatect | ptfl audax credit bdc,n,n,yes,split,"Filer name leaked. 'dynatect' on its own as the borrower; drop 'audax credit bdc' and 'ptfl audax credit bdc' (filer name, not borrowers)."
+127,datacom,datacom | hylan | hylan datacom electrical,y,y,yes,keep_merged,Hylan Datacom & Electrical; bare 'datacom' is generic.
+137,meriplex communications,conterra meriplex communications | meriplex communications,unsure,unsure,yes,unsure,Conterra and Meriplex are different companies; the glued variant is unexplained. Re-parse the glued variant.
+144,travelperk,perk international | tk operations | travelperk,y,y,yes,keep_merged,"TravelPerk rebranded as Perk; TK Operations is its borrowing entity, to my recollection."
+147,affinipay,affinipay | affinipay eclipse,y,y,yes,keep_merged,"Eclipse Buyer, Inc. is the AffiniPay borrower (also seen in the filing-line sample)."

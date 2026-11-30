@@ -1,0 +1,30 @@
+{
+ "provenance": "Borrower-group corrections from two model reviews of a 150-group sample (28 Nov 2026).",
+ "drop": [
+  "audax private credit fund",
+  "audax credit bdc",
+  "ptfl audax credit bdc",
+  "media",
+  "parts"
+ ],
+ "separate": [
+  [
+   "lsl industries"
+  ],
+  [
+   "wesco aircraft"
+  ],
+  [
+   "mcafee enterprise"
+  ],
+  [
+   "onpoint industrial services"
+  ],
+  [
+   "media icon"
+  ],
+  [
+   "dragon ncr voyix"
+  ]
+ ]
+}

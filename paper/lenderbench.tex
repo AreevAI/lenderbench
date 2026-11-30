@@ -1,0 +1,475 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs,amsmath,hyperref,graphicx,caption,float}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+\title{LenderBench: Benchmarking Specialized Decision Models for Private Credit}
+\author{Sathish Kumar Palanisamy\\MindGryd Software Private Limited\\\texttt{sathish@mindgryd.com}}
+\date{November 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Choosing which direct lenders to approach, and what loan terms to expect, are routine private-credit decisions made from memory. We introduce \textbf{LenderBench}, to our knowledge the first open benchmark that turns public filings into temporally split prediction tasks for both. From SEC filings of business development companies (2.04 million rows, 204 filers) we build two tasks: ranking 71 lender groups by how likely each is to be \emph{observed} as a new lender to a borrower, and predicting the spread, maturity and payment-in-kind flag of a new loan. Labels record which lenders reported a loan, not which were best to approach. We compare heuristics, linear and gradient-boosted models, fine-tuned encoders, small language models and Claude Opus, Sonnet and Haiku 5.5, zero-shot and with retrieved past financings. Fitted once on data to 2024 and scored on 2026, the leading fitted models and Claude Opus with examples fall in a narrow band (mean reciprocal rank, MRR, 0.215--0.227), and no fitted model is significantly better than zero-shot Claude Opus (0.198). One more year of outcomes lifts both to about 0.26. A gradient-boosted model (GBM) that also reads lenders' full reported portfolios, released as \textbf{Tranche-GBM}, reaches 0.303 against 0.263 for Claude Opus with examples ($+0.039$, 95\% interval [0.021, 0.058], adjusted $p=0.003$). Shown a summary of the same holdings data, Claude Opus reaches 0.291 and the difference is no longer significant. On loan spreads the counterpart, \textbf{Tranche-Terms-GBM}, keeps a lead over Claude Opus shown the same data (pinball loss 21.1 against 23.4, adjusted $p=0.03$). Under point-in-time inputs no lead over Claude is significant. Tranche-GBM refits in a minute on a laptop; Claude Opus costs \$1{,}312--\$5{,}650 per million decisions. Accuracy is low in absolute terms: the best model has an observed lender in its top ten in 57\% of events. Code and predictions are released.
+\end{abstract}
+
+\section{Introduction}
+Private credit has grown into a major source of financing for sponsor-backed companies \cite{block2024survey,chernenko2022}. A borrower or its adviser must decide which lenders to approach and what terms to expect. These are ranking and estimation problems with partly observable outcomes, yet we know of no public benchmark for them: the commercial deal databases are licensed and cannot be redistributed.
+
+Business development companies (BDCs) are an exception to the opacity of the market. They must file a schedule of investments every quarter listing each portfolio company, instrument, reference rate, spread, maturity and amount. The SEC publishes these as structured data sets \cite{secbdc}. We turn them into a benchmark and ask a practical question: for narrow, repeated decisions of this kind, which kind of model is the right tool? We compare heuristics, classical models, small neural models that a firm can train and host itself, and frontier large language models (LLMs) used without examples and with retrieved examples, on accuracy, cost, latency and maintenance.
+
+\textbf{What the labels mean.} The filings show which lenders \emph{held} a loan at a quarter end. They do not show which lenders were approached, declined, lost the deal or would have offered better terms, and lenders that are not BDCs are not visible at all. A lender that does not appear is therefore an unobserved outcome, not a confirmed negative, and every event in the benchmark is a borrower-quarter in which some new BDC lender did appear. The matching task is \emph{prediction of observed new-lender participation}. It is evidence for a recommendation, not the recommendation itself, and at the accuracy reported here it suits an analyst's shortlist, not an automatic decision.
+
+Our contributions are:
+\begin{itemize}\itemsep0pt
+\item \textbf{LenderBench}: a reproducible pipeline from raw SEC data to two decision tasks with a temporal split, leak-controlled inputs, and evaluation code with bootstrap intervals.
+\item \textbf{A broad comparison} on identical test rows: heuristics, classical models (including gradient boosting on lending-history features and a co-lending graph), encoders, LoRA-tuned small LLMs, and frontier LLMs used zero-shot and with retrieved examples, with seeds, borrower-clustered paired tests and a multiple-comparison correction.
+\item \textbf{A strict point-in-time evaluation} that uses filing dates to hide information not yet public at the prediction date.
+\item \textbf{Fitted models that read the full holdings record} (Tranche-GBM for matching, Section~\ref{sec:gbm}; Tranche-Terms-GBM for loan spreads, Section~\ref{sec:terms}), each developed on the validation year and scored once on the test year. Both are significantly more accurate than a frontier LLM with retrieved examples in the main setting. When the LLM is shown holdings information (a summary, for matching), the lead on matching is no longer significant and the lead on spreads halves; under point-in-time inputs neither lead is significant.
+\item \textbf{Operational measurements}: parameters, GPU memory, training time and cost, latency, batched and one-at-a-time cost per million decisions, and the measured cost of a full rebuild after a data-removal request.
+\item \textbf{Negative results} that we think are useful: on this task a neural model adds no measurable accuracy over a linear model on name fragments; domain pre-training, a larger encoder and general-purpose name embeddings did not help; a recency heuristic is hard to beat for borrowers with existing lenders; a model that is not refitted loses accuracy quickly.
+\end{itemize}
+The contribution is the benchmark and the measurements. The models are standard components, and we do not claim a new architecture: the gain of the two gradient-boosted models comes from the data they read, not from the learner.
+
+\section{Related work}
+\textbf{Lender choice and loan pricing.} The empirical finance literature studies syndicated bank loans \cite{sufi2007,ivashina2009} and, more recently, direct lenders \cite{chernenko2022,block2024survey}; it aims at explanation rather than out-of-sample decision support. BDC schedules of investments have been used for descriptive and econometric analysis of private credit, for example of payment-in-kind interest and spreads as risk signals \cite{fillat2026} and of fees and performance \cite{robinson2026}; deal-level private-credit data have also been combined with supervisory bank data to study how bank lending to private-credit funds transmits monetary policy \cite{haque2025}. We have not found these data used as a machine-learning benchmark.
+
+\textbf{Matching lenders or investors.} The closest work on the task itself is a master's thesis that applies collaborative filtering to borrower--lender matching in syndicated loans and reports that it does not consistently beat a most-popular baseline \cite{molin2024}, which agrees with our finding that popularity heuristics are strong. The nearest analogue in another market is investor--startup matching in venture capital \cite{tamura2025,pei2025}.
+
+\textbf{Financial LLM benchmarks.} FinBen \cite{xie2024finben}, FinanceBench \cite{islam2023financebench} and the Finance Agent Benchmark \cite{bigeard2025} evaluate LLMs on question answering, analysis and research tasks over financial text. They do not cover lender selection or private-loan terms, and they do not compare LLMs with small task-specific models on cost and maintenance.
+
+\textbf{Methods.} We draw on encoder models \cite{devlin2019,warner2024modernbert}, gradient boosting \cite{ke2017lightgbm}, low-rank adaptation \cite{hu2021lora}, quantile regression \cite{koenker1978} and stacked generalisation \cite{wolpert1992}.
+
+\textbf{Scope of the novelty claim.} A search in November 2026 of arXiv, NBER and Federal Reserve working papers and general search engines found no open benchmark of this kind. The search was not exhaustive.
+
+\section{Dataset construction}
+\textbf{Source.} We use 23 SEC BDC data-set releases covering report dates from 2022Q3 to 2026Q3: 2{,}035{,}844 schedule-of-investment rows from 204 filers, downloaded on 26 November 2026 \cite{secbdc}. The SEC refreshed the files during 2026; our copy post-dates those refreshes. Each row carries the date its filing was submitted, which we use in Section~\ref{sec:pit}.
+
+\textbf{Parsing.} The investment identifier is free text (for example, a company name, instrument and rate in one string). A 4B-parameter open LLM (Qwen3.5-4B) extracts the borrower name and industry from 260{,}212 distinct identifiers; rules extract seniority, facility type, reference rate, spread, floor, maturity and whether interest is paid in kind (PIK). After filtering to debt we keep 531{,}333 holdings. Spread is available for 93\% of them and maturity for 39\%; seniority is unknown for 23\%.
+
+\textbf{Lender groups.} The 189 filers with debt holdings are mapped to 91 managers (several funds of one adviser form one group). The mapping is keyed on the SEC filer identifier, not on the fund name, so that a fund that changes its name stays in its group. Managers with enough history form the 71-way candidate list.
+
+\textbf{Borrower entity resolution.} The same company appears under many spellings and legal-entity names, and an error here creates false ``new lender'' events. Rule-based grouping (alias, label, spelling and token-subset rules, with a cap on cluster size) was audited in two rounds by LLM reviewers (Claude Sonnet), over 2{,}666 sampled groups and 3{,}833 look-alike pairs, and the verdicts became overrides (2{,}902 merges, 291 separations, 3{,}394 never-merge pairs). The result is 14{,}349 borrowers from 18{,}492 distinct cleaned names. Grouping used names from all periods, including the test period; it used no labels.
+
+\textbf{Events and split.} A matching event is a borrower-quarter in which at least one candidate manager reports the borrower for the first time; managers already lending (incumbents) are masked. A borrower with no incumbent in the data is \emph{cold}; one with at least one is \emph{warm}. A first report counts as a new loan only if its start is observable: the same fund must have filed a schedule dated within the previous 100 days that did not contain the borrower. Otherwise (a fund's first filing in the data, or a gap in its filings) we cannot tell when the loan was made, so no event or label is created and the lender is treated as an incumbent from that quarter on. This rule removes 3{,}587 of 15{,}614 first-seen lender--borrower relationships. A terms row is a new manager--borrower--loan-type holding under the same rule. The split is by date of first appearance: train to 2024-12-31, validation 2025, test from 2026-01-01 (Table~\ref{tab:data}). The candidate list is fixed from the training period only.
+
+\textbf{The test period is in effect two quarters}: 579 events in 2026Q1 and 582 in 2026Q2. When we downloaded the data only three filers had filed a schedule for 2026Q3; they give 31 events (2.6\% of the test split), which are easier than the rest (Section~\ref{sec:quarter}). The split was fixed by date before any model was run, so we keep all 1{,}192 events as the test set and report the matching scores and the Tranche-GBM tests a second time on the 1{,}161 events of the two complete quarters (Tables~\ref{tab:match}, \ref{tab:gbm} and~\ref{tab:gbmtests}). The test events come from 1{,}154 borrowers.
+
+\begin{table}[h]\centering\small
+\caption{LenderBench size. ``Cold'' events are borrowers with no incumbent lender in the data.}\label{tab:data}
+\begin{tabular}{lrrr}\toprule
+ & Train & Validation & Test\\\midrule
+Matching events & 5{,}018 & 2{,}815 & 1{,}192\\
+\quad by quarter (test) & & & 579 / 582 / 31\\
+\quad share cold (test) & & & 58\%\\
+Terms rows & 8{,}570 & 5{,}508 & 2{,}371\\\bottomrule
+\end{tabular}\end{table}
+
+\textbf{Validation.} Two samples were drawn to check the extraction and the entity resolution: 150 random merged borrower groups, and 373 filing lines stratified by year and lender size. A larger model (Claude Fable 5.2) reviewed both samples and then the full list of filers, and we checked each finding against the raw data before acting on it. Three rules of the current build come from that review: lender groups are keyed on the filer identifier, not the fund name; a new loan must have an observable start; and the PIK flag ignores a column heading that one filer prints on every line. Before these corrections two results looked much stronger than they are: the trained models' lead over zero-shot Claude on matching, and their accuracy on the PIK flag, which had largely been recognition of one filer. Benchmarks built from filings should budget for line-level review of this kind before any model comparison is believed. We estimate that about a dozen borrower clusters still mix two companies.
+
+\textbf{Leak control: lender wording.} Lenders describe the same loan in their own wording, so loan-type and industry text can reveal the lender. The main matching input therefore contains only the borrower name, the quarter and the incumbent lenders (\texttt{name+inc}). We report a \texttt{full} input (adding loan type and industry) only as an upper bound.
+
+\textbf{Leak control: time.} A temporal split does not guarantee that every input was available when the prediction would have been made. In the main tables, incumbent lenders and the recent-activity heuristics use every filing with a report date before the event quarter. The median gap between a report date and its filing is 42 days for quarterly reports and about 70 days for annual reports, so the previous quarter's holdings become public only part-way through the event quarter, and the main tables correspond to a prediction made in the middle of the quarter. We call this the \emph{main setting}; it is separate from the \emph{base protocol}, which fits every model once on data to 2024. Section~\ref{sec:pit} repeats the evaluation with the prediction date set to the first day of the quarter and every input restricted to filings submitted before that day. Earlier vintages of filings that were later amended cannot be reconstructed from these data.
+
+\section{Tasks and metrics}
+\textbf{Lender matching.} Given a borrower-quarter, rank the 71 candidates by how likely each is to be observed as a new lender; on average 1.26 are. We report Hit@$k$, mean reciprocal rank (MRR) and nDCG@10, with 95\% bootstrap intervals, and separately for cold and warm borrowers.
+
+\textbf{Loan terms.} Given borrower, lender, loan type, quarter, loan size and the previous quarter's market median spread, predict the 10/50/90\% quantiles of spread (bps) and years to maturity, and the probability of a PIK feature. We report mean pinball loss over the three quantiles, median-prediction MAE, coverage of the 80\% interval and, for PIK, AUROC, average precision and precision among the top-scored 5\% of loans. PIK loans are 3.1\% of rows. The lender, seniority, facility type and size are supplied as a scenario: the task answers ``what terms would this lender give on this kind of loan'', and they are known for certain only once a deal is agreed. No input spells out the PIK label.
+
+\section{Models}
+\textbf{Heuristics.} Random; all-time and recent-quarter lender popularity; co-lender frequency; for terms, global and group quantiles and the previous quarter's market level.
+
+\textbf{Classical.} One-vs-rest logistic regression on character $n$-gram TF-IDF of the borrower name plus incumbent indicators (1.3M parameters); LightGBM for matching (one model per candidate on name features) and for quantile regression on terms.
+
+\textbf{History features and graph.} To test whether a neural model is needed, we add two baselines that use lending history. \emph{LightGBM, history features} is one gradient-boosted classifier over (event, candidate) pairs with ten features: the logistic-regression score of the pair (out-of-fold on training rows), the candidate's share of new loans over recent and all earlier quarters, its co-lending rate with the borrower's incumbents, its share of deals with first-time borrowers, its recency and tenure, the number of incumbents, and an indicator for a borrower with none. \emph{Co-lending graph walk} is a random walk with restart on the lender co-lending graph, started from the incumbents, or from recent popularity when there are none. Like the recent-popularity heuristic, both update their history features every quarter from earlier quarters' outcomes, including earlier test quarters; the fitted model sees training rows only.
+
+\textbf{Portfolio features (Tranche-GBM).} The history model sees outcomes of new-loan events only. The filings contain far more: every position each lender reported each quarter. \emph{Tranche-GBM} (GBM for gradient-boosted model) is the same kind of gradient-boosted classifier over (event, candidate) pairs, with 51 features built from the events and the full holdings table; for an event in quarter $Q$ every feature uses report dates before $Q$ only. The additions are: (i) a \emph{holdings name model}, a logistic regression on name $n$-grams that predicts which candidates have held a borrower, fitted each quarter on about 14{,}000 borrowers held before that quarter (the quarter's own event borrowers left out), against 5{,}000--8{,}000 events for the event-level text score; (ii) the candidate's portfolio: size, growth, number of funds, median position size and spread; (iii) overlap between the candidate's portfolio and those of the borrower's incumbents; (iv) similarity of the borrower name to names in the candidate's portfolio; (v) what incumbents hold of this borrower against the candidate's usual book, and the borrower's industry against the candidate's industry mix; (vi) recent shares computed separately for cold and warm borrowers. Groups (iii)--(v) use loan and industry wording, which the \texttt{name+inc} input excludes because it can reveal the lender; here it comes only from other lenders' filings dated before the quarter, never from the new lender's own, and it is missing for cold borrowers. The model uses 150 trees with 31 leaves and the mean of five seeds. It is fitted on all events before the scored year (\emph{yearly refit}) or before each scored quarter (\emph{quarterly refit}). Features and settings were chosen on 2025 and frozen; 2026 was scored once (Section~\ref{sec:gbm}). \emph{Tranche-Terms-GBM} applies the same idea to loan terms: LightGBM quantile regression, and a classifier for PIK, on the loan's description plus 45 features from report dates before the loan's quarter: the borrower's existing loans (spread, maturity and PIK, with this lender and with others), the lender's recent new-loan spreads against the market median, and market and industry levels. It does not read the borrower name. Its settings (15 leaves, 400 trees, 5 seeds) were chosen on 2025 and 2026 was scored once (Section~\ref{sec:terms}).
+
+\textbf{Encoders.} ModernBERT-base (150M) and -large (396M) with a decision head: 71 logits for matching; seven outputs for terms. For terms the encoder predicts the spread \emph{residual} to the previous quarter's market median and receives loan size and market level as numeric side inputs.
+
+\textbf{Hybrid.} For matching, out-of-fold logistic-regression logits are fed to the ModernBERT-base head as side inputs and through a skip connection, so the encoder learns a correction to the linear model.
+
+\textbf{Domain pre-training.} Masked-language-model pre-training of ModernBERT-base on 6.8M tokens of train-period filings (raw identifier lines plus normalised records), applied before fine-tuning. It is an ablation, reported in Appendix~\ref{app:variants}.
+
+\textbf{Small LLMs.} Qwen3.5-2B (and, in Appendix~\ref{app:variants}, Qwen3.5-0.8B) with LoRA (rank 16), last-token pooling and the same heads.
+
+\textbf{Tranche.} Tranche is the name of the models we release, with the parameter count in the name where there is one. \emph{Tranche-GBM} and its loan-terms counterpart \emph{Tranche-Terms-GBM} are the gradient-boosted models described above, released as code that rebuilds them from the tables in about a minute. \emph{Tranche-0.15B} is the ModernBERT-base hybrid and \emph{Tranche-2B} the LoRA-tuned Qwen3.5-2B, both for matching; \emph{Tranche-Terms-0.15B} is the pre-trained ModernBERT-base encoder fine-tuned for loan terms. The names mark what is released, not a separate method. Only the two gradient-boosted models have the best scores on their tasks, and for matching not significantly so against Claude shown a holdings summary (Sections~\ref{sec:match}, \ref{sec:gbm} and~\ref{sec:terms}).
+
+\textbf{Frontier LLMs.} Claude Opus, Sonnet and Haiku 5.5, used in two ways through the batch interface at low reasoning effort. \emph{Zero-shot}: the prompt describes the task, gives the same input as the trained models (for loan terms without the loan size, which only the last prompt below includes) and the candidate list, and asks for JSON. \emph{With examples}: the same prompt preceded by eight past financings retrieved from the training period (2022--2024) with their outcomes: for matching, the eight training events whose borrower names are most similar (character $n$-gram cosine); for loan terms, the eight most similar training loans, with a preference for the same lender and seniority. The number of examples and the retrieval rule were fixed in advance and not tuned. As a control we score \emph{retrieval only}: the same eight examples with no language model. To match the fitted models' refit schedules, Claude Opus was also run on matching with examples from 2022--2025 and, on both tasks, with \emph{rolling} examples from every quarter before the event's own (under point-in-time inputs, before the quarter preceding it). Finally, Claude Opus was run with rolling examples plus holdings information from report dates before the event's quarter. For matching this is a summary, since the half-million holdings rows that Tranche-GBM reads cannot be put in a prompt: for each candidate, the number of borrowers held, the number added in its latest quarter and its new-lender events over four quarters; the eight already-held borrowers with the most similar names and who held them; and what the existing lenders hold of this borrower. For loan terms it is what Tranche-Terms-GBM reads: the borrower's loans at its latest earlier report date, the lender's average new-loan spread against the market over four quarters, and the loan size. The LLMs were scored on all 1{,}192 matching test events and, for loan terms, on a fixed random sample of 1{,}000 test rows, 945 of which have a spread; all comparisons with LLMs on terms use exactly these rows.
+
+Hyper-parameters were chosen on the validation split. Encoder runs use 3--5 seeds; we report mean $\pm$ standard deviation over seeds.
+
+\textbf{Statistical tests.} Differences between two models are paired over test rows, with seed-averaged per-row scores. Intervals are 95\% bootstrap intervals from 5{,}000 resamples in which all rows of a borrower are drawn together (borrower-clustered), since rows of one borrower are not independent. We give Holm-adjusted $p$-values over each family of tests (30 for matching in the base protocol, 10 for spreads, 9 for the refitted models of Section~\ref{sec:refit}; 13 and 5 for Tranche-GBM and 11 and 3 for Tranche-Terms-GBM in the main and point-in-time settings). When an interval includes zero we say only that the difference is not significant; that is not evidence that two models are equivalent.
+
+\section{Results}
+\subsection{Lender matching}\label{sec:match}
+\begin{table}[h]\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Lender matching on the test split (1{,}192 events, \texttt{name+inc} input). $\pm$ is the standard deviation over seeds. $^\circ$uses outcomes of earlier quarters, including earlier test quarters. The last column is MRR on the 1{,}161 events of the two complete quarters (2026Q1--Q2). Three further variants are in Appendix~\ref{app:variants}.}\label{tab:match}
+\begin{tabular}{lrrrrrr}\toprule
+Model & Seeds & Hit@1 & Hit@10 & MRR & nDCG@10 & MRR, Q1--Q2\\\midrule
+Random & 1 & 0.013 & 0.179 & 0.077 & 0.068 & 0.077\\
+Co-lender frequency & 1 & 0.076 & 0.365 & 0.175 & 0.179 & 0.160\\
+Co-lending graph walk$^\circ$ & 1 & 0.083 & 0.358 & 0.176 & 0.179 & 0.161\\
+Popularity, all time & 1 & 0.081 & 0.371 & 0.182 & 0.188 & 0.166\\
+LightGBM, name features & 1 & 0.085 & 0.409 & 0.196 & 0.207 & 0.184\\
+ModernBERT-large & 3 & 0.089 & 0.451 & 0.201 $\pm$ 0.009 & 0.220 & 0.187\\
+Popularity, recent quarters$^\circ$ & 1 & 0.093 & 0.440 & 0.210 & 0.222 & 0.205\\
+ModernBERT-base & 5 & 0.102 & 0.452 & 0.215 $\pm$ 0.008 & 0.231 & 0.203\\
+Logistic regression & 1 & 0.106 & 0.433 & 0.215 & 0.226 & 0.207\\
+Tranche-0.15B (hybrid) & 3 & 0.108 & 0.438 & 0.216 $\pm$ 0.001 & 0.228 & 0.207\\
+Tranche-2B (LoRA) & 3 & 0.108 & 0.444 & 0.219 $\pm$ 0.007 & 0.232 & 0.205\\
+LightGBM, history features$^\circ$ & 1 & 0.108 & \textbf{0.498} & \textbf{0.227} & \textbf{0.253} & \textbf{0.216}\\\midrule
+Claude Haiku 5.5, zero-shot & 1 & 0.079 & 0.370 & 0.186 & 0.192 & 0.178\\
+Claude Sonnet 5.5, zero-shot & 1 & 0.070 & 0.422 & 0.182 & 0.202 & 0.171\\
+Claude Opus 5.5, zero-shot & 1 & 0.087 & 0.411 & 0.198 & 0.210 & 0.188\\\midrule
+Retrieval only (8 examples) & 1 & 0.071 & 0.402 & 0.175 & 0.189 & --\\
+Claude Haiku 5.5, 8 examples & 1 & 0.085 & 0.406 & 0.193 & 0.205 & 0.186\\
+Claude Sonnet 5.5, 8 examples & 1 & 0.092 & 0.436 & 0.205 & 0.223 & 0.195\\
+Claude Opus 5.5, 8 examples & 1 & \textbf{0.114} & 0.451 & 0.226 & 0.242 & 0.214\\\bottomrule
+\end{tabular}\end{table}
+
+Table~\ref{tab:match} gives the results for models fitted once on data to 2024, the benchmark's base protocol, and Table~\ref{tab:tests} in Appendix~\ref{app:tests} the paired tests. Sections~\ref{sec:refit} and~\ref{sec:gbm} then refit the models on later data and add portfolio features, which changes the picture.
+
+\textbf{A narrow band.} Most methods in Table~\ref{tab:match} lie between MRR 0.20 and 0.23, and most paired differences are within their intervals. The history-feature LightGBM (0.227) and Claude Opus with examples (0.226) are at the top; logistic regression, ModernBERT-base and both Tranche models are between 0.215 and 0.219; recent popularity is at 0.210. On the two complete quarters every model's score is lower by up to 0.016 and the order of the leading methods is unchanged.
+
+\textbf{Against zero-shot Claude.} Every trained model except LightGBM on name features is nominally above zero-shot Claude Opus (0.198), most by 0.017 to 0.029 MRR. For three of them the interval excludes zero, but no difference is significant after the Holm correction (smallest adjusted $p$ 0.055; Table~\ref{tab:tests}). For models fitted to 2024 we therefore cannot claim that a trained model is more accurate than a frontier model used zero-shot. Once the models are refitted on 2025 the difference is clear (Section~\ref{sec:refit}).
+
+\textbf{Against Claude with examples.} Eight retrieved past financings raise Claude Opus from 0.198 to 0.226 ($+0.028$, significant after correction), Sonnet to 0.205 and Haiku to 0.193. Claude Opus is then level with the best trained model, and no trained model is significantly different from it. The gain comes from the model's use of the examples and not from the examples alone: ranking lenders by how often they appear among the same eight examples scores 0.175. In this protocol a frontier model with retrieval and a fitted model that sees events only are not distinguishable on matching accuracy; they differ in cost and latency (Section~\ref{sec:cost}). Section~\ref{sec:gbm} gives a fitted model that is distinguishable from Claude with examples only, though not from Claude also shown a holdings summary.
+
+\textbf{The neural part adds nothing measurable.} Tranche-0.15B, which stacks the encoder on the linear model, is $+0.001$ above logistic regression alone. ModernBERT-large is worse than ModernBERT-base, and Tranche-2B, at fifteen times the parameters of Tranche-0.15B, is $+0.003$ above it; neither difference is significant. Domain pre-training gives no gain that survives correction (Appendix~\ref{app:variants}). With 5{,}018 training events and a name as the main input, a linear model on character fragments already extracts what there is.
+
+\textbf{History features.} The one fitted model nominally ahead of the rest is the gradient-boosted model on ten lending-history features: MRR 0.227 and the best Hit@10 in the table. It is $+0.011$ above Tranche-0.15B ([0.002, 0.020], not significant after correction). Without the text score it falls to 0.194, so the name signal and the history signal are both needed. The comparison is not like for like: the history model updates its features every quarter from new outcomes, while the other fitted models were fitted once on data to 2024.
+
+\textbf{Cold and warm borrowers.} Recent popularity is the best method for warm borrowers (MRR 0.246, against 0.209 for the history model and 0.208 for Claude Opus with examples), while methods that read the name lead for cold borrowers (0.235--0.241 against 0.184). The warm-borrower advantage of the heuristic holds only while the previous quarter's filings are in hand (Section~\ref{sec:pit}).
+
+\textbf{Absolute accuracy.} The task is hard: the best model in Table~\ref{tab:match} ranks an observed lender first 11\% of the time and misses the top ten in half of the events; Tranche-GBM (Section~\ref{sec:gbm}) ranks one first 18\% of the time and misses the top ten in 43\%. The inputs are only a name, a date and existing lenders. With the leaky \texttt{full} input, ModernBERT-base reaches MRR 0.397; much of that gain is lender-specific wording, but it indicates how much room there is for honest borrower attributes (industry, sponsor, size, leverage, purpose) recorded at the time of the decision. We expect such attributes to matter more than a larger model.
+
+\subsection{Accuracy by quarter}\label{sec:quarter}
+\begin{figure}[h]\centering
+\includegraphics[width=0.92\linewidth]{fig_quarter.pdf}
+\caption{Matching MRR by quarter for models fitted once on data to 2024Q4 (full validation and test splits). The validation year was used to select the training epoch of the neural models, so their 2025 values are optimistic. 2026Q3 (31 events from three filers) is omitted.}\label{fig:quarter}
+\end{figure}
+Figure~\ref{fig:quarter} splits the scores by quarter. The models fitted once on names lose accuracy as the quarter moves away from the training period: Tranche-0.15B falls from 0.265 in 2025Q1 to 0.203 in 2026Q2, and logistic regression from 0.264 to 0.202. The two methods that update from recent outcomes hold up better, so that in the last full quarter the recency heuristic (0.213) is ahead of both Tranche models. With two full test quarters this is an indication, not a measured decay rate, but it argues for refitting every quarter; Section~\ref{sec:refit} measures what refitting is worth. The 31 events of 2026Q3 are easier (MRR 0.41--0.76 for the same models); removing them lowers each learned model's test MRR by 0.005 to 0.016, and the history model stays first.
+
+\subsection{Strict point-in-time evaluation}\label{sec:pit}
+Here the prediction date of every event is the first day of its quarter, and each input is limited to what had been filed before that day. Incumbent lenders are the managers with a holding of the borrower in a filing submitted before the prediction date. Recent-activity features skip the quarter before the event, whose filings are not yet public, and models are fitted only on relationships first filed before 1 January 2026. Labels are unchanged. In 10.3\% of test events at least one existing lender is not yet public; it stays in the candidate list as a wrong answer, so the task is slightly harder for every model. For loan terms, the market level is taken from two quarters before the loan.
+
+Table~\ref{tab:pit} in Appendix~\ref{app:pit} shows that the method that leans most on recent activity loses the most. Recent popularity falls from 0.210 to 0.177, below all-time popularity, and loses its advantage on warm borrowers. The history-feature LightGBM barely moves (0.227 to 0.224), and the models that rely on the borrower name do not move at all. Under point-in-time inputs Tranche-0.15B is ahead of recent popularity by 0.042 [0.026, 0.058] (Holm $p=0.001$), as are logistic regression and the history model, and it is not significantly different from either. The recency heuristic is therefore the best method for warm borrowers only when the previous quarter's filings are already in hand. For loan spreads, the pinball loss of LightGBM fitted to 2024 rises from 30.55 to 32.32 on the full test split, and it keeps its lead over the market-level baseline.
+
+We did not repeat Tranche-2B, ModernBERT-large or the zero-shot Claude models under point-in-time inputs. The comparisons with Claude in Table~\ref{tab:match} are in the mid-quarter setting, in which both sides received the same inputs; Sections~\ref{sec:gbm} and~\ref{sec:terms} give the comparisons under point-in-time inputs.
+
+\subsection{Refitting with one more year}\label{sec:refit}
+The base protocol fits models on data to 2024 and scores them on 2026, holding 2025 out for validation. A deployed model would be refitted as outcomes arrive. Table~\ref{tab:refit} fits on all events to 2025 and scores 2026; Appendix~\ref{app:pit} gives the same exercise for two earlier years. For the encoder, 5\% of the fitting rows, drawn at random, are held out to choose the epoch.
+
+\begin{table}[h]\centering\small
+\caption{Matching MRR on the 2026 test events when the model, or Claude's pool of examples, is extended from 2024 to 2025 (mid-quarter inputs). The 2024 column repeats Table~\ref{tab:match}. In the 2025 column the LightGBM is a reduced version (seven features, 150 trees, no early stopping); the ten-feature model scores 0.271 under the same refit (Table~\ref{tab:gbm}). Tranche-0.15B: 3 seeds, laptop GPU, 32-bit precision.}\label{tab:refit}
+\begin{tabular}{lrr}\toprule
+Model & Outcomes to 2024 (base) & Outcomes to 2025\\\midrule
+Events available & 5{,}018 & 7{,}833\\
+Popularity, recent quarters & 0.210 & 0.210\\
+Claude Opus 5.5, zero-shot & 0.198 & 0.198\\
+Logistic regression & 0.215 & 0.261\\
+Tranche-0.15B & 0.216 & 0.256 $\pm$ 0.005\\
+Claude Opus 5.5, 8 examples & 0.226 & 0.264\\
+LightGBM, history features & 0.227 & \textbf{0.270}\\\bottomrule
+\end{tabular}\end{table}
+
+One more year of outcomes raises 2026 MRR by 0.04 to 0.05 for every fitted model (Table~\ref{tab:refit}). That is larger than any difference between methods in Table~\ref{tab:match}, and a logistic regression fitted to 2025 scores higher than every method in that table. The main tables therefore understate what an up-to-date model would achieve, and how often to refit matters more than which model to use. A retrieval index is as easy to keep current, and it gains as much: with its eight examples drawn from 2022--2025, Claude Opus scores 0.264. None of the three refitted models differs significantly from it (the history-feature LightGBM $+0.006$ [$-0.013$, 0.025], logistic regression $-0.003$ [$-0.022$, 0.016], Tranche-0.15B $-0.008$ [$-0.026$, 0.009]), and all three are significantly above zero-shot Claude Opus, by 0.058 to 0.073 (adjusted $p=0.002$ each). With outcomes to 2025 on both sides, the fitted models of this section clearly beat a frontier model used zero-shot and are level with one given retrieved examples; the picture is the same on the two complete quarters. We did not refit Tranche-2B.
+
+\subsection{Portfolio features: Tranche-GBM}\label{sec:gbm}
+The models so far see new-loan events only. Tranche-GBM adds features from the lenders' full reported portfolios (Section~5). We developed it on 2025, fitting on events to 2024, and froze the configuration before scoring 2026. On 2025 the history features alone gave MRR 0.246, the full feature set 0.273 with a yearly refit and 0.285 with a quarterly refit.
+
+\begin{table}[h]\centering\small\setlength{\tabcolsep}{5pt}
+\caption{Tranche-GBM and Claude Opus on the 2026 test events (1{,}192). Fitted models: fitted on events to 2025 (yearly) or on all events before each test quarter (quarterly), 5 seeds. ``History features only'' is the ten-feature model of Table~\ref{tab:match} under the same refit schedule. ``+ holdings'': the prompt also holds a summary of the lenders' holdings (Section~5). Point-in-time: Section~\ref{sec:pit}; Claude's rolling examples then stop two quarters before the event. The last column is MRR on the 1{,}161 events of the two complete quarters.}\label{tab:gbm}
+\begin{tabular}{lrrrrr}\toprule
+Model & Hit@10 & MRR & MRR cold & MRR warm & MRR, Q1--Q2\\\midrule
+\multicolumn{6}{l}{\emph{Main setting (previous quarter's filings in hand)}}\\
+Claude Opus 5.5, zero-shot & 0.411 & 0.198 & 0.209 & 0.182 & 0.188\\
+Claude Opus 5.5, 8 examples to 2024 & 0.451 & 0.226 & 0.240 & 0.208 & 0.214\\
+Claude Opus 5.5, 8 examples to 2025 & 0.470 & 0.264 & 0.305 & 0.208 & 0.252\\
+Claude Opus 5.5, 8 rolling examples & 0.472 & 0.263 & 0.305 & 0.206 & 0.255\\
+Claude Opus 5.5, rolling + holdings & 0.573 & 0.291 & 0.321 & 0.250 & 0.284\\
+History features only, yearly refit & 0.548 & 0.271 & 0.298 & 0.234 & 0.264\\
+History features only, quarterly refit & 0.559 & 0.277 & 0.307 & 0.236 & 0.270\\
+Tranche-GBM, yearly refit & 0.567 & \textbf{0.303} & 0.335 & \textbf{0.258} & \textbf{0.296}\\
+Tranche-GBM, quarterly refit & \textbf{0.575} & 0.300 & \textbf{0.336} & 0.251 & 0.295\\\midrule
+\multicolumn{6}{l}{\emph{Strict point-in-time}}\\
+Claude Opus 5.5, 8 rolling examples & 0.448 & 0.245 & 0.276 & 0.198 & 0.234\\
+History features only, yearly refit & 0.510 & 0.249 & 0.264 & \textbf{0.228} & 0.240\\
+History features only, quarterly refit & 0.510 & 0.250 & 0.265 & 0.227 & 0.240\\
+Tranche-GBM, yearly refit & \textbf{0.542} & 0.261 & 0.287 & 0.221 & \textbf{0.254}\\
+Tranche-GBM, quarterly refit & \textbf{0.542} & \textbf{0.264} & \textbf{0.290} & 0.227 & \textbf{0.254}\\\bottomrule
+\end{tabular}\end{table}
+
+\textbf{Main setting.} Tranche-GBM reaches MRR 0.303 on the test year (Table~\ref{tab:gbm}). It is ahead of Claude Opus with rolling examples by 0.039 [0.021, 0.058], of zero-shot Claude Opus by 0.105 [0.082, 0.127], and of the history-feature model under the same refit by 0.032 [0.019, 0.044]; each is significant after correction (adjusted $p=0.003$). The lead does not depend on the 31 events of the incomplete third quarter ($+0.041$ [0.022, 0.060] on the two complete quarters), and it holds for cold borrowers (0.335 against 0.305) and for warm ones (0.258 against 0.206). Refitting every quarter instead of every year made no difference to matching in this setting. Appendix~\ref{app:gbmtests} lists every test.
+
+\textbf{Point-in-time.} When no input may come from a filing submitted after the quarter began, every method loses: Tranche-GBM falls to 0.264 (quarterly refit) and Claude Opus, with existing lenders and examples restricted in the same way, to 0.245. Tranche-GBM is nominally ahead, by 0.020 [0.002, 0.038] with the quarterly refit and 0.016 [$-0.002$, 0.034] with the yearly one, and neither is significant after correction (adjusted $p=0.10$). The portfolio features are worth 0.023--0.032 in the main setting and 0.011--0.015 here: much of their value lies in the previous quarter's portfolios, which are public only part-way through the event quarter. With last quarter's filings in hand a fitted model with portfolio features is more accurate than a frontier model with retrieved examples only; on the first day of a quarter we cannot separate them.
+
+\textbf{Where the gain comes from.} Removing feature groups from the frozen model (2026, yearly refit, intervals unadjusted): without all name-based additions MRR falls by 0.025 [0.015, 0.035]; without the holdings name model alone by 0.009 [0.001, 0.018]; without overlap, deal and industry features by 0.008 [0.000, 0.015]; the other groups cost 0.004 or less, with intervals that include zero. The largest single addition is thus a second, larger source of name evidence: the names in each lender's whole book.
+
+\textbf{What did not help on the development year.} A ranking objective in place of the binary one, sample weights that favour recent events, more or larger trees, and a frozen general-purpose sentence embedding of the borrower name (BGE-small) gave no gain and were left out.
+
+\textbf{Look-alike names.} Name similarity can reward a flaw in entity resolution: if one company is filed under two names in consecutive quarters, a lender that already held the first record appears to be ``new'' on the second. In 150 test events (12.6\%) a new lender held, the quarter before, a different borrower record with a similar name (character $n$-gram cosine at least 0.6). In a random 40 of these, about a third were the same company under two names. Tranche-GBM and Claude Opus with rolling examples both find these events easy (MRR 0.546 and 0.543), so they do not explain the difference between the two: with the 150 events removed the lead is $+0.045$ [0.024, 0.064]. We did not repeat the check for Claude with the holdings summary, whose prompt lists similar names directly. These events do inflate the absolute scores of every method that reads names; by our reading some 4\% of test events are entity-resolution residue of this kind.
+
+\textbf{A holdings summary for Claude.} Tranche-GBM's lead over Claude with examples rests largely on what each side was given. Tranche-GBM reads about half a million holdings rows; Claude Opus received the borrower name, the existing lenders and eight retrieved events. When its prompt also carries a summary of the holdings (Section~5), Claude Opus rises from 0.263 to 0.291 and Tranche-GBM's lead falls to 0.012 [$-0.006$, 0.029], which is not significant (adjusted $p=0.60$; 0.012 [$-0.006$, 0.030] on the two complete quarters). Hit@10 is then level (0.573 against 0.567). So a small fitted model absorbs the whole public record cheaply, and a frontier model shown a digest of the same record is not distinguishable from it on accuracy; the Claude run cost \$5{,}650 per million decisions, against \$0.07. We did not repeat this run under point-in-time inputs. The feature ideas were conceived after the test results of the earlier models were known, though every choice among them was made on 2025.
+
+\subsection{Loan terms}\label{sec:terms}
+\begin{table}[h]\centering\small\setlength{\tabcolsep}{5pt}
+\caption{Loan terms on the 945 sampled test rows with a spread. PIK AUROC is on the 1{,}000 sampled rows (36 PIK loans). Upper blocks: fitted on, or examples from, data to 2024. ``Rolling'': examples from every earlier quarter. ``+ loans'': the prompt also holds the borrower's existing loans, the lender's recent pricing and the loan size.}\label{tab:terms}
+\begin{tabular}{lrrrrr}\toprule
+Model & Seeds & Spread MAE & Pinball & 80\% cover. & PIK AUROC\\\midrule
+Previous-quarter market level & 1 & 102.2 & 34.90 & 0.81 & 0.55\\
+Tranche-Terms-0.15B & 3 & 96.7 & 31.68 $\pm$ 0.54 & 0.75 & 0.68\\
+Qwen3.5-2B LoRA & 1 & 94.5 & 31.34 & 0.72 & 0.71\\
+ModernBERT-large & 3 & 93.8 & 31.07 $\pm$ 0.50 & 0.72 & 0.67\\
+LightGBM & 1 & 86.9 & 30.76 & 0.71 & 0.60\\\midrule
+Claude Haiku 5.5, zero-shot & 1 & 98.9 & 37.28 & 0.62 & 0.65\\
+Claude Sonnet 5.5, zero-shot & 1 & 90.9 & 33.78 & 0.69 & 0.62\\
+Claude Opus 5.5, zero-shot & 1 & 90.2 & 33.16 & 0.72 & 0.73\\\midrule
+Retrieval only (8 examples) & 1 & 126.7 & 44.20 & 0.61 & 0.54\\
+Claude Sonnet 5.5, 8 examples & 1 & 88.3 & 31.31 & 0.75 & 0.68\\
+Claude Opus 5.5, 8 examples & 1 & 82.9 & 29.75 & 0.74 & 0.79\\\midrule
+\multicolumn{6}{l}{\emph{Outcomes up to the quarter before the loan}}\\
+Claude Opus 5.5, rolling examples & 1 & 73.8 & 25.85 & 0.76 & 0.80\\
+Claude Opus 5.5, rolling + loans & 1 & 67.4 & 23.42 & 0.79 & 0.83\\
+Tranche-Terms-GBM, yearly refit & 5 & 64.4 & 21.51 & 0.75 & 0.87\\
+Tranche-Terms-GBM, quarterly refit & 5 & \textbf{62.9} & \textbf{21.07} & 0.76 & 0.86\\\midrule
+\multicolumn{6}{l}{\emph{Point-in-time inputs}}\\
+Claude Opus 5.5, rolling + loans & 1 & 71.8 & 24.68 & 0.77 & 0.85\\
+Tranche-Terms-GBM, quarterly refit & 5 & 69.5 & 23.25 & 0.73 & 0.77\\\bottomrule
+\end{tabular}\end{table}
+
+Fitted once on data to 2024, LightGBM has the lowest spread pinball loss among the trained models (Table~\ref{tab:terms}), and Claude Opus with eight examples from 2022--2024 is nominally best overall (29.75; 3.41 lower than zero-shot, [1.96, 4.93], significant after correction). No trained model differs significantly from Claude Opus in either set-up: LightGBM is 2.40 lower than zero-shot Claude Opus [$-4.91$, 0.15] and 1.02 higher than Claude Opus with examples [$-1.32$, 3.36]. Intervals are borrower-clustered (945 rows from 707 borrowers). The examples alone are a poor predictor (44.20). These Claude prompts, and the rolling-examples one below, do not include the loan size, which the fitted models see and which is worth 1.74 to Tranche-Terms-GBM, so those comparisons favour the fitted models to that extent.
+
+\textbf{Recent outcomes and the borrower's existing loans.} As in matching, recency and the holdings table matter more than the kind of model. Rolling examples take Claude Opus from 29.75 to 25.85, and adding the borrower's existing loans, the lender's recent pricing and the loan size takes it to 23.42. Tranche-Terms-GBM, which reads the same information, reaches 21.07 with a quarterly refit (MAE 62.9 bps). That is 4.78 lower than Claude Opus with rolling examples ([2.76, 6.90], adjusted $p=0.002$) and 2.35 lower than Claude Opus given the same information ([0.47, 4.33], adjusted $p=0.028$; Table~\ref{tab:termstests}). Under point-in-time inputs the lead is 1.44 and not significant ([$-0.34$, 3.25], adjusted $p=0.23$). On the full test split with a yearly refit (21.49), the same model without the added features scores 23.77, and with them but fitted only to 2024 it scores 24.19, so the extra year and the features contribute about equally. The model is not copying: the borrower's last spread used alone has an MAE of 90 bps, and the gain over LightGBM fitted to 2024 is also present on the 48\% of sampled loans whose borrower had no earlier spread on file. Four checks speak against overfitting: the features are unchanged when a loan's own quarter and all later data are deleted; with a quarterly refit the 2026 score (21.08 on the full split) is no worse than the 2025 score the settings were chosen on (21.35); the untuned starting settings score 22.15; and the added features help in each of 2024, 2025 and 2026. One input, the number of the lender's funds in the loan, was dropped after the first test score because it is not a task input; this changed the score by 0.2. A yearly refit takes 25 s on a laptop CPU; the Claude runs cost \$2{,}420--\$2{,}840 per million loans.
+
+A mean absolute error of 63 bps is still large against the spreads at stake in a negotiation; these estimates are a starting range, not a quote. Maturity is barely predictable beyond the market norm (MAE 1.0--1.3 years for every method), and it is recorded for only 39\% of holdings. Almost every method's 80\% intervals are too narrow (61--79\% coverage); a split-conformal correction fitted on the validation year restores 79--80\% for the three fitted models we adjusted, LightGBM, Tranche-Terms-0.15B and ModernBERT-large (Appendix~\ref{app:terms}).
+
+\textbf{PIK flag.} No method predicts the PIK flag well (Table~\ref{tab:pik} in Appendix~\ref{app:terms}). PIK loans are 3\% of new loans and the sample holds 36 of them, so we report the figures without a significance claim and do not rank the methods. With data to 2024, AUROC is 0.73 for zero-shot Claude Opus and 0.79 with examples, and between 0.60 and 0.71 for the trained models. With recent outcomes and the borrower's loans, Tranche-Terms-GBM reaches 0.86 and Claude Opus 0.83; under point-in-time inputs it is 0.77 against 0.85 (difference $-0.08$ [$-0.17$, 0.00]). No model's Brier score is meaningfully better than that of predicting the base rate for every loan, so the probabilities are useful for ranking at most. The flag is extracted by rules from the filing text and is the least reliable label in the benchmark (Section~\ref{sec:limits}).
+
+\subsection{Cost, latency and maintenance}\label{sec:cost}
+\begin{table}[h]\centering\scriptsize\setlength{\tabcolsep}{2.0pt}
+\caption{Operational measurements for lender matching. GPU: one NVIDIA A10G (24 GB) at \$1.006/h on demand. ``Batched'' = batch size 256, bfloat16 autocast, inputs sorted by length, GPU fully used. ``One at a time'' = single-request latency $\times$ hourly rate, one request in flight. Claude: measured spend through the batch interface (half the synchronous list price) and, in the last column, twice that; latency is the median of 20 synchronous requests.}\label{tab:cost}
+\begin{tabular}{lrrrrrrr}\toprule
+ & & Peak & & Latency, & Batched & \multicolumn{2}{c}{USD per 1M decisions}\\
+Model & Params & GPU & Train & one request & rows/s & batched & one at a time\\\midrule
+Logistic regression & 1.3M & none & 2 s (CPU) & 10 ms (1 core) & 129{,}050 & $<$0.001 & 0.54\\
+LightGBM, history & 102 trees & none & $<$1 min (CPU) & -- & 46{,}792$^\ddagger$ & 0.001$^\ddagger$ & --\\
+Tranche-0.15B & 150M & 4.7 GB & 1.6 min & 20 ms GPU, 82 CPU & 1{,}959 & 0.14 & 5.50\\
+ModernBERT-large & 396M & 11.1 GB & 4.0 min & 25 ms GPU, 275 CPU & 927 & 0.30 & 6.91\\
+Tranche-2B & 2.2B & 16.3 GB & 6.4 min & 111 ms GPU, 1{,}117 CPU & 157 & 1.78 & 31.1\\
+Tranche-GBM & 750 trees$^\P$ & none & 1 min (CPU) & 21 ms (CPU)$^\P$ & 782$^\P$ & 0.07$^\P$ & 1.17$^\P$\\
+Claude Haiku 5.5, zero-shot & hosted & -- & -- & 1.65 s$^\S$ & -- & 74 & 147\\
+Claude Sonnet 5.5, zero-shot & hosted & -- & -- & 1.64 s$^\S$ & -- & 772 & 1{,}544\\
+Claude Opus 5.5, zero-shot & hosted & -- & -- & 1.79 s$^\S$ & -- & 1{,}312 & 2{,}624\\
+Claude Haiku 5.5, 8 examples & hosted & -- & -- & n/m & -- & 114 & 228\\
+Claude Sonnet 5.5, 8 examples & hosted & -- & -- & n/m & -- & 985 & 1{,}970\\
+Claude Opus 5.5, 8 examples & hosted & -- & -- & n/m & -- & 1{,}946 & 3{,}892\\
+Opus 5.5, rolling + holdings & hosted & -- & -- & n/m & -- & 5{,}650 & 11{,}300\\\bottomrule
+\end{tabular}
+
+\smallskip{\footnotesize CPU latency uses 4 threads; CPU cost assumes \$0.20/h for a 4-vCPU machine. $^\ddagger$scoring step only, on a laptop CPU. $^\S$measured on an earlier build with a longer candidate list (86 lenders). n/m: not measured (batch interface only); retrieval cost is not included. $^\P$laptop CPU (Apple M4 Max), 4 threads; one decision is a complete ranking of 71 candidates; latency assumes the quarter's lender state is held in memory (see text). Tranche-GBM is fitted on events to 2025; the other fitted rows to 2024.}
+\end{table}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.74\linewidth]{fig_cost.pdf}
+\caption{Matching MRR against batched cost per million decisions (Table~\ref{tab:cost}). Tranche-GBM and the two upper Claude Opus points use outcomes to 2025 or later; all other points are fitted on, or draw examples from, data to 2024. Blue: Tranche; violet: other neural models; green: classical models; orange: Claude (zero-shot unless marked).}\label{fig:cost}
+\end{figure}
+
+Figure~\ref{fig:cost} plots accuracy against cost. Table~\ref{tab:cost} gives two cost figures because they answer different questions. The batched figure is the marginal cost of scoring a large list on a fully used GPU; the one-at-a-time figure is what an interactive service pays if one request occupies the GPU. Neither includes idle capacity, hosting, monitoring, data preparation or engineering time, which will dominate the bill of a small deployment: a GPU kept on all month costs about \$730 whatever the request volume.
+
+Tranche-0.15B is about 9{,}200 times cheaper than zero-shot Claude Opus for batch work (\$0.14 against \$1{,}312 per million decisions), about 480 times cheaper one request at a time, and about 90 times faster (20 ms against 1.8 s). Tranche-2B needs a 24 GB GPU and is not significantly more accurate, so the smaller model is the better operational choice, and logistic regression, which is as accurate as either, is cheaper still and needs no GPU. Claude Opus with examples costs \$1{,}946 per million decisions through the batch interface. Tranche-GBM needs no GPU: a full rebuild from the built tables took about a minute on a laptop CPU (56--69 s, 2.2 GB of memory), so a quarterly refit costs almost nothing. Per-decision costs matter little at the volumes of a single deal team, where the case for a trained model rests on latency, control of the data and the ability to refit; they matter for screening an entire market every quarter.
+
+\textbf{Scoring cost of Tranche-GBM.} One decision is a complete ranking of the 71 candidates. With 4 threads on the same laptop, the 582 events of 2026Q2 took 0.74 s in one batch: 782 rankings per second, or \$0.07 per million at the \$0.20/h we assume for a 4-vCPU machine, with a peak of 2.5 GB of memory. A single request costs about 21 ms once the quarter's lender state is in memory; that is an estimate, because the research code recomputes the state on every call (0.7 s). These are laptop measurements priced at an assumed cloud rate, so the cost is indicative. Not measured: the one-off parsing of the filings and the build of the tables, which every method depends on equally.
+
+\textbf{Data removal.} A client or lender may require its data to be removed from a trained model. Removing one lender group and rebuilding the encoders took 37 minutes on one GPU (\$0.62) with domain pre-training and about four minutes without it; accuracy was unchanged on matching (Appendix~\ref{app:removal}).
+
+\subsection{Low-data regime}\label{sec:lowdata}
+With 300, 1{,}000 and 3{,}000 training events, matching MRR is 0.169 / 0.184 / 0.208 for logistic regression and 0.170 / 0.187 / 0.206 for Tranche-0.15B with pre-training. Both pass zero-shot Claude Opus (0.198) at about 3{,}000 events. So does the plain encoder (0.172 / 0.186 / 0.209), provided it is trained for as many optimisation steps as on the full set. With the five passes used for the other encoder runs, a smaller set also gets fewer steps, and the encoder reaches only 0.182 at 3{,}000 events; that gap is training budget, not data. Among the configurations tested here, the zero-shot frontier LLM is the better choice until a few thousand labelled decisions exist. Claude with examples and the two gradient-boosted Tranche models were not evaluated in this regime: they draw on the full training set or the full holdings history.
+
+\section{Discussion}
+\textbf{What the comparison says.} Three things appear to have mattered for accuracy on this benchmark (Figure~\ref{fig:steps}), roughly in this order: how recent the outcomes are that a method can use, how much of the public record it reads, and only then the kind of model. The experiments did not vary the three independently, so the ordering is a reading of the results and not a controlled finding. Fitted once on data to 2024, a linear model, two neural models, gradient boosting on history features and a frontier LLM with retrieved examples are level. One more year of outcomes lifts those we refitted by about 0.04. Reading the lenders' full portfolios lifts a gradient-boosted model a further 0.03, and a summary of the same holdings lifts the frontier LLM almost as far; spreads show the same pattern (Section~\ref{sec:terms}). Cost per decision differs by four to six orders of magnitude and latency by one to two. Once a few thousand outcomes and the holdings history exist, a fitted model with holdings features is the cheapest way to use them, and we could not show it to be less accurate than a frontier LLM given a digest of the same information (it was ahead on spreads in the main setting only); a zero-shot LLM was the better choice when there are few labelled outcomes (Section~\ref{sec:lowdata}).
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.92\linewidth]{fig_steps.pdf}
+\caption{What moved accuracy, for a fitted gradient-boosted model and for Claude Opus with eight examples, in the main setting. Matching: LightGBM on history features fitted to 2024 and refitted on outcomes to 2025, then Tranche-GBM; Claude with examples from 2022--2024, rolling examples, then rolling examples plus a summary of the holdings. Spreads (945 sampled rows): LightGBM fitted to 2024, the Tranche-Terms-GBM learner without its holdings features fitted to 2025, then Tranche-Terms-GBM with a yearly refit; Claude with examples from 2022--2024, rolling examples, then rolling examples plus the borrower's loans, the lender's recent pricing and the loan size.}\label{fig:steps}
+\end{figure}
+
+\textbf{The inputs matter more than the model.} Logistic regression matches the 150M-parameter hybrid to within 0.001 MRR; a larger encoder, a 2B language model and domain pre-training gave no significant gain over it; and a recency heuristic that involves no learning is competitive when last quarter's filings are in hand, so any paper on this task should report it. The signal in this benchmark sits in names, incumbency and recency rather than in language. The model that does pull ahead is a small gradient-boosted classifier, and what sets it apart is what it reads: given a digest of the same holdings, a frontier LLM closes most of the gap. The practical lesson for a firm is to record its decisions and their outcomes, to keep the whole history of who holds what and not only the list of new deals, to start with the simplest model that uses them, and to refit it often.
+
+\section{Limitations}\label{sec:limits}
+\textbf{Frontier LLMs were evaluated in a few set-ups}: zero-shot; eight retrieved examples (to 2024, to 2025, rolling); and, for Claude Opus only, rolling examples plus holdings information, each with a single prompt design at low reasoning effort (on loan terms, on a sample of 1{,}000 test rows). We did not tune the number of examples or the retrieval rule, and did not try another retriever or higher reasoning effort; better set-ups can be expected to do better, at higher cost. Claude was given holdings information in one prompt design per task; for matching that is a summary and not the table Tranche-GBM reads, and it was not repeated under point-in-time inputs. The other loan-terms prompts omit the loan size that the fitted models use. Only Claude Opus was repeated under point-in-time inputs. Our results should not be read as showing that small models beat frontier LLMs, or the reverse, in general.
+
+\textbf{Observed participation, not best choice.} The labels are lenders that reported holding a loan. Lenders that declined, lost, or would have offered better terms are not observed, lenders outside the BDC regime are invisible, and every event is conditioned on a new BDC lender appearing. ``New lender'' is observed at quarter granularity and may include loans bought after origination. The observable-start rule drops 23\% of first-seen relationships, which are disproportionately those of funds that began reporting during the period.
+
+\textbf{Time.} The main tables use information that becomes public part-way through the event quarter; Section~\ref{sec:pit} removes it for the models we could re-run. Amended filings and the SEC's 2026 refreshes of the files cannot be undone, and entity resolution used names from all periods. The test period is two full quarters of 2026 plus 31 events of a third, which is too short to settle the point-in-time comparison of Section~\ref{sec:gbm}, where the interval excludes zero before correction with the quarterly refit ([0.002, 0.038]) and includes it with the yearly refit ([$-0.002$, 0.034]), and neither difference is significant after correction. Tranche-GBM and Tranche-Terms-GBM were designed after earlier test results were known; their configurations were chosen on 2025 and the test year scored once, but the ablations and the look-alike check were run afterwards. The rolling check in Section~\ref{sec:refit} covers three cut-offs and only the cheaper models, and we did not test whether any pre-trained model had seen 2026 filings.
+
+\textbf{Data quality.} Entity resolution, field extraction and the lender-group mapping were audited by LLM reviewers (Claude Sonnet and Claude Fable 5.2); field extraction and the borrower groups were reviewed on samples. The model review found three material defects (Section~3), and others may remain; by our reading of a sample, about 4\% of test events involve a company filed under two names that entity resolution did not merge (Section~\ref{sec:gbm}). The parser truncates about 10\% of borrower names, which adds noise to the main input feature for every model. The PIK flag is set by rules on the filing text; after the correction it is conservative, and it may miss PIK loans that a filer reports only in a footnote. Maturity is missing for 61\% of holdings and seniority for 23\%.
+
+\textbf{Inputs and statistics.} The models see a borrower name, a date and existing lenders, and the two gradient-boosted Tranche models also the lenders' earlier holdings, including their loan terms and industry wording; industry, sponsor, geography, EBITDA, leverage, loan size and purpose at the time of the decision are not available in a leak-free form and are the obvious next step. Classical baselines and LLMs have one run each. Bootstrap intervals are clustered by borrower but not by lender or quarter. The PIK comparison rests on 36 positive cases. Results are not financial advice.
+
+\section{Reproducibility}
+Code, built tables and results are at \url{https://github.com/AreevAI/lenderbench}. The repository covers the whole path from the SEC download to the tables of this paper: parser, dataset builder with the entity-resolution rules and overrides, the reviewed lender-group mapping, the point-in-time builder, training and evaluation code, and for every run its metrics, per-row predictions, git commit, data hashes, hardware and library versions. Its README lists the script behind each analysis, and it includes the model-review files. The built tables are at \url{https://huggingface.co/datasets/areevai/lenderbench}. Weights for one seed each of Tranche-0.15B, Tranche-2B and Tranche-Terms-0.15B, and for the two pre-training ablation models, are at \url{https://huggingface.co/areevai} with a loader; Tranche-GBM and Tranche-Terms-GBM are released as code that rebuilds them from the tables.
+
+\begin{thebibliography}{99}\footnotesize\itemsep1pt
+\bibitem{secbdc} U.S.\ Securities and Exchange Commission. \emph{Business Development Company (BDC) Data Sets}. \url{https://www.sec.gov/data-research/sec-markets-data/bdc-data-sets}. Accessed November 2026.
+\bibitem{haque2025} S.~Haque, Y.~S.~Jang, and J.~J.~Wang. Indirect credit supply: How bank lending to private credit shapes monetary policy transmission. Finance and Economics Discussion Series 2025-059, Board of Governors of the Federal Reserve System, 2025. \url{https://doi.org/10.17016/FEDS.2025.059}.
+\bibitem{block2024survey} J.~Block, Y.~S.~Jang, S.~N.~Kaplan, and A.~Schulze. A survey of private debt funds. \emph{The Review of Corporate Finance Studies}, 13(2):335--383, 2024.
+\bibitem{chernenko2022} S.~Chernenko, I.~Erel, and R.~Prilmeier. Why do firms borrow directly from nonbanks? \emph{The Review of Financial Studies}, 35(11):4902--4947, 2022.
+\bibitem{sufi2007} A.~Sufi. Information asymmetry and financing arrangements: Evidence from syndicated loans. \emph{The Journal of Finance}, 62(2):629--668, 2007.
+\bibitem{ivashina2009} V.~Ivashina. Asymmetric information effects on loan spreads. \emph{Journal of Financial Economics}, 92(2):300--319, 2009.
+\bibitem{devlin2019} J.~Devlin, M.-W.~Chang, K.~Lee, and K.~Toutanova. BERT: Pre-training of deep bidirectional transformers for language understanding. In \emph{Proceedings of NAACL-HLT 2019, Volume 1}, pages 4171--4186, 2019.
+\bibitem{warner2024modernbert} B.~Warner, A.~Chaffin, B.~Clavi\'e, O.~Weller, O.~Hallstr\"om, S.~Taghadouini, A.~Gallagher, R.~Biswas, F.~Ladhak, T.~Aarsen, N.~Cooper, G.~Adams, J.~Howard, and I.~Poli. Smarter, better, faster, longer: A modern bidirectional encoder for fast, memory efficient, and long context finetuning and inference. arXiv:2412.13663, 2024.
+\bibitem{ke2017lightgbm} G.~Ke, Q.~Meng, T.~Finley, T.~Wang, W.~Chen, W.~Ma, Q.~Ye, and T.-Y.~Liu. LightGBM: A highly efficient gradient boosting decision tree. In \emph{Advances in Neural Information Processing Systems 30}, 2017.
+\bibitem{hu2021lora} E.~J.~Hu, Y.~Shen, P.~Wallis, Z.~Allen-Zhu, Y.~Li, S.~Wang, L.~Wang, and W.~Chen. LoRA: Low-rank adaptation of large language models. In \emph{International Conference on Learning Representations (ICLR)}, 2022. arXiv:2106.09685.
+\bibitem{koenker1978} R.~Koenker and G.~Bassett. Regression quantiles. \emph{Econometrica}, 46(1):33--50, 1978.
+\bibitem{wolpert1992} D.~H.~Wolpert. Stacked generalization. \emph{Neural Networks}, 5(2):241--259, 1992.
+\bibitem{fillat2026} J.~L.~Fillat, L.~S.~Shen, and J.~C.~Wang. Early warning signals in private credit? What BDC portfolios reveal about emerging risks. Federal Reserve Bank of Boston, \emph{Current Policy Perspectives} 26-6, 2026.
+\bibitem{robinson2026} D.~T.~Robinson and M.~Wallskog. The growth of private lending and retail access to alternative investments. NBER Working Paper 34617, 2026.
+\bibitem{molin2024} E.~Molin. I wanna lend with somebody, but I still haven't found what I'm looking for. Master's thesis, Lund University, 2024. \url{https://lup.lub.lu.se/student-papers/search/publication/9159666}.
+\bibitem{tamura2025} K.~Tamura. Predicting startup--VC fund matches with structural embeddings and temporal investment data. arXiv:2511.23364, 2025.
+\bibitem{pei2025} H.~Pei, Z.~Liu, X.~Xiao, X.~Du, S.~Hong, K.~Zhang, and H.~Zhang. The gaining paths to investment success: Information-driven LLM graph reasoning for venture capital prediction. arXiv:2512.23489, 2025.
+\bibitem{xie2024finben} Q.~Xie et al. FinBen: A holistic financial benchmark for large language models. arXiv:2402.12659, 2024.
+\bibitem{islam2023financebench} P.~Islam et al. FinanceBench: A new benchmark for financial question answering. arXiv:2311.11944, 2023.
+\bibitem{bigeard2025} A.~Bigeard, L.~Nashold, R.~Krishnan, and S.~Wu. Finance Agent Benchmark: Benchmarking LLMs on real-world financial research tasks. arXiv:2508.00828, 2025.
+\end{thebibliography}
+
+\appendix
+\section{Paired tests for lender matching}\label{app:tests}
+\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Paired differences in matching MRR (first minus second) on the test split (1{,}192 events, 1{,}154 borrowers). Interval: 95\% borrower-clustered bootstrap. $p$: Holm-adjusted over a family of 30 tests; six of them concerned an exploratory routing rule that we no longer report, and the adjustment still counts them.}\label{tab:tests}
+\begin{tabular}{llrcr}\toprule
+First & Second & Difference & 95\% interval & $p$ (Holm)\\\midrule
+LightGBM, history features & Claude Opus, zero-shot & $+0.029$ & [0.010, 0.049] & 0.10\\
+ModernBERT-base + pre-training & Claude Opus, zero-shot & $+0.026$ & [0.008, 0.043] & 0.055\\
+Tranche-2B & Claude Opus, zero-shot & $+0.021$ & [0.003, 0.038] & 0.43\\
+Tranche-0.15B & Claude Opus, zero-shot & $+0.018$ & [$-0.002$, 0.038] & 1.00\\
+Tranche-0.15B + pre-training & Claude Opus, zero-shot & $+0.018$ & [$-0.002$, 0.036] & 1.00\\
+ModernBERT-base & Claude Opus, zero-shot & $+0.017$ & [$-0.000$, 0.035] & 0.98\\
+Logistic regression & Claude Opus, zero-shot & $+0.017$ & [$-0.003$, 0.038] & 1.00\\
+Recent popularity & Claude Opus, zero-shot & $+0.012$ & [$-0.009$, 0.033] & 1.00\\
+ModernBERT-large & Claude Opus, zero-shot & $+0.003$ & [$-0.014$, 0.020] & 1.00\\\midrule
+Tranche-0.15B & Logistic regression & $+0.001$ & [$-0.001$, 0.003] & 1.00\\
+Tranche-0.15B & ModernBERT-base & $+0.001$ & [$-0.013$, 0.016] & 1.00\\
+Tranche-0.15B & Recent popularity & $+0.006$ & [$-0.015$, 0.026] & 1.00\\
+Tranche-0.15B + pre-training & Tranche-0.15B & $-0.000$ & [$-0.003$, 0.003] & 1.00\\
+ModernBERT-base + pre-training & ModernBERT-base & $+0.009$ & [0.001, 0.016] & 0.49\\
+Tranche-2B & Tranche-0.15B & $+0.003$ & [$-0.011$, 0.016] & 1.00\\
+LightGBM, history features & Tranche-0.15B & $+0.011$ & [0.002, 0.020] & 0.43\\
+LightGBM, history features & Recent popularity & $+0.017$ & [$-0.001$, 0.035] & 1.00\\
+Tranche-2B & LightGBM, history features & $-0.009$ & [$-0.022$, 0.006] & 1.00\\\midrule
+Tranche-0.15B & Claude Opus, 8 examples & $-0.010$ & [$-0.027$, 0.007] & 1.00\\
+Tranche-2B & Claude Opus, 8 examples & $-0.008$ & [$-0.026$, 0.010] & 1.00\\
+LightGBM, history features & Claude Opus, 8 examples & $+0.001$ & [$-0.017$, 0.019] & 1.00\\
+Logistic regression & Claude Opus, 8 examples & $-0.011$ & [$-0.029$, 0.006] & 1.00\\
+Claude Opus, 8 examples & Claude Opus, zero-shot & $+0.028$ & [0.012, 0.045] & 0.017\\
+Claude Opus, 8 examples & Retrieval only & $+0.051$ & [0.037, 0.066] & 0.006\\\bottomrule
+\end{tabular}\end{table}
+
+\section{Paired tests for Tranche-GBM}\label{app:gbmtests}
+\begin{table}[H]\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{Paired differences in matching MRR (first minus second) for Tranche-GBM, on all 1{,}192 test events (1{,}154 borrowers) and on the 1{,}161 events of the two complete quarters (1{,}124 borrowers). Interval: 95\% borrower-clustered bootstrap. $p$: Holm-adjusted within each family (13 tests in the main setting, 5 under point-in-time inputs) and population. Under point-in-time inputs the two refit schedules give the same model for the complete quarters.}\label{tab:gbmtests}
+\begin{tabular}{llrcrrcr}\toprule
+ & & \multicolumn{3}{c}{All test events} & \multicolumn{3}{c}{2026Q1--Q2 only}\\\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+First & Second & Diff. & 95\% interval & $p$ & Diff. & 95\% interval & $p$\\\midrule
+\multicolumn{8}{l}{\emph{Main setting}}\\
+Tranche-GBM, yearly & Claude Opus, zero-shot & $+0.105$ & [0.082, 0.127] & 0.003 & $+0.107$ & [0.085, 0.129] & 0.003\\
+Tranche-GBM, yearly & Claude Opus, examples to 2024 & $+0.076$ & [0.056, 0.096] & 0.003 & $+0.082$ & [0.062, 0.103] & 0.003\\
+Tranche-GBM, yearly & Claude Opus, examples to 2025 & $+0.038$ & [0.019, 0.057] & 0.003 & $+0.044$ & [0.025, 0.063] & 0.003\\
+Tranche-GBM, yearly & Claude Opus, rolling examples & $+0.039$ & [0.021, 0.058] & 0.003 & $+0.041$ & [0.022, 0.060] & 0.003\\
+Tranche-GBM, yearly & Claude Opus, rolling + holdings & $+0.012$ & [$-$0.006, 0.029] & 0.60 & $+0.012$ & [$-$0.006, 0.030] & 0.57\\
+Tranche-GBM, quarterly & Claude Opus, zero-shot & $+0.102$ & [0.080, 0.125] & 0.003 & $+0.106$ & [0.083, 0.128] & 0.003\\
+Tranche-GBM, quarterly & Claude Opus, examples to 2024 & $+0.074$ & [0.053, 0.095] & 0.003 & $+0.081$ & [0.061, 0.102] & 0.003\\
+Tranche-GBM, quarterly & Claude Opus, examples to 2025 & $+0.036$ & [0.017, 0.054] & 0.003 & $+0.043$ & [0.024, 0.061] & 0.003\\
+Tranche-GBM, quarterly & Claude Opus, rolling examples & $+0.037$ & [0.018, 0.056] & 0.003 & $+0.040$ & [0.021, 0.058] & 0.003\\
+Tranche-GBM, quarterly & Claude Opus, rolling + holdings & $+0.009$ & [$-$0.008, 0.027] & 0.60 & $+0.011$ & [$-$0.007, 0.028] & 0.57\\
+Tranche-GBM, yearly & History only, yearly & $+0.032$ & [0.019, 0.044] & 0.003 & $+0.032$ & [0.019, 0.044] & 0.003\\
+Tranche-GBM, quarterly & History only, quarterly & $+0.023$ & [0.012, 0.035] & 0.003 & $+0.025$ & [0.014, 0.035] & 0.003\\
+Tranche-GBM, quarterly & Tranche-GBM, yearly & $-0.002$ & [$-$0.008, 0.003] & 0.60 & $-0.001$ & [$-$0.006, 0.004] & 0.72\\\midrule
+\multicolumn{8}{l}{\emph{Strict point-in-time}}\\
+Tranche-GBM, yearly & Claude Opus, rolling examples & $+0.016$ & [$-$0.002, 0.034] & 0.10 & $+0.019$ & [0.001, 0.038] & 0.094\\
+Tranche-GBM, quarterly & Claude Opus, rolling examples & $+0.020$ & [0.002, 0.038] & 0.10 & $+0.019$ & [0.002, 0.038] & 0.094\\
+Tranche-GBM, yearly & History only, yearly & $+0.011$ & [0.001, 0.022] & 0.10 & $+0.014$ & [0.003, 0.025] & 0.045\\
+Tranche-GBM, quarterly & History only, quarterly & $+0.015$ & [0.004, 0.026] & 0.021 & $+0.014$ & [0.003, 0.025] & 0.045\\
+Tranche-GBM, quarterly & Tranche-GBM, yearly & $+0.004$ & [0.001, 0.007] & 0.021 & $+0.000$ & [0.000, 0.000] & 1.00\\\bottomrule
+\end{tabular}\end{table}
+
+\section{Additional model variants}\label{app:variants}
+Table~\ref{tab:variants} gives three variants left out of Table~\ref{tab:match}: a smaller LoRA-tuned language model, and domain pre-training applied to the plain encoder and to the hybrid. Pre-training took 33 minutes on one A10G GPU (peak memory 9.0 GB at batch size 64) and gave no gain that survives correction (Table~\ref{tab:tests}).
+\begin{table}[H]\centering\small
+\caption{Further matching variants on the test split, under the protocol of Table~\ref{tab:match}.}\label{tab:variants}
+\begin{tabular}{lrrrrr}\toprule
+Model & Seeds & Hit@1 & Hit@10 & MRR & nDCG@10\\\midrule
+Qwen3.5-0.8B LoRA & 1 & 0.091 & 0.446 & 0.208 & 0.224\\
+Tranche-0.15B + pre-training & 5 & 0.107 & 0.442 & 0.216 $\pm$ 0.004 & 0.228\\
+ModernBERT-base + pre-training & 3 & 0.106 & 0.470 & 0.224 $\pm$ 0.006 & 0.244\\\bottomrule
+\end{tabular}\end{table}
+
+\section{Point-in-time and rolling-origin tables}\label{app:pit}
+\begin{table}[H]\centering\small
+\caption{Lender matching under strict point-in-time inputs (test split, 1{,}192 events). ``Main'' repeats the mid-quarter setting of Table~\ref{tab:match}. Tranche-0.15B: 3 seeds, refitted on a laptop GPU in 32-bit precision.}\label{tab:pit}
+\begin{tabular}{lrrrrr}\toprule
+ & Main & \multicolumn{4}{c}{Point-in-time}\\\cmidrule(lr){2-2}\cmidrule(lr){3-6}
+Model & MRR & MRR & Hit@10 & MRR cold & MRR warm\\\midrule
+Random & 0.077 & 0.087 & 0.180 & 0.085 & 0.091\\
+Co-lender frequency & 0.175 & 0.173 & 0.367 & 0.165 & 0.185\\
+Co-lending graph walk & 0.176 & 0.173 & 0.348 & 0.153 & 0.203\\
+Popularity, recent quarters & 0.210 & 0.177 & 0.431 & 0.166 & 0.194\\
+Popularity, all time & 0.182 & 0.182 & 0.370 & 0.165 & 0.207\\
+LightGBM, name features & 0.196 & 0.199 & 0.393 & 0.197 & 0.202\\
+Logistic regression & 0.215 & 0.217 & 0.437 & 0.233 & 0.192\\
+Tranche-0.15B & 0.216 & 0.219 & 0.446 & \textbf{0.237} & 0.191\\
+LightGBM, history features & \textbf{0.227} & \textbf{0.224} & \textbf{0.471} & 0.231 & \textbf{0.214}\\\bottomrule
+\end{tabular}\end{table}
+
+\begin{table}[H]\centering\small
+\caption{Matching MRR when the model is fitted on all events before the target year (full splits; mid-quarter inputs). The LightGBM is the reduced version of Table~\ref{tab:refit}.}\label{tab:rolling}
+\begin{tabular}{lrrr}\toprule
+ & Fit to 2023, & Fit to 2024, & Fit to 2025,\\
+Model & score 2024 & score 2025 & score 2026\\\midrule
+Events fitted on & 2{,}142 & 5{,}018 & 7{,}833\\
+Events scored & 2{,}876 & 2{,}815 & 1{,}192\\
+Popularity, recent quarters & 0.227 & 0.214 & 0.210\\
+Logistic regression & 0.219 & 0.238 & 0.261\\
+LightGBM, history features & 0.229 & 0.248 & 0.270\\\bottomrule
+\end{tabular}\end{table}
+
+\section{Loan terms: interval calibration and the PIK flag}\label{app:terms}
+\textbf{Interval calibration.} The three fitted models we adjusted are over-confident: their nominal 80\% intervals cover 72--75\% of test spreads. A split-conformal adjustment fitted on the validation year (one constant per model) brings test coverage to 79--80\%, after which the three models give intervals of about the same width (279--286 bps), so the sharper raw intervals of LightGBM were partly under-coverage.
+
+\begin{table}[H]\centering\small\setlength{\tabcolsep}{4pt}
+\caption{PIK flag on the 1{,}000 sampled test rows (36 PIK loans, 3.6\%). Seed means for the encoders. Top 5\% = the 50 loans with the highest predicted probability.}\label{tab:pik}
+\begin{tabular}{lrrrrr}\toprule
+Model & AUROC & Avg.\ prec. & Prec., top 5\% & Recall, top 5\% & Brier\\\midrule
+LightGBM & 0.60 & 0.09 & 0.14 & 0.19 & 0.034\\
+Tranche-Terms-0.15B & 0.68 & 0.14 & 0.17 & 0.24 & 0.036\\
+Claude Opus 5.5, zero-shot & 0.73 & 0.14 & 0.24 & 0.33 & 0.044\\
+Claude Opus 5.5, 8 examples & 0.79 & 0.21 & 0.24 & 0.33 & 0.038\\
+Claude Opus 5.5, rolling + loans & 0.83 & 0.29 & 0.32 & 0.44 & 0.032\\
+Tranche-Terms-GBM, quarterly refit & 0.86 & 0.26 & 0.30 & 0.42 & 0.031\\
+Base rate & 0.50 & 0.036 & 0.036 & 0.05 & 0.035\\\bottomrule
+\end{tabular}\end{table}
+
+\begin{table}[H]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Paired differences in spread pinball loss for Tranche-Terms-GBM (first minus second; negative favours the first) on the 945 sampled test rows with a spread (707 borrowers). Interval: 95\% borrower-clustered bootstrap. $p$: Holm-adjusted within each family (11 tests in the main setting, 3 under point-in-time inputs). ``+ loans'' as in Table~\ref{tab:terms}.}\label{tab:termstests}
+\begin{tabular}{llrlr}\toprule
+Tranche-Terms-GBM & Compared with & Diff. & 95\% interval & $p$\\\midrule
+Quarterly refit & LightGBM fitted to 2024 & $-9.69$ & [$-11.40$, $-8.01$] & 0.002\\
+Quarterly refit & Claude Opus, zero-shot & $-12.09$ & [$-14.67$, $-9.58$] & 0.002\\
+Quarterly refit & Claude Opus, 8 examples (2022--2024) & $-8.68$ & [$-10.84$, $-6.55$] & 0.002\\
+Quarterly refit & Claude Opus, rolling examples & $-4.78$ & [$-6.90$, $-2.76$] & 0.002\\
+Quarterly refit & Claude Opus, rolling + loans & $-2.35$ & [$-4.33$, $-0.47$] & 0.028\\
+Quarterly refit & Tranche-Terms-GBM, yearly refit & $-0.44$ & [$-0.65$, $-0.24$] & 0.002\\
+Yearly refit & LightGBM fitted to 2024 & $-9.25$ & [$-10.91$, $-7.63$] & 0.002\\
+Yearly refit & Claude Opus, zero-shot & $-11.65$ & [$-14.20$, $-9.19$] & 0.002\\
+Yearly refit & Claude Opus, 8 examples (2022--2024) & $-8.23$ & [$-10.36$, $-6.14$] & 0.002\\
+Yearly refit & Claude Opus, rolling examples & $-4.33$ & [$-6.44$, $-2.32$] & 0.002\\
+Yearly refit & Claude Opus, rolling + loans & $-1.90$ & [$-3.90$, $-0.05$] & 0.044\\\midrule
+\multicolumn{5}{l}{\emph{Point-in-time inputs}}\\
+Quarterly refit & Claude Opus, rolling + loans & $-1.44$ & [$-3.25$, 0.34] & 0.23\\
+Yearly refit & Claude Opus, rolling + loans & $-0.84$ & [$-2.65$, 0.92] & 0.37\\
+Quarterly refit & Tranche-Terms-GBM, yearly refit & $-0.60$ & [$-1.00$, $-0.22$] & 0.008\\\bottomrule
+\end{tabular}\end{table}
+
+\section{Data removal}\label{app:removal}
+A client or lender may require its data to be removed from a trained model. Using the pre-trained variants, we removed one lender group from the pre-training corpus and both fine-tuning sets and rebuilt everything: 37 minutes on one GPU (pre-training 32, matching 2, terms 2), \$0.62. Accuracy after removal was unchanged on matching (MRR 0.216) and slightly lower on spread (32.56 against 31.68). Because pre-training brought no confirmed accuracy gain, the cheaper design is to skip it, which reduces the rebuild to about four minutes.
+\end{document}

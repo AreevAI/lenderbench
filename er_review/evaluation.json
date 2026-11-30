@@ -1,0 +1,57 @@
+{
+ "labelled": {
+  "links_judged_right": 1864,
+  "links_judged_wrong": 291,
+  "links_skipped_alias_only": 1396,
+  "lookalikes_judged_same": 168,
+  "lookalikes_judged_different": 238
+ },
+ "version2": {
+  "companies": 15687,
+  "kept_of_links_judged_right": 1.0,
+  "kept_of_links_judged_wrong": 1.0,
+  "merged_of_lookalikes_judged_same": 0.0,
+  "merged_of_lookalikes_judged_different": 0.0
+ },
+ "version3_rules_only": {
+  "stats": {
+   "alias": 1600,
+   "alias_skipped_brand": 219,
+   "keys_before": 18492,
+   "label": 267,
+   "spacing": 149,
+   "fuzzy": 237,
+   "subset": 667,
+   "keys_after": 15508,
+   "largest_cluster": 9
+  },
+  "companies": 15508,
+  "multi_name_groups": 1405,
+  "kept_of_links_judged_right": 0.7774,
+  "kept_of_links_judged_wrong": 0.299,
+  "merged_of_lookalikes_judged_same": 0.244,
+  "merged_of_lookalikes_judged_different": 0.0168
+ },
+ "version3_with_overrides": {
+  "stats": {
+   "alias": 1600,
+   "alias_skipped_brand": 219,
+   "keys_before": 18492,
+   "label": 267,
+   "spacing": 149,
+   "fuzzy": 237,
+   "subset": 667,
+   "override_separated": 87,
+   "override_merged": 504,
+   "keys_after": 15089,
+   "largest_cluster": 8
+  },
+  "companies": 15089,
+  "multi_name_groups": 1642,
+  "kept_of_links_judged_right": 0.9952,
+  "kept_of_links_judged_wrong": 0.0,
+  "merged_of_lookalikes_judged_same": 1.0,
+  "merged_of_lookalikes_judged_different": 0.0168
+ },
+ "second_round_candidates": 3833
+}

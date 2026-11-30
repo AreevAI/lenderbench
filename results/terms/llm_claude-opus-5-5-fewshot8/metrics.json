@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "time_utc": "2026-11-28T03:39:50Z",
+  "host": "local-machine",
+  "python": "3.11.14",
+  "git_commit": "d19c549b3d33cec47fea613704aa05fcd3979684",
+  "gpu": null,
+  "data_sha": {
+   "matching.parquet": "e2aec3e6fc634e46",
+   "terms.parquet": "0841c4eae67036e4"
+  },
+  "torch": "2.15.0",
+  "transformers": "5.24.1",
+  "args": {
+   "cmd": "collect",
+   "task": "terms",
+   "name": "claude-opus-5-5-fewshot8",
+   "model": "claude-opus-5-5",
+   "effort": "low",
+   "config": null,
+   "limit": 0,
+   "max_tokens": 4000,
+   "fewshot": 0,
+   "concurrency": null,
+   "pricing_note": "batch API at 50% of list (4.0/20.0 USD per M tokens); latency not measured (asynchronous batch)"
+  }
+ },
+ "test_sample": {
+  "spread_bps": {
+   "n": 945,
+   "mae": [
+    82.93068783068783,
+    76.81535714285714,
+    89.53780423280423
+   ],
+   "rmse": 129.87647468748403,
+   "r2": 0.25970450043597904,
+   "coverage_80": 0.7396825396825397,
+   "width_80": 182.40529100529102,
+   "pinball_mean": [
+    29.747283950617284,
+    27.208415343915345,
+    32.473958994708994
+   ],
+   "pinball@0.1": 27.256349206349206,
+   "pinball@0.5": 41.465343915343915,
+   "pinball@0.9": 20.520158730158727
+  },
+  "years_to_maturity": {
+   "n": 686,
+   "mae": [
+    1.2157501751067104,
+    1.1458884333287436,
+    1.2974655261782035
+   ],
+   "rmse": 1.5913917400119437,
+   "r2": 0.06673550770290781,
+   "coverage_80": 0.5335276967930029,
+   "width_80": 2.206705539358601,
+   "pinball_mean": [
+    0.41439398943306677,
+    0.38655359354556335,
+    0.4459018696507643
+   ],
+   "pinball@0.1": 0.34621694673762726,
+   "pinball@0.5": 0.6078750875533552,
+   "pinball@0.9": 0.28908993400821753
+  },
+  "pik": {
+   "n": 1000,
+   "positive_rate": 0.036,
+   "auroc": 0.7862926463808206,
+   "avg_precision": 0.21101358582580265,
+   "f1": 0.21428571428571427,
+   "brier": 0.0376659,
+   "ece": 0.059410000000000004
+  }
+ },
+ "usage": {
+  "pricing_note": "batch API at 50% of list (4.0/20.0 USD per M tokens); latency not measured (asynchronous batch)",
+  "n": 1000,
+  "invalid_replies": 0,
+  "errors": 0,
+  "tokens_in": 787488,
+  "tokens_out": 87505,
+  "wall_seconds": 376.72824692726135,
+  "rows_per_s": 2.654433290193607,
+  "latency_ms": {
+   "median": null,
+   "p95": null
+  },
+  "tokens_cache_read": 0,
+  "tokens_cache_write": 0,
+  "usd_total": 2.450026000000001,
+  "config": "full+fs8",
+  "note": "invalid replies fall back to the train-popularity order (matching) or train quantiles (terms)"
+ }
+}

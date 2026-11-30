@@ -1,0 +1,882 @@
+{
+ "matching": {
+  "Claude Haiku 5.5, 8 examples": {
+   "mrr": 0.1927443498295226,
+   "hit@1": 0.08473154362416108,
+   "hit@10": 0.40604026845637586,
+   "ndcg@10": 0.205013253449937,
+   "n": 1192,
+   "mrr_cold": 0.20106046710020298,
+   "mrr_warm": 0.1813138300750018,
+   "usd_per_1m_batch_interface": 113.75675335570479,
+   "usd_per_1m_synchronous_list_price": 227.51350671140958,
+   "tokens_in_per_decision": 1324.7390939597315,
+   "invalid_replies_of_run": 1
+  },
+  "Claude Sonnet 5.5, 8 examples": {
+   "mrr": 0.2052590684120557,
+   "hit@1": 0.09228187919463088,
+   "hit@10": 0.436241610738255,
+   "ndcg@10": 0.223292731951019,
+   "n": 1192,
+   "mrr_cold": 0.21600940301597235,
+   "mrr_warm": 0.19048271208396317,
+   "usd_per_1m_batch_interface": 985.0293624161075,
+   "usd_per_1m_synchronous_list_price": 1970.058724832215,
+   "tokens_in_per_decision": 1324.7390939597315,
+   "invalid_replies_of_run": 25
+  },
+  "Claude Opus 5.5, 8 examples": {
+   "mrr": 0.2263080907666329,
+   "hit@1": 0.11409395973154363,
+   "hit@10": 0.4513422818791946,
+   "ndcg@10": 0.2419922857387911,
+   "n": 1192,
+   "mrr_cold": 0.23954676751727833,
+   "mrr_warm": 0.20811150320100474,
+   "usd_per_1m_batch_interface": 1946.0318791946297,
+   "usd_per_1m_synchronous_list_price": 3892.0637583892594,
+   "tokens_in_per_decision": 1324.7390939597315,
+   "invalid_replies_of_run": 18
+  },
+  "Retrieval only (same 8 examples, no LLM)": {
+   "mrr": 0.17485196927252944,
+   "hit@1": 0.07130872483221476,
+   "hit@10": 0.40184563758389263,
+   "ndcg@10": 0.1886790932096852,
+   "n": 1192
+  }
+ },
+ "matching_share_with_same_borrower_among_examples": 0.2600671140939597,
+ "matching_tests_holm_all": [
+  {
+   "a": "Tranche-0.15B",
+   "b": "Logistic regression",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.0006927839861628188,
+   "ci_row": [
+    -0.0012935562742626126,
+    0.0027284883830615532
+   ],
+   "ci_cluster": [
+    -0.0013496977417182775,
+    0.002879366940954701
+   ],
+   "p_cluster": 0.5174,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Tranche-0.15B",
+   "b": "ModernBERT-base",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.0011422782303375234,
+   "ci_row": [
+    -0.013240207668177876,
+    0.015095130666074227
+   ],
+   "ci_cluster": [
+    -0.013418674586453034,
+    0.015620909061258128
+   ],
+   "p_cluster": 0.8785999999999999,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Tranche-0.15B",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.01809971429922976,
+   "ci_row": [
+    -0.0013845584633373706,
+    0.03814230417214888
+   ],
+   "ci_cluster": [
+    -0.0017903838495550819,
+    0.03845432702220356
+   ],
+   "p_cluster": 0.07300000000000001,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Tranche-2B",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.02069188210960315,
+   "ci_row": [
+    0.0033474731331130025,
+    0.03844919029707954
+   ],
+   "ci_cluster": [
+    0.0033361453262778554,
+    0.03805114537841834
+   ],
+   "p_cluster": 0.019399999999999997,
+   "p_holm": 0.42679999999999996
+  },
+  {
+   "a": "ModernBERT-large",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.003167926313530201,
+   "ci_row": [
+    -0.014177874188294875,
+    0.019843914609705526
+   ],
+   "ci_cluster": [
+    -0.013797633462661487,
+    0.01990049178216227
+   ],
+   "p_cluster": 0.707,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Tranche-0.15B + pre-training",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.017769404913172457,
+   "ci_row": [
+    -0.001340486499512585,
+    0.03710994907302804
+   ],
+   "ci_cluster": [
+    -0.002108162257751477,
+    0.03634333156001239
+   ],
+   "p_cluster": 0.079,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Tranche-2B",
+   "b": "Tranche-0.15B",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.002592167810373389,
+   "ci_row": [
+    -0.011042132748450261,
+    0.016144350573108132
+   ],
+   "ci_cluster": [
+    -0.011062267259658224,
+    0.016383453929587805
+   ],
+   "p_cluster": 0.6954,
+   "p_holm": 1.0
+  },
+  {
+   "a": "ModernBERT-base",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.016957436068892235,
+   "ci_row": [
+    -0.0011275934713386173,
+    0.03459954411769515
+   ],
+   "ci_cluster": [
+    -4.971782462735316e-05,
+    0.034541256207969856
+   ],
+   "p_cluster": 0.0518,
+   "p_holm": 0.9842
+  },
+  {
+   "a": "Logistic regression",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.017406930313066938,
+   "ci_row": [
+    -0.00253429240949795,
+    0.03795032822322796
+   ],
+   "ci_cluster": [
+    -0.002747166347773603,
+    0.03758669444003947
+   ],
+   "p_cluster": 0.0922,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Recent popularity",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.0122047303728431,
+   "ci_row": [
+    -0.007766204846080568,
+    0.032199003844743744
+   ],
+   "ci_cluster": [
+    -0.008843190141969142,
+    0.033135643005689296
+   ],
+   "p_cluster": 0.26339999999999997,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Tranche-0.15B + pre-training",
+   "b": "Tranche-0.15B",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": -0.000330309386057309,
+   "ci_row": [
+    -0.0034468868062822863,
+    0.00272283695343355
+   ],
+   "ci_cluster": [
+    -0.00331015881902438,
+    0.002653896153672312
+   ],
+   "p_cluster": 0.8422,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Tranche-0.15B",
+   "b": "Recent popularity",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.005894983926386657,
+   "ci_row": [
+    -0.014420518430571792,
+    0.026612536113858908
+   ],
+   "ci_cluster": [
+    -0.014544082976216254,
+    0.025966584420944825
+   ],
+   "p_cluster": 0.5681999999999999,
+   "p_holm": 1.0
+  },
+  {
+   "a": "LightGBM, history features",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.029212789468001748,
+   "ci_row": [
+    0.009388125921619016,
+    0.04950372880245381
+   ],
+   "ci_cluster": [
+    0.009945282945687148,
+    0.04902711624728547
+   ],
+   "p_cluster": 0.0042,
+   "p_holm": 0.1008
+  },
+  {
+   "a": "LightGBM, history features",
+   "b": "Tranche-0.15B",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.011113075168771988,
+   "ci_row": [
+    0.0019814120448898727,
+    0.020387426021836387
+   ],
+   "ci_cluster": [
+    0.0017123724027035758,
+    0.02003585802687578
+   ],
+   "p_cluster": 0.0202,
+   "p_holm": 0.42679999999999996
+  },
+  {
+   "a": "LightGBM, history features",
+   "b": "Recent popularity",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.017008059095158644,
+   "ci_row": [
+    -0.0010407590951535663,
+    0.03503158640822196
+   ],
+   "ci_cluster": [
+    -0.0012369829312547137,
+    0.0348665691893327
+   ],
+   "p_cluster": 0.07020000000000001,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Tranche-2B",
+   "b": "LightGBM, history features",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": -0.0085209073583986,
+   "ci_row": [
+    -0.02230263723598429,
+    0.005328804705079131
+   ],
+   "ci_cluster": [
+    -0.022484392524862225,
+    0.0056759076908375365
+   ],
+   "p_cluster": 0.2394,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Routed: Tranche-0.15B (cold) / recent popularity (warm)",
+   "b": "Tranche-0.15B",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.023873954667791904,
+   "ci_row": [
+    0.010352011263652355,
+    0.03788335785899417
+   ],
+   "ci_cluster": [
+    0.009714131047647416,
+    0.03768933447261838
+   ],
+   "p_cluster": 0.0006000000000000001,
+   "p_holm": 0.017400000000000002
+  },
+  {
+   "a": "Routed: Tranche-0.15B (cold) / recent popularity (warm)",
+   "b": "Recent popularity",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.029768938594178562,
+   "ci_row": [
+    0.015350433139117702,
+    0.04420648201127126
+   ],
+   "ci_cluster": [
+    0.01539056815715517,
+    0.04386413288050984
+   ],
+   "p_cluster": 0.0006000000000000001,
+   "p_holm": 0.017400000000000002
+  },
+  {
+   "a": "Routed: Tranche-0.15B (cold) / recent popularity (warm)",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.04197366896702166,
+   "ci_row": [
+    0.021603122990069973,
+    0.06258914421756587
+   ],
+   "ci_cluster": [
+    0.020889163802956013,
+    0.06190028025528448
+   ],
+   "p_cluster": 0.001,
+   "p_holm": 0.026000000000000002
+  },
+  {
+   "a": "Routed: Tranche-0.15B (cold) / recent popularity (warm)",
+   "b": "Tranche-2B",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.02128178685741851,
+   "ci_row": [
+    0.0041786164727305305,
+    0.038713173670585084
+   ],
+   "ci_cluster": [
+    0.004131651274866964,
+    0.03865931489300627
+   ],
+   "p_cluster": 0.0118,
+   "p_holm": 0.2714
+  },
+  {
+   "a": "Routed: Tranche-0.15B (cold) / recent popularity (warm)",
+   "b": "LightGBM, history features",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.012760879499019915,
+   "ci_row": [
+    -0.0007349725716798473,
+    0.02568704779498956
+   ],
+   "ci_cluster": [
+    -0.0010709110727494511,
+    0.02630649884718496
+   ],
+   "p_cluster": 0.0698,
+   "p_holm": 1.0
+  },
+  {
+   "a": "ModernBERT-base + pre-training",
+   "b": "ModernBERT-base",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.0086245634613445,
+   "ci_row": [
+    0.0007232585456573266,
+    0.0158901578426153
+   ],
+   "ci_cluster": [
+    0.0011091127241818763,
+    0.015988155754428603
+   ],
+   "p_cluster": 0.0246,
+   "p_holm": 0.492
+  },
+  {
+   "a": "ModernBERT-base + pre-training",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.025581999530236738,
+   "ci_row": [
+    0.007938883694904348,
+    0.04347847720780126
+   ],
+   "ci_cluster": [
+    0.008361066339915652,
+    0.043154452529647495
+   ],
+   "p_cluster": 0.0022,
+   "p_holm": 0.055
+  },
+  {
+   "a": "Tranche-0.15B",
+   "b": "Claude Opus 5.5, 8 examples",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": -0.010289377400416222,
+   "ci_row": [
+    -0.02743000493151837,
+    0.006247338818480181
+   ],
+   "ci_cluster": [
+    -0.027394162981797216,
+    0.006858061226854814
+   ],
+   "p_cluster": 0.2386,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Tranche-2B",
+   "b": "Claude Opus 5.5, 8 examples",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": -0.007697209590042831,
+   "ci_row": [
+    -0.025471533096700017,
+    0.009620469587124671
+   ],
+   "ci_cluster": [
+    -0.026101402712662987,
+    0.009534770996415044
+   ],
+   "p_cluster": 0.38699999999999996,
+   "p_holm": 1.0
+  },
+  {
+   "a": "LightGBM, history features",
+   "b": "Claude Opus 5.5, 8 examples",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.0008236977683557666,
+   "ci_row": [
+    -0.016381601904679282,
+    0.017862817462668972
+   ],
+   "ci_cluster": [
+    -0.01671483643064669,
+    0.01851432270654341
+   ],
+   "p_cluster": 0.9418,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Routed",
+   "b": "Claude Opus 5.5, 8 examples",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.01358457726737568,
+   "ci_row": [
+    -0.005962758932978047,
+    0.03310511344027757
+   ],
+   "ci_cluster": [
+    -0.006347989289384495,
+    0.03320098977476398
+   ],
+   "p_cluster": 0.1686,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Logistic regression",
+   "b": "Claude Opus 5.5, 8 examples",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": -0.010982161386579042,
+   "ci_row": [
+    -0.02785561361842404,
+    0.0065830987002341345
+   ],
+   "ci_cluster": [
+    -0.02861583065809262,
+    0.006219499934852464
+   ],
+   "p_cluster": 0.2126,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Claude Opus 5.5, zero-shot",
+   "b": "Claude Opus 5.5, 8 examples",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": -0.028389091699645982,
+   "ci_row": [
+    -0.04440523762783219,
+    -0.012106941896803308
+   ],
+   "ci_cluster": [
+    -0.044647825636688676,
+    -0.012035781854749725
+   ],
+   "p_cluster": 0.0006000000000000001,
+   "p_holm": 0.017400000000000002
+  },
+  {
+   "a": "Retrieval only",
+   "b": "Claude Opus 5.5, 8 examples",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": -0.05145612149410345,
+   "ci_row": [
+    -0.06602066600409318,
+    -0.03699364050055069
+   ],
+   "ci_cluster": [
+    -0.06645483731151852,
+    -0.03748354667761565
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.006
+  }
+ ],
+ "terms": {
+  "Claude Haiku 5.5, 8 examples": {
+   "n_spread": 945,
+   "spread_mae": 97.05978835978836,
+   "spread_pinball": 35.12044091710758,
+   "coverage_80": 0.6666666666666666,
+   "interval_width": 186.45185185185184,
+   "pik": {
+    "n": 1000,
+    "positives": 36,
+    "base_rate": 0.036,
+    "auroc": 0.6206489165514061,
+    "avg_precision": 0.08481017708573535,
+    "brier": 0.035550899999999996,
+    "ece": 0.02506999999999999,
+    "precision_top5pct": 0.14,
+    "recall_top5pct": 0.19444444444444445,
+    "precision_top10pct": 0.11,
+    "recall_top10pct": 0.3055555555555556
+   }
+  },
+  "Claude Sonnet 5.5, 8 examples": {
+   "n_spread": 945,
+   "spread_mae": 88.33068783068784,
+   "spread_pinball": 31.30731922398589,
+   "coverage_80": 0.7470899470899471,
+   "interval_width": 199.04761904761904,
+   "pik": {
+    "n": 1000,
+    "positives": 36,
+    "base_rate": 0.036,
+    "auroc": 0.6751239050253572,
+    "avg_precision": 0.1557602133269541,
+    "brier": 0.0341607,
+    "ece": 0.022609999999999995,
+    "precision_top5pct": 0.22,
+    "recall_top5pct": 0.3055555555555556,
+    "precision_top10pct": 0.11,
+    "recall_top10pct": 0.3055555555555556
+   }
+  },
+  "Claude Opus 5.5, 8 examples": {
+   "n_spread": 945,
+   "spread_mae": 82.93068783068783,
+   "spread_pinball": 29.747283950617284,
+   "coverage_80": 0.7396825396825397,
+   "interval_width": 182.40529100529102,
+   "pik": {
+    "n": 1000,
+    "positives": 36,
+    "base_rate": 0.036,
+    "auroc": 0.7862926463808206,
+    "avg_precision": 0.21101358582580265,
+    "brier": 0.0376659,
+    "ece": 0.059410000000000004,
+    "precision_top5pct": 0.24,
+    "recall_top5pct": 0.3333333333333333,
+    "precision_top10pct": 0.18,
+    "recall_top10pct": 0.5
+   }
+  },
+  "Retrieval only (same 8 examples, no LLM)": {
+   "n_spread": 945,
+   "spread_mae": 126.72883597883597,
+   "spread_pinball": 44.201451499118164,
+   "coverage_80": 0.6074074074074074,
+   "interval_width": 256.3083597883598,
+   "pik": {
+    "n": 1000,
+    "positives": 36,
+    "base_rate": 0.036,
+    "auroc": 0.5377622176118027,
+    "avg_precision": 0.04254519804278724,
+    "brier": 0.04075,
+    "ece": 0.05075,
+    "precision_top5pct": 0.08,
+    "recall_top5pct": 0.1111111111111111,
+    "precision_top10pct": 0.05,
+    "recall_top10pct": 0.1388888888888889
+   }
+  }
+ },
+ "terms_share_with_same_borrower_among_examples": 0.251,
+ "terms_opus_examples_pinball_by_same_borrower": {
+  "same_borrower_in_examples": 28.541036414565827,
+  "no_same_borrower": 30.153347477604903,
+  "n_same": 238,
+  "n_other": 707
+ },
+ "terms_pinball_by_same_borrower": {
+  "LightGBM": {
+   "same_borrower_in_examples": 32.765981824410034,
+   "no_same_borrower": 30.089892255308957
+  },
+  "Tranche-Terms-0.15B": {
+   "same_borrower_in_examples": 32.01637083992126,
+   "no_same_borrower": 31.56027712656345
+  },
+  "ModernBERT-large": {
+   "same_borrower_in_examples": 31.45041127494292,
+   "no_same_borrower": 30.9459956529885
+  },
+  "Claude Opus 5.5, zero-shot": {
+   "same_borrower_in_examples": 32.530112044817926,
+   "no_same_borrower": 33.37470532767562
+  }
+ },
+ "terms_spread_pinball_tests_holm_all": [
+  {
+   "a": "LightGBM",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 945,
+   "clusters": 707,
+   "diff": -2.398122576317791,
+   "ci_row": [
+    -4.79270318227767,
+    -0.026811810185072196
+   ],
+   "ci_cluster": [
+    -4.9212520528868655,
+    0.11222859028830427
+   ],
+   "p_cluster": 0.0598,
+   "p_holm": 0.3588
+  },
+  {
+   "a": "ModernBERT-large",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 945,
+   "clusters": 707,
+   "diff": -2.0889592838455555,
+   "ci_row": [
+    -4.60873368924257,
+    0.3393431548444333
+   ],
+   "ci_cluster": [
+    -4.8094960741838975,
+    0.5588742876195131
+   ],
+   "p_cluster": 0.12380000000000001,
+   "p_holm": 0.5650000000000001
+  },
+  {
+   "a": "Tranche-Terms-0.15B",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 945,
+   "clusters": 707,
+   "diff": -1.4868477724356768,
+   "ci_row": [
+    -3.9377433805112494,
+    0.9740867869328322
+   ],
+   "ci_cluster": [
+    -4.128126045624772,
+    1.1066103891382584
+   ],
+   "p_cluster": 0.2622,
+   "p_holm": 0.747
+  },
+  {
+   "a": "Tranche-Terms-0.15B",
+   "b": "LightGBM",
+   "rows": "full test",
+   "n": 2237,
+   "clusters": 1271,
+   "diff": 1.047662025825867,
+   "ci_row": [
+    0.2311392664921582,
+    1.8511540376274171
+   ],
+   "ci_cluster": [
+    0.03825862452854901,
+    2.057325701595233
+   ],
+   "p_cluster": 0.0422,
+   "p_holm": 0.2954
+  },
+  {
+   "a": "LightGBM",
+   "b": "Previous-quarter market level",
+   "rows": "full test",
+   "n": 2237,
+   "clusters": 1271,
+   "diff": -4.460007395851039,
+   "ci_row": [
+    -5.521779066294117,
+    -3.342732539845678
+   ],
+   "ci_cluster": [
+    -5.725985811979431,
+    -3.216685899787406
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.002
+  },
+  {
+   "a": "LightGBM",
+   "b": "Claude Opus 5.5, 8 examples",
+   "rows": "common",
+   "n": 945,
+   "clusters": 707,
+   "diff": 1.0165864183912035,
+   "ci_row": [
+    -1.0643433964555038,
+    3.0998952751545263
+   ],
+   "ci_cluster": [
+    -1.2870681926365304,
+    3.244997752728817
+   ],
+   "p_cluster": 0.3726,
+   "p_holm": 0.747
+  },
+  {
+   "a": "Tranche-Terms-0.15B",
+   "b": "Claude Opus 5.5, 8 examples",
+   "rows": "common",
+   "n": 945,
+   "clusters": 707,
+   "diff": 1.9278612222733178,
+   "ci_row": [
+    -0.3033331722593677,
+    4.066355404512381
+   ],
+   "ci_cluster": [
+    -0.4399679337329959,
+    4.246543876792786
+   ],
+   "p_cluster": 0.113,
+   "p_holm": 0.5650000000000001
+  },
+  {
+   "a": "ModernBERT-large",
+   "b": "Claude Opus 5.5, 8 examples",
+   "rows": "common",
+   "n": 945,
+   "clusters": 707,
+   "diff": 1.3257497108634388,
+   "ci_row": [
+    -0.8194012323432222,
+    3.492200510992711
+   ],
+   "ci_cluster": [
+    -1.056313902619952,
+    3.6814483933265034
+   ],
+   "p_cluster": 0.249,
+   "p_holm": 0.747
+  },
+  {
+   "a": "Claude Opus 5.5, zero-shot",
+   "b": "Claude Opus 5.5, 8 examples",
+   "rows": "common",
+   "n": 945,
+   "clusters": 707,
+   "diff": 3.414708994708995,
+   "ci_row": [
+    1.961574074074074,
+    4.865804232804232
+   ],
+   "ci_cluster": [
+    1.9570674377513577,
+    5.015257739082365
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.002
+  },
+  {
+   "a": "Retrieval only",
+   "b": "Claude Opus 5.5, 8 examples",
+   "rows": "common",
+   "n": 945,
+   "clusters": 707,
+   "diff": 14.45416754850088,
+   "ci_row": [
+    12.372308421516756,
+    16.46179087301587
+   ],
+   "ci_cluster": [
+    12.179885702486544,
+    16.699909617796145
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.002
+  }
+ ]
+}

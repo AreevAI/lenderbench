@@ -1,0 +1,120 @@
+{
+ "mrr": {
+  "Logistic regression, refit": 0.26133350614076556,
+  "LightGBM history, refit": 0.2704498562191447,
+  "Tranche-0.15B, refit": 0.2561460947047503,
+  "Claude Opus 5.5, zero-shot": 0.19791899906698693,
+  "Claude Opus 5.5, 8 examples (to 2024)": 0.2263080907666329,
+  "Claude Opus 5.5, 8 examples (to 2025)": 0.26403989398425665
+ },
+ "tests": [
+  {
+   "a": "Logistic regression, refit",
+   "b": "Claude Opus 5.5, zero-shot",
+   "n": 1192,
+   "diff": 0.0634145070737787,
+   "ci_cluster": [
+    0.041990771406492225,
+    0.08520618844646079
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0018000000000000002
+  },
+  {
+   "a": "Logistic regression, refit",
+   "b": "Claude Opus 5.5, 8 examples (to 2024)",
+   "n": 1192,
+   "diff": 0.03502541537413272,
+   "ci_cluster": [
+    0.015331307952273384,
+    0.05427673517085013
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0018000000000000002
+  },
+  {
+   "a": "Logistic regression, refit",
+   "b": "Claude Opus 5.5, 8 examples (to 2025)",
+   "n": 1192,
+   "diff": -0.0027063878434910303,
+   "ci_cluster": [
+    -0.021584249603171807,
+    0.015537372744074733
+   ],
+   "p_cluster": 0.7425999999999999,
+   "p_holm": 1.0
+  },
+  {
+   "a": "LightGBM history, refit",
+   "b": "Claude Opus 5.5, zero-shot",
+   "n": 1192,
+   "diff": 0.07253085715215773,
+   "ci_cluster": [
+    0.050515447933830844,
+    0.09438758436213981
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0018000000000000002
+  },
+  {
+   "a": "LightGBM history, refit",
+   "b": "Claude Opus 5.5, 8 examples (to 2024)",
+   "n": 1192,
+   "diff": 0.04414176545251176,
+   "ci_cluster": [
+    0.02453157607340003,
+    0.06418150254635267
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0018000000000000002
+  },
+  {
+   "a": "LightGBM history, refit",
+   "b": "Claude Opus 5.5, 8 examples (to 2025)",
+   "n": 1192,
+   "diff": 0.006409962234888013,
+   "ci_cluster": [
+    -0.012627058035405491,
+    0.024870853768352588
+   ],
+   "p_cluster": 0.48019999999999996,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Tranche-0.15B, refit",
+   "b": "Claude Opus 5.5, zero-shot",
+   "n": 1192,
+   "diff": 0.05822709563776338,
+   "ci_cluster": [
+    0.036911597832293086,
+    0.07994009252187204
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0018000000000000002
+  },
+  {
+   "a": "Tranche-0.15B, refit",
+   "b": "Claude Opus 5.5, 8 examples (to 2024)",
+   "n": 1192,
+   "diff": 0.029838003938117395,
+   "ci_cluster": [
+    0.010716561234893597,
+    0.04943931749093519
+   ],
+   "p_cluster": 0.0014,
+   "p_holm": 0.0056
+  },
+  {
+   "a": "Tranche-0.15B, refit",
+   "b": "Claude Opus 5.5, 8 examples (to 2025)",
+   "n": 1192,
+   "diff": -0.007893799279506352,
+   "ci_cluster": [
+    -0.025744291071640203,
+    0.009303554949749195
+   ],
+   "p_cluster": 0.3606,
+   "p_holm": 1.0
+  }
+ ]
+}

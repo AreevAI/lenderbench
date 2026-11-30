@@ -1,0 +1,539 @@
+{
+ "year": 2026,
+ "importance": {
+  "Full features, yearly refit": {
+   "lr": 713552.0,
+   "hlr": 92179.0,
+   "p_size": 76565.0,
+   "nm_prev": 58393.0,
+   "hlrw": 48090.0,
+   "p_new": 46352.0,
+   "knn": 39176.0,
+   "p_wide": 38704.0,
+   "d_spread_gap": 33664.0,
+   "ov_mean": 29315.0,
+   "ov_max": 28308.0,
+   "p_medspread": 26889.0,
+   "hlr4": 25688.0,
+   "p_grow4": 25609.0,
+   "p_grow1": 25098.0,
+   "seg_r4": 23602.0,
+   "b_spread": 16920.0,
+   "p_medprin": 16317.0,
+   "p_newshare": 16217.0,
+   "warm_r4": 15931.0,
+   "p_logprin": 15746.0,
+   "ind_cos": 14799.0,
+   "nm_max": 14779.0,
+   "nm_top3": 14288.0,
+   "r1": 13703.0,
+   "b_logprin": 12996.0,
+   "ov_cand": 12714.0,
+   "co4": 12689.0,
+   "knn_any": 12083.0,
+   "rall": 11617.0,
+   "p_firstlien": 10781.0,
+   "coldshare": 10725.0,
+   "p_funds": 10196.0,
+   "b_ytm": 9498.0,
+   "d_size_gap": 9169.0,
+   "cold_r4": 6504.0,
+   "co": 5468.0,
+   "n_inc": 5459.0,
+   "tenure": 5118.0,
+   "p_newfunds": 4851.0,
+   "r4": 4805.0,
+   "b_age": 4594.0,
+   "decay": 4124.0,
+   "b_firstlien": 3944.0,
+   "b_nlend_ever": 2542.0,
+   "b_events": 1220.0,
+   "b_prev_new": 1013.0,
+   "cold": 288.0,
+   "since": 10.0,
+   "b_other": 0.0,
+   "ever": 0.0
+  },
+  "Full features, quarterly refit": {
+   "lr": 2279060.0,
+   "hlr": 299276.0,
+   "p_size": 211858.0,
+   "nm_prev": 175163.0,
+   "hlrw": 169410.0,
+   "p_new": 169306.0,
+   "p_wide": 116935.0,
+   "knn": 106588.0,
+   "d_spread_gap": 105006.0,
+   "ov_mean": 102546.0,
+   "ov_max": 97565.0,
+   "p_grow4": 94386.0,
+   "seg_r4": 82576.0,
+   "hlr4": 78556.0,
+   "p_medspread": 73148.0,
+   "p_grow1": 67700.0,
+   "p_newshare": 51890.0,
+   "p_medprin": 48560.0,
+   "warm_r4": 48292.0,
+   "p_logprin": 48070.0,
+   "b_spread": 47630.0,
+   "r1": 47561.0,
+   "ind_cos": 42855.0,
+   "nm_max": 42708.0,
+   "nm_top3": 42457.0,
+   "knn_any": 41894.0,
+   "ov_cand": 39825.0,
+   "rall": 38937.0,
+   "b_logprin": 37648.0,
+   "co4": 36379.0,
+   "coldshare": 34808.0,
+   "p_funds": 33422.0,
+   "d_size_gap": 28441.0,
+   "p_firstlien": 28359.0,
+   "b_ytm": 26697.0,
+   "n_inc": 19597.0,
+   "b_age": 19478.0,
+   "cold_r4": 18451.0,
+   "decay": 14566.0,
+   "co": 14301.0,
+   "r4": 14298.0,
+   "b_firstlien": 13139.0,
+   "tenure": 12273.0,
+   "p_newfunds": 11526.0,
+   "b_nlend_ever": 7943.0,
+   "b_events": 3766.0,
+   "b_prev_new": 2458.0,
+   "cold": 641.0,
+   "since": 249.0,
+   "b_other": 27.0,
+   "ever": 0.0
+  }
+ },
+ "n": 1192,
+ "mrr": {
+  "History features only, yearly refit": {
+   "mrr": 0.2709487918121821,
+   "hit@1": 0.14848993288590603,
+   "hit@10": 0.5478187919463087,
+   "cold": 0.29785690658704767,
+   "warm": 0.23396353445230725
+  },
+  "History features only, quarterly refit": {
+   "mrr": 0.27693011466011946,
+   "hit@1": 0.15100671140939598,
+   "hit@10": 0.5587248322147651,
+   "cold": 0.3066506673177697,
+   "warm": 0.2360791558278911
+  },
+  "Full features, yearly refit": {
+   "mrr": 0.30252268974041147,
+   "hit@1": 0.1837248322147651,
+   "hit@10": 0.5671140939597316,
+   "cold": 0.3351663886699424,
+   "warm": 0.2576538605344826
+  },
+  "Full features, quarterly refit": {
+   "mrr": 0.30016856172279277,
+   "hit@1": 0.17701342281879195,
+   "hit@10": 0.5746644295302014,
+   "cold": 0.3356375863759899,
+   "warm": 0.25141631668154585
+  },
+  "Claude Opus 5.5, zero-shot": {
+   "mrr": 0.19791899906698693,
+   "hit@1": 0.087248322147651,
+   "hit@10": 0.4110738255033557,
+   "cold": 0.20926841171917093,
+   "warm": 0.18231920876816823
+  },
+  "Claude Opus 5.5, 8 examples to 2024": {
+   "mrr": 0.2263080907666329,
+   "hit@1": 0.11409395973154363,
+   "hit@10": 0.4513422818791946,
+   "cold": 0.23954676751727833,
+   "warm": 0.20811150320100474
+  },
+  "Claude Opus 5.5, 8 examples to 2025": {
+   "mrr": 0.26403989398425665,
+   "hit@1": 0.1610738255033557,
+   "hit@10": 0.4697986577181208,
+   "cold": 0.3046969011724929,
+   "warm": 0.20815675661397173
+  },
+  "Claude Opus 5.5, 8 examples, rolling": {
+   "mrr": 0.2631975337531334,
+   "hit@1": 0.1552013422818792,
+   "hit@10": 0.47231543624161076,
+   "cold": 0.30476944528853106,
+   "warm": 0.2060568585351566
+  },
+  "Claude Opus 5.5, rolling examples + holdings": {
+   "mrr": 0.2907352246216211,
+   "hit@1": 0.16526845637583892,
+   "hit@10": 0.572986577181208,
+   "cold": 0.3206227047309386,
+   "warm": 0.2496548236745513
+  }
+ },
+ "tests": [
+  {
+   "a": "Full features, yearly refit",
+   "b": "Claude Opus 5.5, zero-shot",
+   "diff": 0.10460369067342458,
+   "ci_cluster": [
+    0.08220801856897103,
+    0.12661750628846086
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0026000000000000003
+  },
+  {
+   "a": "Full features, yearly refit",
+   "b": "Claude Opus 5.5, 8 examples to 2024",
+   "diff": 0.07621459897377861,
+   "ci_cluster": [
+    0.055595520363887416,
+    0.09627522046730586
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0026000000000000003
+  },
+  {
+   "a": "Full features, yearly refit",
+   "b": "Claude Opus 5.5, 8 examples to 2025",
+   "diff": 0.03848279575615486,
+   "ci_cluster": [
+    0.019389344858778246,
+    0.05727440183611969
+   ],
+   "p_cluster": 0.0006000000000000001,
+   "p_holm": 0.003
+  },
+  {
+   "a": "Full features, yearly refit",
+   "b": "Claude Opus 5.5, 8 examples, rolling",
+   "diff": 0.039325155987278086,
+   "ci_cluster": [
+    0.020881832298026766,
+    0.05785980617092263
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0026000000000000003
+  },
+  {
+   "a": "Full features, yearly refit",
+   "b": "Claude Opus 5.5, rolling examples + holdings",
+   "diff": 0.011787465118790362,
+   "ci_cluster": [
+    -0.006492345890026779,
+    0.029132337960668712
+   ],
+   "p_cluster": 0.2006,
+   "p_holm": 0.6018
+  },
+  {
+   "a": "Full features, quarterly refit",
+   "b": "Claude Opus 5.5, zero-shot",
+   "diff": 0.10224956265580588,
+   "ci_cluster": [
+    0.08044575917337483,
+    0.1254624152321493
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0026000000000000003
+  },
+  {
+   "a": "Full features, quarterly refit",
+   "b": "Claude Opus 5.5, 8 examples to 2024",
+   "diff": 0.0738604709561599,
+   "ci_cluster": [
+    0.053011758658460556,
+    0.09514863501578985
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0026000000000000003
+  },
+  {
+   "a": "Full features, quarterly refit",
+   "b": "Claude Opus 5.5, 8 examples to 2025",
+   "diff": 0.03612866773853615,
+   "ci_cluster": [
+    0.017239809536457193,
+    0.05445456086540254
+   ],
+   "p_cluster": 0.0006000000000000001,
+   "p_holm": 0.003
+  },
+  {
+   "a": "Full features, quarterly refit",
+   "b": "Claude Opus 5.5, 8 examples, rolling",
+   "diff": 0.03697102796965937,
+   "ci_cluster": [
+    0.01808646892041805,
+    0.055553035911373845
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0026000000000000003
+  },
+  {
+   "a": "Full features, quarterly refit",
+   "b": "Claude Opus 5.5, rolling examples + holdings",
+   "diff": 0.009433337101171651,
+   "ci_cluster": [
+    -0.008471318889714974,
+    0.026766564706144746
+   ],
+   "p_cluster": 0.2946,
+   "p_holm": 0.6018
+  },
+  {
+   "a": "Full features, yearly refit",
+   "b": "History features only, yearly refit",
+   "diff": 0.03157389792822935,
+   "ci_cluster": [
+    0.01919724942992272,
+    0.04391247065120358
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0026000000000000003
+  },
+  {
+   "a": "Full features, quarterly refit",
+   "b": "History features only, quarterly refit",
+   "diff": 0.023238447062673293,
+   "ci_cluster": [
+    0.012302624590422721,
+    0.03452771227240085
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.0026000000000000003
+  },
+  {
+   "a": "Full features, quarterly refit",
+   "b": "Full features, yearly refit",
+   "diff": -0.0023541280176187103,
+   "ci_cluster": [
+    -0.0077441288690668,
+    0.003049604571077473
+   ],
+   "p_cluster": 0.4034,
+   "p_holm": 0.6018
+  }
+ ],
+ "complete_quarters": {
+  "left_out": "2026Q3",
+  "events_left_out": 31,
+  "n": 1161,
+  "borrowers": 1124,
+  "share_cold": 0.5813953488372093,
+  "mrr": {
+   "History features only, yearly refit": {
+    "mrr": 0.26376456174196916,
+    "hit@1": 0.14125753660637383,
+    "hit@10": 0.5383290267011197,
+    "cold": 0.2891179242642907,
+    "warm": 0.2285515582387447
+   },
+   "History features only, quarterly refit": {
+    "mrr": 0.2702005122136576,
+    "hit@1": 0.14470284237726097,
+    "hit@10": 0.549526270456503,
+    "cold": 0.2972887118660636,
+    "warm": 0.23257801269642694
+   },
+   "Full features, yearly refit": {
+    "mrr": 0.29564474944623464,
+    "hit@1": 0.17829457364341086,
+    "hit@10": 0.5564168819982773,
+    "cold": 0.32698490101075595,
+    "warm": 0.25211676116217735
+   },
+   "Full features, quarterly refit": {
+    "mrr": 0.29470649989282865,
+    "hit@1": 0.1731266149870801,
+    "hit@10": 0.5641688199827735,
+    "cold": 0.3276831296952521,
+    "warm": 0.24890562516724046
+   },
+   "Claude Opus 5.5, zero-shot": {
+    "mrr": 0.1882516275008967,
+    "hit@1": 0.07924203273040482,
+    "hit@10": 0.4005167958656331,
+    "cold": 0.20082278110577945,
+    "warm": 0.17079169193855956
+   },
+   "Claude Opus 5.5, 8 examples to 2024": {
+    "mrr": 0.21364041078475376,
+    "hit@1": 0.10163652024117141,
+    "hit@10": 0.4392764857881137,
+    "cold": 0.22879819961249953,
+    "warm": 0.1925879263017736
+   },
+   "Claude Opus 5.5, 8 examples to 2025": {
+    "mrr": 0.2520834513028141,
+    "hit@1": 0.1507321274763135,
+    "hit@10": 0.45564168819982775,
+    "cold": 0.29364078292694334,
+    "warm": 0.19436493515819034
+   },
+   "Claude Opus 5.5, 8 examples, rolling": {
+    "mrr": 0.2545997015708685,
+    "hit@1": 0.14900947459086994,
+    "hit@10": 0.4599483204134367,
+    "cold": 0.29711132361416687,
+    "warm": 0.1955557820662875
+   },
+   "Claude Opus 5.5, rolling examples + holdings": {
+    "mrr": 0.284059869906196,
+    "hit@1": 0.16020671834625322,
+    "hit@10": 0.5633074935400517,
+    "cold": 0.3143817726924118,
+    "warm": 0.241946116036452
+   }
+  },
+  "tests": [
+   {
+    "a": "Full features, yearly refit",
+    "b": "Claude Opus 5.5, zero-shot",
+    "diff": 0.107393121945338,
+    "ci_cluster": [
+     0.08532490795214565,
+     0.12895475896893602
+    ],
+    "p_cluster": 0.0002,
+    "p_holm": 0.0026000000000000003
+   },
+   {
+    "a": "Full features, yearly refit",
+    "b": "Claude Opus 5.5, 8 examples to 2024",
+    "diff": 0.0820043386614809,
+    "ci_cluster": [
+     0.06155640371936932,
+     0.10300233975788309
+    ],
+    "p_cluster": 0.0002,
+    "p_holm": 0.0026000000000000003
+   },
+   {
+    "a": "Full features, yearly refit",
+    "b": "Claude Opus 5.5, 8 examples to 2025",
+    "diff": 0.043561298143420496,
+    "ci_cluster": [
+     0.025003463951468196,
+     0.06279639252027924
+    ],
+    "p_cluster": 0.0002,
+    "p_holm": 0.0026000000000000003
+   },
+   {
+    "a": "Full features, yearly refit",
+    "b": "Claude Opus 5.5, 8 examples, rolling",
+    "diff": 0.04104504787536617,
+    "ci_cluster": [
+     0.022070666344294713,
+     0.060339499647407174
+    ],
+    "p_cluster": 0.0002,
+    "p_holm": 0.0026000000000000003
+   },
+   {
+    "a": "Full features, yearly refit",
+    "b": "Claude Opus 5.5, rolling examples + holdings",
+    "diff": 0.01158487954003862,
+    "ci_cluster": [
+     -0.005772386425570445,
+     0.02952016458945789
+    ],
+    "p_cluster": 0.1894,
+    "p_holm": 0.5682
+   },
+   {
+    "a": "Full features, quarterly refit",
+    "b": "Claude Opus 5.5, zero-shot",
+    "diff": 0.10645487239193194,
+    "ci_cluster": [
+     0.08334188790689398,
+     0.12802764727402702
+    ],
+    "p_cluster": 0.0002,
+    "p_holm": 0.0026000000000000003
+   },
+   {
+    "a": "Full features, quarterly refit",
+    "b": "Claude Opus 5.5, 8 examples to 2024",
+    "diff": 0.08106608910807483,
+    "ci_cluster": [
+     0.060916620941139955,
+     0.1016704077425509
+    ],
+    "p_cluster": 0.0002,
+    "p_holm": 0.0026000000000000003
+   },
+   {
+    "a": "Full features, quarterly refit",
+    "b": "Claude Opus 5.5, 8 examples to 2025",
+    "diff": 0.042623048590014444,
+    "ci_cluster": [
+     0.023911032120309622,
+     0.060905316310989936
+    ],
+    "p_cluster": 0.0002,
+    "p_holm": 0.0026000000000000003
+   },
+   {
+    "a": "Full features, quarterly refit",
+    "b": "Claude Opus 5.5, 8 examples, rolling",
+    "diff": 0.04010679832196012,
+    "ci_cluster": [
+     0.021199134067830062,
+     0.058399360124672124
+    ],
+    "p_cluster": 0.0002,
+    "p_holm": 0.0026000000000000003
+   },
+   {
+    "a": "Full features, quarterly refit",
+    "b": "Claude Opus 5.5, rolling examples + holdings",
+    "diff": 0.010646629986632567,
+    "ci_cluster": [
+     -0.0067116242000102065,
+     0.02827912128024254
+    ],
+    "p_cluster": 0.241,
+    "p_holm": 0.5682
+   },
+   {
+    "a": "Full features, yearly refit",
+    "b": "History features only, yearly refit",
+    "diff": 0.03188018770426553,
+    "ci_cluster": [
+     0.019371263430370128,
+     0.04432248730678522
+    ],
+    "p_cluster": 0.0002,
+    "p_holm": 0.0026000000000000003
+   },
+   {
+    "a": "Full features, quarterly refit",
+    "b": "History features only, quarterly refit",
+    "diff": 0.024505987679171056,
+    "ci_cluster": [
+     0.0136216060363377,
+     0.03535982894273918
+    ],
+    "p_cluster": 0.0002,
+    "p_holm": 0.0026000000000000003
+   },
+   {
+    "a": "Full features, quarterly refit",
+    "b": "Full features, yearly refit",
+    "diff": -0.0009382495534060524,
+    "ci_cluster": [
+     -0.006303556468633682,
+     0.004315474185504444
+    ],
+    "p_cluster": 0.7202,
+    "p_holm": 0.7202
+   }
+  ]
+ }
+}

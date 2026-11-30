@@ -1,0 +1,1065 @@
+{
+ "matching_mrr": {
+  "Recent popularity": {
+   "full_test": 0.21012372943983004,
+   "common_rows": 0.21012372943983004,
+   "cold": 0.18379611080309582,
+   "warm": 0.24631109370147658
+  },
+  "Logistic regression": {
+   "full_test": 0.21532592938005388,
+   "common_rows": 0.21532592938005388,
+   "cold": 0.2337139297545388,
+   "warm": 0.1900515862358415
+  },
+  "LightGBM (name)": {
+   "full_test": 0.1960781531880651,
+   "common_rows": 0.1960781531880651,
+   "cold": 0.19475411861920308,
+   "warm": 0.197898041340485
+  },
+  "LightGBM, history features": {
+   "full_test": 0.22713178853498864,
+   "common_rows": 0.22713178853498864,
+   "cold": 0.24064583518348845,
+   "warm": 0.2085567044962141,
+   "hit@1_common": 0.10822147651006711,
+   "hit@10_common": 0.4983221476510067,
+   "ndcg@10_common": 0.2531368368534464
+  },
+  "Co-lending graph walk": {
+   "full_test": 0.1762914036241285,
+   "common_rows": 0.1762914036241285,
+   "cold": 0.15411669885773222,
+   "warm": 0.20677057949825878,
+   "hit@1_common": 0.08305369127516779,
+   "hit@10_common": 0.35822147651006714,
+   "ndcg@10_common": 0.17879278857261577
+  },
+  "ModernBERT-base": {
+   "full_test": 0.21487643513587917,
+   "common_rows": 0.21487643513587917,
+   "cold": 0.22856750221142383,
+   "warm": 0.19605803616750103
+  },
+  "Tranche-0.15B": {
+   "full_test": 0.2160187133662167,
+   "common_rows": 0.2160187133662167,
+   "cold": 0.23522303080927098,
+   "warm": 0.1896223407851261
+  },
+  "Tranche-0.15B + pre-training": {
+   "full_test": 0.2156884039801594,
+   "common_rows": 0.2156884039801594,
+   "cold": 0.23786789101074915,
+   "warm": 0.1852026548743686
+  },
+  "ModernBERT-large": {
+   "full_test": 0.20108692538051712,
+   "common_rows": 0.20108692538051712,
+   "cold": 0.20885323208797688,
+   "warm": 0.19041212134038316
+  },
+  "Tranche-2B": {
+   "full_test": 0.21861088117659006,
+   "common_rows": 0.21861088117659006,
+   "cold": 0.23123428509844537,
+   "warm": 0.20125998733977699
+  },
+  "ModernBERT-base + pre-training": {
+   "full_test": 0.22350099859722364,
+   "common_rows": 0.22350099859722364,
+   "cold": 0.24443327784999871,
+   "warm": 0.19472953906651694
+  },
+  "Claude Opus 5.5, zero-shot": {
+   "full_test": 0.19791899906698693,
+   "common_rows": 0.19791899906698693,
+   "cold": 0.20926841171917093,
+   "warm": 0.18231920876816823
+  },
+  "Claude Sonnet 5.5, zero-shot": {
+   "full_test": 0.18170627943968498,
+   "common_rows": 0.18170627943968498,
+   "cold": 0.19173466871096922,
+   "warm": 0.16792223840943374
+  },
+  "Claude Haiku 5.5, zero-shot": {
+   "full_test": 0.18629401732397732,
+   "common_rows": 0.18629401732397732,
+   "cold": 0.19335869812974094,
+   "warm": 0.1765835994833859
+  },
+  "Routed: Tranche-0.15B (cold) / recent popularity (warm)": {
+   "full_test": 0.2398926680340086,
+   "common_rows": 0.2398926680340086,
+   "cold": 0.23522303080927098,
+   "warm": 0.24631109370147658,
+   "ndcg@10_common": 0.2569002904835478,
+   "hit@1_common": 0.12304250559284116,
+   "hit@10_common": 0.49356823266219235
+  }
+ },
+ "matching_tests": [
+  {
+   "a": "Tranche-0.15B",
+   "b": "Logistic regression",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.0006927839861628188,
+   "ci_row": [
+    -0.0012935562742626126,
+    0.0027284883830615532
+   ],
+   "ci_cluster": [
+    -0.0013496977417182775,
+    0.002879366940954701
+   ],
+   "p_cluster": 0.5174,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Tranche-0.15B",
+   "b": "ModernBERT-base",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.0011422782303375234,
+   "ci_row": [
+    -0.013240207668177876,
+    0.015095130666074227
+   ],
+   "ci_cluster": [
+    -0.013418674586453034,
+    0.015620909061258128
+   ],
+   "p_cluster": 0.8785999999999999,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Tranche-0.15B",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.01809971429922976,
+   "ci_row": [
+    -0.0013845584633373706,
+    0.03814230417214888
+   ],
+   "ci_cluster": [
+    -0.0017903838495550819,
+    0.03845432702220356
+   ],
+   "p_cluster": 0.07300000000000001,
+   "p_holm": 0.9074
+  },
+  {
+   "a": "Tranche-2B",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.02069188210960315,
+   "ci_row": [
+    0.0033474731331130025,
+    0.03844919029707954
+   ],
+   "ci_cluster": [
+    0.0033361453262778554,
+    0.03805114537841834
+   ],
+   "p_cluster": 0.019399999999999997,
+   "p_holm": 0.3297999999999999
+  },
+  {
+   "a": "ModernBERT-large",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.003167926313530201,
+   "ci_row": [
+    -0.014177874188294875,
+    0.019843914609705526
+   ],
+   "ci_cluster": [
+    -0.013797633462661487,
+    0.01990049178216227
+   ],
+   "p_cluster": 0.707,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Tranche-0.15B + pre-training",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.017769404913172457,
+   "ci_row": [
+    -0.001340486499512585,
+    0.03710994907302804
+   ],
+   "ci_cluster": [
+    -0.002108162257751477,
+    0.03634333156001239
+   ],
+   "p_cluster": 0.079,
+   "p_holm": 0.9074
+  },
+  {
+   "a": "Tranche-2B",
+   "b": "Tranche-0.15B",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.002592167810373389,
+   "ci_row": [
+    -0.011042132748450261,
+    0.016144350573108132
+   ],
+   "ci_cluster": [
+    -0.011062267259658224,
+    0.016383453929587805
+   ],
+   "p_cluster": 0.6954,
+   "p_holm": 1.0
+  },
+  {
+   "a": "ModernBERT-base",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.016957436068892235,
+   "ci_row": [
+    -0.0011275934713386173,
+    0.03459954411769515
+   ],
+   "ci_cluster": [
+    -4.971782462735316e-05,
+    0.034541256207969856
+   ],
+   "p_cluster": 0.0518,
+   "p_holm": 0.7252
+  },
+  {
+   "a": "Logistic regression",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.017406930313066938,
+   "ci_row": [
+    -0.00253429240949795,
+    0.03795032822322796
+   ],
+   "ci_cluster": [
+    -0.002747166347773603,
+    0.03758669444003947
+   ],
+   "p_cluster": 0.0922,
+   "p_holm": 0.9074
+  },
+  {
+   "a": "Recent popularity",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.0122047303728431,
+   "ci_row": [
+    -0.007766204846080568,
+    0.032199003844743744
+   ],
+   "ci_cluster": [
+    -0.008843190141969142,
+    0.033135643005689296
+   ],
+   "p_cluster": 0.26339999999999997,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Tranche-0.15B + pre-training",
+   "b": "Tranche-0.15B",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": -0.000330309386057309,
+   "ci_row": [
+    -0.0034468868062822863,
+    0.00272283695343355
+   ],
+   "ci_cluster": [
+    -0.00331015881902438,
+    0.002653896153672312
+   ],
+   "p_cluster": 0.8422,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Tranche-0.15B",
+   "b": "Recent popularity",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.005894983926386657,
+   "ci_row": [
+    -0.014420518430571792,
+    0.026612536113858908
+   ],
+   "ci_cluster": [
+    -0.014544082976216254,
+    0.025966584420944825
+   ],
+   "p_cluster": 0.5681999999999999,
+   "p_holm": 1.0
+  },
+  {
+   "a": "LightGBM, history features",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.029212789468001748,
+   "ci_row": [
+    0.009388125921619016,
+    0.04950372880245381
+   ],
+   "ci_cluster": [
+    0.009945282945687148,
+    0.04902711624728547
+   ],
+   "p_cluster": 0.0042,
+   "p_holm": 0.0798
+  },
+  {
+   "a": "LightGBM, history features",
+   "b": "Tranche-0.15B",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.011113075168771988,
+   "ci_row": [
+    0.0019814120448898727,
+    0.020387426021836387
+   ],
+   "ci_cluster": [
+    0.0017123724027035758,
+    0.02003585802687578
+   ],
+   "p_cluster": 0.0202,
+   "p_holm": 0.3297999999999999
+  },
+  {
+   "a": "LightGBM, history features",
+   "b": "Recent popularity",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.017008059095158644,
+   "ci_row": [
+    -0.0010407590951535663,
+    0.03503158640822196
+   ],
+   "ci_cluster": [
+    -0.0012369829312547137,
+    0.0348665691893327
+   ],
+   "p_cluster": 0.07020000000000001,
+   "p_holm": 0.9074
+  },
+  {
+   "a": "Tranche-2B",
+   "b": "LightGBM, history features",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": -0.0085209073583986,
+   "ci_row": [
+    -0.02230263723598429,
+    0.005328804705079131
+   ],
+   "ci_cluster": [
+    -0.022484392524862225,
+    0.0056759076908375365
+   ],
+   "p_cluster": 0.2394,
+   "p_holm": 1.0
+  },
+  {
+   "a": "Routed: Tranche-0.15B (cold) / recent popularity (warm)",
+   "b": "Tranche-0.15B",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.023873954667791904,
+   "ci_row": [
+    0.010352011263652355,
+    0.03788335785899417
+   ],
+   "ci_cluster": [
+    0.009714131047647416,
+    0.03768933447261838
+   ],
+   "p_cluster": 0.0006000000000000001,
+   "p_holm": 0.013800000000000002
+  },
+  {
+   "a": "Routed: Tranche-0.15B (cold) / recent popularity (warm)",
+   "b": "Recent popularity",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.029768938594178562,
+   "ci_row": [
+    0.015350433139117702,
+    0.04420648201127126
+   ],
+   "ci_cluster": [
+    0.01539056815715517,
+    0.04386413288050984
+   ],
+   "p_cluster": 0.0006000000000000001,
+   "p_holm": 0.013800000000000002
+  },
+  {
+   "a": "Routed: Tranche-0.15B (cold) / recent popularity (warm)",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.04197366896702166,
+   "ci_row": [
+    0.021603122990069973,
+    0.06258914421756587
+   ],
+   "ci_cluster": [
+    0.020889163802956013,
+    0.06190028025528448
+   ],
+   "p_cluster": 0.001,
+   "p_holm": 0.021
+  },
+  {
+   "a": "Routed: Tranche-0.15B (cold) / recent popularity (warm)",
+   "b": "Tranche-2B",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.02128178685741851,
+   "ci_row": [
+    0.0041786164727305305,
+    0.038713173670585084
+   ],
+   "ci_cluster": [
+    0.004131651274866964,
+    0.03865931489300627
+   ],
+   "p_cluster": 0.0118,
+   "p_holm": 0.2124
+  },
+  {
+   "a": "Routed: Tranche-0.15B (cold) / recent popularity (warm)",
+   "b": "LightGBM, history features",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.012760879499019915,
+   "ci_row": [
+    -0.0007349725716798473,
+    0.02568704779498956
+   ],
+   "ci_cluster": [
+    -0.0010709110727494511,
+    0.02630649884718496
+   ],
+   "p_cluster": 0.0698,
+   "p_holm": 0.9074
+  },
+  {
+   "a": "ModernBERT-base + pre-training",
+   "b": "ModernBERT-base",
+   "rows": "full test",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.0086245634613445,
+   "ci_row": [
+    0.0007232585456573266,
+    0.0158901578426153
+   ],
+   "ci_cluster": [
+    0.0011091127241818763,
+    0.015988155754428603
+   ],
+   "p_cluster": 0.0246,
+   "p_holm": 0.369
+  },
+  {
+   "a": "ModernBERT-base + pre-training",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 1192,
+   "clusters": 1154,
+   "diff": 0.025581999530236738,
+   "ci_row": [
+    0.007938883694904348,
+    0.04347847720780126
+   ],
+   "ci_cluster": [
+    0.008361066339915652,
+    0.043154452529647495
+   ],
+   "p_cluster": 0.0022,
+   "p_holm": 0.044000000000000004
+  }
+ ],
+ "matching_mrr_by_quarter": {
+  "Recent popularity": {
+   "2025Q1": 0.2174,
+   "2025Q2": 0.2212,
+   "2025Q3": 0.2274,
+   "2025Q4": 0.1946,
+   "2026Q1": 0.1964,
+   "2026Q2": 0.213,
+   "2026Q3": 0.4123
+  },
+  "Logistic regression": {
+   "2025Q1": 0.2643,
+   "2025Q2": 0.2319,
+   "2025Q3": 0.2438,
+   "2025Q4": 0.2186,
+   "2026Q1": 0.2113,
+   "2026Q2": 0.2019,
+   "2026Q3": 0.5428
+  },
+  "LightGBM, history features": {
+   "2025Q1": 0.2498,
+   "2025Q2": 0.252,
+   "2025Q3": 0.2595,
+   "2025Q4": 0.2303,
+   "2026Q1": 0.214,
+   "2026Q2": 0.2188,
+   "2026Q3": 0.6283
+  },
+  "Co-lending graph walk": {
+   "2025Q1": 0.2161,
+   "2025Q2": 0.2137,
+   "2025Q3": 0.2129,
+   "2025Q4": 0.185,
+   "2026Q1": 0.1814,
+   "2026Q2": 0.14,
+   "2026Q3": 0.7619
+  },
+  "Tranche-0.15B": {
+   "2025Q1": 0.2648,
+   "2025Q2": 0.2315,
+   "2025Q3": 0.2461,
+   "2025Q4": 0.218,
+   "2026Q1": 0.2115,
+   "2026Q2": 0.2028,
+   "2026Q3": 0.5484
+  },
+  "Tranche-2B": {
+   "2025Q1": 0.2832,
+   "2025Q2": 0.2369,
+   "2025Q3": 0.2334,
+   "2025Q4": 0.2161,
+   "2026Q1": 0.2183,
+   "2026Q2": 0.1924,
+   "2026Q3": 0.7166
+  },
+  "events": {
+   "2025Q1": 638,
+   "2025Q2": 607,
+   "2025Q3": 716,
+   "2025Q4": 854,
+   "2026Q1": 579,
+   "2026Q2": 582,
+   "2026Q3": 31
+  }
+ },
+ "routing_validation": {
+  "Tranche-0.15B": {
+   "cold": 0.2509249456298029,
+   "warm": 0.22428975373296384
+  },
+  "Recent popularity": {
+   "cold": 0.19880951770051983,
+   "warm": 0.23138573747261554
+  },
+  "Logistic regression": {
+   "cold": 0.2504764912622703,
+   "warm": 0.22391714871375573
+  },
+  "LightGBM, history features": {
+   "cold": 0.25348507643860474,
+   "warm": 0.23902048560568614
+  }
+ },
+ "repeat_borrowers_test": {
+  "events": 1192,
+  "borrowers": 1154
+ },
+ "terms_spread_pinball_tests": [
+  {
+   "a": "LightGBM",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 945,
+   "clusters": 707,
+   "diff": -2.398122576317791,
+   "ci_row": [
+    -4.79270318227767,
+    -0.026811810185072196
+   ],
+   "ci_cluster": [
+    -4.9212520528868655,
+    0.11222859028830427
+   ],
+   "p_cluster": 0.0598,
+   "p_holm": 0.1794
+  },
+  {
+   "a": "ModernBERT-large",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 945,
+   "clusters": 707,
+   "diff": -2.0889592838455555,
+   "ci_row": [
+    -4.60873368924257,
+    0.3393431548444333
+   ],
+   "ci_cluster": [
+    -4.8094960741838975,
+    0.5588742876195131
+   ],
+   "p_cluster": 0.12380000000000001,
+   "p_holm": 0.24760000000000001
+  },
+  {
+   "a": "Tranche-Terms-0.15B",
+   "b": "Claude Opus 5.5, zero-shot",
+   "rows": "common",
+   "n": 945,
+   "clusters": 707,
+   "diff": -1.4868477724356768,
+   "ci_row": [
+    -3.9377433805112494,
+    0.9740867869328322
+   ],
+   "ci_cluster": [
+    -4.128126045624772,
+    1.1066103891382584
+   ],
+   "p_cluster": 0.2622,
+   "p_holm": 0.2622
+  },
+  {
+   "a": "Tranche-Terms-0.15B",
+   "b": "LightGBM",
+   "rows": "full test",
+   "n": 2237,
+   "clusters": 1271,
+   "diff": 1.047662025825867,
+   "ci_row": [
+    0.2311392664921582,
+    1.8511540376274171
+   ],
+   "ci_cluster": [
+    0.03825862452854901,
+    2.057325701595233
+   ],
+   "p_cluster": 0.0422,
+   "p_holm": 0.1688
+  },
+  {
+   "a": "LightGBM",
+   "b": "Previous-quarter market level",
+   "rows": "full test",
+   "n": 2237,
+   "clusters": 1271,
+   "diff": -4.460007395851039,
+   "ci_row": [
+    -5.521779066294117,
+    -3.342732539845678
+   ],
+   "ci_cluster": [
+    -5.725985811979431,
+    -3.216685899787406
+   ],
+   "p_cluster": 0.0002,
+   "p_holm": 0.001
+  }
+ ],
+ "pik": {
+  "LightGBM": {
+   "n": 1000.0,
+   "positives": 36.0,
+   "base_rate": 0.036,
+   "auroc": 0.6036047717842323,
+   "avg_precision": 0.0845731791490836,
+   "brier": 0.03433646239272034,
+   "ece": 0.00651158454189415,
+   "precision_top5pct": 0.14,
+   "recall_top5pct": 0.19444444444444445,
+   "precision_top10pct": 0.1,
+   "recall_top10pct": 0.2777777777777778
+  },
+  "Tranche-Terms-0.15B": {
+   "n": 1000.0,
+   "positives": 36.0,
+   "base_rate": 0.036,
+   "auroc": 0.6793405179037958,
+   "avg_precision": 0.13741437825363326,
+   "brier": 0.03608342260122299,
+   "ece": 0.015620790145049496,
+   "precision_top5pct": 0.17333333333333334,
+   "recall_top5pct": 0.24074074074074073,
+   "precision_top10pct": 0.12,
+   "recall_top10pct": 0.3333333333333333
+  },
+  "ModernBERT-large": {
+   "n": 1000.0,
+   "positives": 36.0,
+   "base_rate": 0.036,
+   "auroc": 0.6707680190564008,
+   "avg_precision": 0.15931134775298908,
+   "brier": 0.03751335913936297,
+   "ece": 0.023501239668577912,
+   "precision_top5pct": 0.19333333333333336,
+   "recall_top5pct": 0.26851851851851855,
+   "precision_top10pct": 0.12333333333333334,
+   "recall_top10pct": 0.34259259259259256
+  },
+  "Claude Opus 5.5, zero-shot": {
+   "n": 1000.0,
+   "positives": 36.0,
+   "base_rate": 0.036,
+   "auroc": 0.7345550945136008,
+   "avg_precision": 0.1398184083283868,
+   "brier": 0.0439774,
+   "ece": 0.07849999999999999,
+   "precision_top5pct": 0.24,
+   "recall_top5pct": 0.3333333333333333,
+   "precision_top10pct": 0.15,
+   "recall_top10pct": 0.4166666666666667
+  }
+ },
+ "pik_base_rate": {
+  "train": 0.03103850641773629,
+  "test": 0.030788696752425137,
+  "common_rows": 0.036
+ },
+ "pik_label_in_inputs": {
+  "test_rows": 2371,
+  "rows_whose_input_text_mentions_pik": 0,
+  "train_rows_mentioning": 1,
+  "lightgbm_auroc_all_test": 0.652473264422905,
+  "lightgbm_auroc_without_those_rows": 0.652473264422905,
+  "categories": {
+   "seniority": [
+    "first_lien",
+    "second_lien",
+    "subordinated",
+    "unitranche",
+    "unsecured"
+   ],
+   "facility": [
+    "delayed_draw",
+    "note",
+    "revolver",
+    "term_loan",
+    "unknown"
+   ]
+  }
+ },
+ "spread_interval_conformal": {
+  "LightGBM": {
+   "coverage_before": 0.7152436298614215,
+   "width_before": 225.44611249596855,
+   "adjustment_bps": 30.429282941449436,
+   "coverage_after": 0.7952615109521681,
+   "width_after": 286.30467837886744
+  },
+  "Tranche-Terms-0.15B": {
+   "coverage_before": 0.7521978840709284,
+   "width_before": 252.70630391438803,
+   "adjustment_bps": 15.933315652880141,
+   "coverage_after": 0.8007748472656832,
+   "width_after": 284.57293701171875
+  },
+  "ModernBERT-large": {
+   "coverage_before": 0.7298465206377589,
+   "width_before": 246.21902465820312,
+   "adjustment_bps": 16.144419100806534,
+   "coverage_after": 0.7924303382506332,
+   "width_after": 278.5078633626302
+  }
+ },
+ "cost": {
+  "assumptions": {
+   "gpu_usd_per_hour": 1.006,
+   "cpu_usd_per_hour_assumed": 0.2,
+   "batched": "batch size 256, bfloat16 autocast, one A10G at full utilisation, sorted by length",
+   "one_at_a_time": "single-request latency x GPU rate, one request in flight",
+   "claude": "measured spend through the batch interface, which is half the synchronous list price"
+  },
+  "models": {
+   "Tranche-0.15B": {
+    "batched_rows_per_s_bs256": 1959.337213145646,
+    "usd_per_1m_batched": 0.14262192468432036,
+    "latency_ms_single": 19.666234652201336,
+    "usd_per_1m_one_at_a_time": 5.495620016698484
+   },
+   "ModernBERT-large": {
+    "batched_rows_per_s_bs256": 926.8764363360539,
+    "usd_per_1m_batched": 0.3014905045478224,
+    "latency_ms_single": 24.74359671274821,
+    "usd_per_1m_one_at_a_time": 6.914460636951305
+   },
+   "qwen3.5-0.8B_name+inc": {
+    "batched_rows_per_s_bs256": 208.5461344588361,
+    "usd_per_1m_batched": 1.3399646326199475,
+    "latency_ms_single": 109.10820960998535,
+    "usd_per_1m_one_at_a_time": 30.489683018790352
+   },
+   "Tranche-2B": {
+    "batched_rows_per_s_bs256": 156.87673396202035,
+    "usd_per_1m_batched": 1.7812994788130758,
+    "latency_ms_single": 111.36110623677571,
+    "usd_per_1m_one_at_a_time": 31.119242465054544
+   },
+   "Logistic regression": {
+    "batched_rows_per_s": 129049.56805738325,
+    "usd_per_1m_batched": 0.0004304978032228066,
+    "latency_ms_single": 9.805440902709961,
+    "usd_per_1m_one_at_a_time": 0.5447467168172201
+   },
+   "Claude Haiku 5.5, zero-shot": {
+    "usd_per_1m_batch_interface": 73.59589974832205,
+    "usd_per_1m_synchronous_list_price": 147.1917994966441,
+    "tokens_in_per_decision": 893.0780201342282,
+    "tokens_out_per_decision": 265.90687919463085
+   },
+   "Claude Sonnet 5.5, zero-shot": {
+    "usd_per_1m_batch_interface": 771.7802013422815,
+    "usd_per_1m_synchronous_list_price": 1543.560402684563,
+    "tokens_in_per_decision": 893.0780201342282,
+    "tokens_out_per_decision": 134.22231543624162
+   },
+   "Claude Opus 5.5, zero-shot": {
+    "usd_per_1m_batch_interface": 1311.8909395973158,
+    "usd_per_1m_synchronous_list_price": 2623.7818791946315,
+    "tokens_in_per_decision": 893.0780201342282,
+    "tokens_out_per_decision": 111.05536912751678
+   }
+  }
+ },
+ "point_in_time": {
+  "build": {
+   "matching_rows_before": {
+    "test": 1306,
+    "train": 5018,
+    "val": 2945
+   },
+   "matching_rows": {
+    "test": 1306,
+    "train": 5013,
+    "val": 2017
+   },
+   "matching_cold_test": 789,
+   "test_events_with_a_lender_not_yet_public": 0.1026,
+   "terms_rows_before": {
+    "test": 3141,
+    "train": 11484,
+    "val": 6684
+   },
+   "terms_rows": {
+    "test": 3141,
+    "train": 10934,
+    "val": 4461
+   }
+  },
+  "n_test": 1192,
+  "n_cold": 713,
+  "models": {
+   "random": {
+    "seeds": 1,
+    "mrr": 0.08736941130545715,
+    "hit@1": 0.02181208053691275,
+    "hit@10": 0.18036912751677853,
+    "mrr_cold": 0.08509452378869019,
+    "mrr_warm": 0.09075562174273241
+   },
+   "popularity": {
+    "seeds": 1,
+    "mrr": 0.18158644862364773,
+    "hit@1": 0.0796979865771812,
+    "hit@10": 0.3699664429530201,
+    "mrr_cold": 0.16480828704794848,
+    "mrr_warm": 0.2065610398626322
+   },
+   "Recent popularity": {
+    "seeds": 1,
+    "mrr": 0.1769847857776838,
+    "hit@1": 0.05453020134228188,
+    "hit@10": 0.4312080536912752,
+    "mrr_cold": 0.16559834554696298,
+    "mrr_warm": 0.1939337041169405
+   },
+   "colender": {
+    "seeds": 1,
+    "mrr": 0.17289569078622105,
+    "hit@1": 0.06963087248322147,
+    "hit@10": 0.3674496644295302,
+    "mrr_cold": 0.16480828704794848,
+    "mrr_warm": 0.18493393476406722
+   },
+   "Co-lending graph walk": {
+    "seeds": 1,
+    "mrr": 0.1728182151379195,
+    "hit@1": 0.08137583892617449,
+    "hit@10": 0.34815436241610737,
+    "mrr_cold": 0.15262160232387018,
+    "mrr_warm": 0.20288123170664013
+   },
+   "Logistic regression": {
+    "seeds": 1,
+    "mrr": 0.21694564214621398,
+    "hit@1": 0.10738255033557047,
+    "hit@10": 0.43708053691275167,
+    "mrr_cold": 0.23348970397079066,
+    "mrr_warm": 0.19231951254094648
+   },
+   "LightGBM (name)": {
+    "seeds": 1,
+    "mrr": 0.1990551790571725,
+    "hit@1": 0.08976510067114093,
+    "hit@10": 0.3934563758389262,
+    "mrr_cold": 0.19705554145139964,
+    "mrr_warm": 0.20203167511753997
+   },
+   "LightGBM, history features": {
+    "seeds": 1,
+    "mrr": 0.22413212836770316,
+    "hit@1": 0.1098993288590604,
+    "hit@10": 0.47063758389261745,
+    "mrr_cold": 0.23117681121231357,
+    "mrr_warm": 0.21364599294347097
+   },
+   "Tranche-0.15B": {
+    "seeds": 3,
+    "mrr": 0.21871167223571697,
+    "hit@1": 0.10961968680089484,
+    "hit@10": 0.4457494407158837,
+    "mrr_cold": 0.237337974871439,
+    "mrr_warm": 0.19098609023306592
+   }
+  },
+  "tests": [
+   {
+    "a": "Tranche-0.15B",
+    "b": "Logistic regression",
+    "n": 1192,
+    "clusters": 1154,
+    "diff": 0.0017660300895029335,
+    "ci_row": [
+     -0.0018885418550054695,
+     0.005438752977443495
+    ],
+    "ci_cluster": [
+     -0.0019200638124910268,
+     0.0053365468506081865
+    ],
+    "p_cluster": 0.3398,
+    "p_holm": 0.36920000000000003
+   },
+   {
+    "a": "Tranche-0.15B",
+    "b": "Recent popularity",
+    "n": 1192,
+    "clusters": 1154,
+    "diff": 0.04172688645803312,
+    "ci_row": [
+     0.02622393330801195,
+     0.05834149036929007
+    ],
+    "ci_cluster": [
+     0.026034762613368862,
+     0.05773462311039588
+    ],
+    "p_cluster": 0.0002,
+    "p_holm": 0.001
+   },
+   {
+    "a": "Tranche-0.15B",
+    "b": "LightGBM, history features",
+    "n": 1192,
+    "clusters": 1154,
+    "diff": -0.0054204561319862125,
+    "ci_row": [
+     -0.013539871537826214,
+     0.002524301717211597
+    ],
+    "ci_cluster": [
+     -0.013736109015079037,
+     0.0023417537900960054
+    ],
+    "p_cluster": 0.18460000000000001,
+    "p_holm": 0.36920000000000003
+   },
+   {
+    "a": "LightGBM, history features",
+    "b": "Recent popularity",
+    "n": 1192,
+    "clusters": 1154,
+    "diff": 0.047147342590019334,
+    "ci_row": [
+     0.031771942823486166,
+     0.06197963714527904
+    ],
+    "ci_cluster": [
+     0.032236685041270606,
+     0.06232121651159732
+    ],
+    "p_cluster": 0.0002,
+    "p_holm": 0.001
+   },
+   {
+    "a": "Logistic regression",
+    "b": "Recent popularity",
+    "n": 1192,
+    "clusters": 1154,
+    "diff": 0.03996085636853019,
+    "ci_row": [
+     0.023917286969114316,
+     0.056439358886633824
+    ],
+    "ci_cluster": [
+     0.024307309706698806,
+     0.05603169518817121
+    ],
+    "p_cluster": 0.0002,
+    "p_holm": 0.001
+   }
+  ],
+  "terms": {
+   "Previous-quarter market level": {
+    "spread_pinball": 37.36636119803308,
+    "spread_mae": 108.79682610639249,
+    "coverage_80": 0.7572641931157801,
+    "pik_auroc": 0.5459303503940293
+   },
+   "LightGBM": {
+    "spread_pinball": 32.32135861603423,
+    "spread_mae": 88.29116185232945,
+    "coverage_80": 0.6902101028162718,
+    "pik_auroc": 0.7216847288291188
+   }
+  }
+ }
+}

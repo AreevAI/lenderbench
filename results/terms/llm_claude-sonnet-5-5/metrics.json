@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "time_utc": "2026-11-28T03:39:34Z",
+  "host": "local-machine",
+  "python": "3.11.14",
+  "git_commit": "d19c549b3d33cec47fea613704aa05fcd3979684",
+  "gpu": null,
+  "data_sha": {
+   "matching.parquet": "e2aec3e6fc634e46",
+   "terms.parquet": "0841c4eae67036e4"
+  },
+  "torch": "2.15.0",
+  "transformers": "5.24.1",
+  "args": {
+   "cmd": "collect",
+   "task": "terms",
+   "name": "claude-sonnet-5-5",
+   "model": "claude-sonnet-5-5",
+   "effort": "low",
+   "config": null,
+   "limit": 0,
+   "max_tokens": 4000,
+   "fewshot": 0,
+   "concurrency": null,
+   "pricing_note": "batch API at 50% of list (2.0/10.0 USD per M tokens); latency not measured (asynchronous batch)"
+  }
+ },
+ "test_sample": {
+  "spread_bps": {
+   "n": 945,
+   "mae": [
+    90.93809523809524,
+    84.52212962962963,
+    97.79309523809525
+   ],
+   "rmse": 137.10083281945577,
+   "r2": 0.17505629770871678,
+   "coverage_80": 0.6857142857142857,
+   "width_80": 178.994708994709,
+   "pinball_mean": [
+    33.78403880070547,
+    31.095405643738978,
+    36.683059964726624
+   ],
+   "pinball@0.1": 33.915608465608464,
+   "pinball@0.5": 45.46904761904762,
+   "pinball@0.9": 21.96746031746032
+  },
+  "years_to_maturity": {
+   "n": 686,
+   "mae": [
+    1.2984608569153682,
+    1.2291977318941658,
+    1.3763491822366964
+   ],
+   "rmse": 1.6415830972293868,
+   "r2": 0.006938175681663217,
+   "coverage_80": 0.46647230320699706,
+   "width_80": 2.231195335276968,
+   "pinball_mean": [
+    0.4490692438117322,
+    0.4204542274717651,
+    0.479389922234661
+   ],
+   "pinball@0.1": 0.41466874400097387,
+   "pinball@0.5": 0.6492304284576841,
+   "pinball@0.9": 0.28330855897653867
+  },
+  "pik": {
+   "n": 1000,
+   "positive_rate": 0.036,
+   "auroc": 0.6228532733978792,
+   "avg_precision": 0.150858917226119,
+   "f1": 0.0975609756097561,
+   "brier": 0.0345424,
+   "ece": 0.032940000000000004
+  }
+ },
+ "usage": {
+  "pricing_note": "batch API at 50% of list (2.0/10.0 USD per M tokens); latency not measured (asynchronous batch)",
+  "n": 1000,
+  "invalid_replies": 0,
+  "errors": 0,
+  "tokens_in": 268662,
+  "tokens_out": 72260,
+  "wall_seconds": 198.82684588432312,
+  "rows_per_s": 5.029501904294137,
+  "latency_ms": {
+   "median": null,
+   "p95": null
+  },
+  "tokens_cache_read": 0,
+  "tokens_cache_write": 0,
+  "usd_total": 0.6299620000000009,
+  "config": "full",
+  "note": "invalid replies fall back to the train-popularity order (matching) or train quantiles (terms)"
+ }
+}

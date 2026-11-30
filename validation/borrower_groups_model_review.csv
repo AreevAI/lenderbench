@@ -1,0 +1,151 @@
+n,group,names_merged,model_verdict,model_confidence,model_reason,flagged
+1,ensemble music school,ensemble music school | ensemble music schools,y,high,Singular/plural variant.,no
+2,west nr,insurance west nr | west nr,unsure,low,"""insurance"" looks like an industry-label prefix, but ""west nr"" is too generic/unknown to confirm.",yes
+3,bolt,bolt | bolt newco,unsure,low,"""bolt"" is a generic name; ""Bolt Newco"" may or may not be the same Bolt.",yes
+4,goeuro travel,goeuro | goeuro travel | omio,y,high,GoEuro was renamed Omio.,no
+5,orthopaedic,orthopaedic | orthopaedic acquire | orthopaedic healthcare pharmaceuticals,unsure,low,"Generic remainder ""orthopaedic""; variants could be different orthopaedic companies.",yes
+6,american allwaste,american allwaste | inv american allwaste,y,high,"""inv"" is a leftover label prefix.",no
+7,arch cutting tools,arch cutting tools | machinery arch cutting tools,y,high,"Industry-label prefix ""machinery"".",no
+8,speed,speed | speed 3 r l | vfs global speed 3 r l,y,medium,"Speed Midco 3 S.a r.l. is the VFS Global borrower; bare ""speed"" is generic.",yes
+9,lhome mortgage trust 2024 rtl4,lhome mortgage trust 2024 rtl4 | lhome mortgage trust 2024 rtl4 abs,y,high,"Same securitisation trust; ""abs"" is an asset-type suffix.",no
+10,audax private credit fund,audax private credit fund | audax private credit fund bnk lns ncna inv commercial services supplies certified collision | certified collision,n,high,Filer/fund name (Audax Private Credit Fund) merged with borrower Certified Collision.,yes
+11,fr arsenal,eagle infrastructure services | fr arsenal,y,medium,FR Arsenal Holdings II is believed to be the Applied-Cleveland / Eagle Infrastructure Services borrower.,yes
+12,mica tool,accel compression | accel compression accel workover services,y,medium,"Both variants are Accel Compression; but the group label ""mica tool"" does not match the names.",yes
+13,angel lux,angel lux | angel lux r l | angel lux rl,y,high,S.a r.l. suffix variants.,no
+14,unlimited technology,health care technology unlimited technology | unlimited technology,y,high,"Industry-label prefix ""health care technology"".",no
+15,kemper sports management,kemper sports management | kemper sports management revolving credit line,y,high,Facility text suffix.,no
+16,clarus commerce marlin dtc ls,clarus commerce marlin dtc ls | clarus commerce marlin dtc ls midco2 | marlin dtc ls,y,high,Marlin DTC-LS Midco 2 dba Clarus Commerce.,no
+17,alixpartners llp,alix partners alixpartners llp | alixpartners llp,y,high,Spacing/duplication variant.,no
+18,asp r pac,asp r pac | containers packaging glass asp r pac,y,high,Industry-label prefix.,no
+19,hills distribution,hills distribution | hills distribution hills ft,y,medium,Likely co-borrower suffix (Hills FT); not verified.,yes
+20,hardenbergh,hardenbergh | the hardenbergh,y,high,"Leading ""the"".",no
+21,aq carver,a q carver | aq carver | coadvantage,y,high,AQ Carver Buyer dba CoAdvantage.,no
+22,conuma resources,conuma coal resources | conuma resources,y,high,Conuma (Coal) Resources.,no
+23,athlete,allstar | allstar athlete | athlete,y,medium,"Athlete Buyer dba Allstar Holdings; bare ""allstar""/""athlete"" are generic.",yes
+24,lsb industries,lsb industries | lsl industries,n,medium,LSB Industries (chemicals issuer) and LSL Industries (LSL Healthcare) appear to be different companies; could be a typo.,yes
+25,heathos,heathos | heathos advance,unsure,low,"Borrower not known to me; ""advance"" suffix could be a different facility or entity.",yes
+26,ansira,ansira | ansira partners,y,high,Ansira Partners.,no
+27,spruce,spruce | vantive spruce,y,medium,"Spruce Bidco is the Vantive borrower; bare ""spruce"" is generic.",yes
+28,marley spoon,marley spoon | marley spoon se,y,high,Legal suffix SE.,no
+29,beacon behavioral,beacon behavioral | beacon behavioral services | beacon behavioral support service | beacon behavioral support services | sd beacon behavioral,y,medium,"Beacon Behavioral (Support) Services variants; ""sd"" prefix unexplained.",yes
+30,wesco,capital goods paint | paint | wesco | wesco aircraft,n,medium,"""paint"" (Paint Intermediate / Wesco Group, auto paint distributor) merged with Wesco Aircraft (Incora), a different company.",yes
+31,cogeco communications,cogeco communications | cogeco communications finance,y,high,Finance subsidiary of same issuer.,no
+32,nti connect,network connex | nti connect,y,medium,NTI Connect is believed to dba Network Connex.,yes
+33,nouryon,akzonobel nouryon | nouryon | nouryon finance,y,high,Nouryon (ex-AkzoNobel specialty chemicals) and its finance entity.,no
+34,aoc lsf11 a5,aoc lsf11 a5 | lsf11 a5,y,high,LSF11 A5 Holdco is the AOC borrower.,no
+35,medrina,medrina | medrina fld,y,high,Suffix variant.,no
+36,milacron iota,jpw industries milacron iota | milacron iota,unsure,low,JPW Industries and Milacron are not known to me as the same borrower.,yes
+37,goldensource,golden source | goldensource,y,high,Spacing variant.,no
+38,american refrigeration,american refrigeration | american refrigeration l l c,y,high,LLC suffix.,no
+39,cmt,cmt | machinery cmt,y,medium,Industry prefix; very short name.,yes
+40,amentum government services,amazon | amentum | amentum amazon | amentum government services,y,medium,"Amazon Holdco is the Amentum borrower; bare ""amazon"" could also be read as Amazon.com.",yes
+41,madison iaq,machinery madison iaq | madison iaq,y,high,Industry prefix.,no
+42,tasty chick n,tasty chick n | tasty chick n tasty chick n,y,high,Duplicated name.,no
+43,bery global vybond,berry global vybond | berry tapes adhesives vybond | bery global vybond | vybond,y,high,"Vybond = Berry tapes/adhesives carve-out; ""bery"" typo.",no
+44,display saldon,display saldon | saldon,y,medium,"""display"" looks like a stray prefix; borrower not well known to me.",yes
+45,harford gold,harford gold | hartford gold,y,medium,Likely typo of (American) Hartford Gold.,yes
+46,blazing star,blazing star | blazing star shields direct | shields health solutions,y,high,Blazing Star Parent = Shields Health Solutions.,no
+47,light and wonder international,light and wonder international | light wonder international,y,high,"""and""/& variant.",no
+48,basha home improvement,basha home improvement | basha home improvements,y,high,Singular/plural.,no
+49,mcafee,mcafee | mcafee enterprise,n,medium,McAfee Corp (consumer) and McAfee Enterprise (Magenta Buyer/Trellix) have been separate borrowers since 2021.,yes
+50,efs cogen,cogen | efs cogen,y,medium,"EFS Cogen Holdings; bare ""cogen"" is generic.",yes
+51,majesco,majesco | majesco asset type | majesco one stop,y,high,Facility/asset-type suffixes.,no
+52,southeast mechanical,mechanical | southeast mechanical,unsure,low,"Bare ""mechanical"" is generic and could be another company.",yes
+53,phantom,phantom | valeris,unsure,low,Not known to me that Phantom is the Valeris borrower.,yes
+54,carolina atlantic roofing suppy,carolina atlantic roofing supply | carolina atlantic roofing suppy,y,high,Typo variant.,no
+55,awan business management awan sign,awan business management awan sign | awan business management awan sign lllc awan promo,y,high,Co-borrower suffix on same SBA borrower.,no
+56,mhe,machinery mhe | mhe | onpoint | onpoint industrial services,n,medium,"MHE Intermediate dba OnPoint Group is one borrower, but ""onpoint industrial services"" is a different company.",yes
+57,oeconnection,oeconnection | oeconnection first lien undrawn | oeconnection ll | oeconnection none | t services oeconnection,y,high,Facility/label junk around OEConnection.,no
+58,ccm,ccm | cresset capital management,y,medium,CCM plausibly abbreviates Cresset Capital Management; abbreviation is ambiguous.,yes
+59,fullstem operations,fullsteam | fullsteam operations | fullstem operations | gs fullsteam operation,y,high,Fullsteam Operations typo/prefix variants.,no
+60,auxi international,auxi international | auxi international commercial finance,y,high,Industry suffix.,no
+61,long term care,insurance services long term care | long term care,y,medium,Industry prefix; Long Term Care Group.,yes
+62,profile products,profile products | profile products profile products,y,high,Duplicated name.,no
+63,apc1,apc1 | apc1 diversified manufacturing,y,high,Industry suffix.,no
+64,mark andy,machinery mark andy | mark andy,y,high,Industry prefix.,no
+65,anteriad,anteriad | flsdanteriad | prtfl comp flsd anteriad,y,high,"Label junk prefixes (FLSD, prtfl comp).",no
+66,ngs,dresser utility solutions | dresser utility solutions l l c | ngs,y,medium,Dresser Utility Solutions was formerly Dresser Natural Gas Solutions (NGS).,yes
+67,chris angels cleaning service,chris angels cleaning service | chris angels cleanning service,y,high,Typo variant.,no
+68,jokr,jokr | jokr r l,y,high,S.a r.l. suffix.,no
+69,petsmart,petsmart | petsmart finance,y,high,Finance entity of same issuer.,no
+70,lendingpoint,lending point | lendingpoint | point lendingpoint,y,high,Spacing/duplication.,no
+71,hero digital hro,hero digital hro | media hero digital hro,y,high,Industry prefix.,no
+72,samgi,amcp samgi | samgi,y,medium,"""amcp"" looks like a sponsor/holdco prefix; not verified.",yes
+73,elso industries,elso industries | kelso industries,y,high,Truncated first letter of Kelso Industries.,no
+74,inmar,inmar | inmar intelligence commercial services supplies | inmar intelligence healthcare,y,high,Inmar Intelligence with industry suffixes.,no
+75,vepf vii,vepf vii | vepf vii wh,y,medium,"Same fund vehicle with ""wh"" suffix; could be a separate warehouse entity.",yes
+76,imo keng,imo keng | keng,y,medium,"""imo"" looks like a stray prefix on Keng Acquisition; not verified.",yes
+77,fortna,fortna | fortna ar,y,medium,"""ar"" suffix may denote a separate receivables facility.",yes
+78,dwyer instruments,dwyer instruments | dwyer instruments illc | dwyer instruments member | dwyer intrumnets,y,high,Typos/suffixes of Dwyer Instruments.,no
+79,corza medical r l,corza medical r l | corza medical srl,y,high,S.r.l. spelling variants.,no
+80,sharethis,predactiv | sharethis,y,medium,ShareThis is believed to have rebranded as Predactiv.,yes
+81,carlstar,carlstar | the carlstar,y,high,"Leading ""the"".",no
+82,ppw aero,ppw aero | pursuit,y,high,PPW Aero Buyer dba Pursuit Aerospace.,no
+83,savor,sauer brands | savor,y,high,Savor Acquisition dba Sauer Brands.,no
+84,copilot provider support services,copilot provider support services | copilot provider support services l l c,y,high,LLC suffix.,no
+85,arvamethod,arva method | arvamethod,y,high,Spacing variant.,no
+86,media,gas media | media,unsure,low,"Bare ""media"" is a generic remainder / industry label and could be any company.",yes
+87,dykstras auto,dykstra s auto | dykstras auto,y,high,Apostrophe variant.,no
+88,lakeview farms,lakeview farms | lakeview farms lvf,y,high,Abbreviation suffix LVF.,no
+89,joa joker 3 r l,joa joker | joa joker 3 r l | joker 3 r l,y,medium,JOA / Joker 3 S.a r.l. variants; not verified.,yes
+90,thrasio,thras io | thrasio | thrasio l l c,y,high,Spacing/suffix variants.,no
+91,ffp receivables spv,ffp receivables spv | florida food products | florida foods products,y,medium,"Same company family, but FFP Receivables SPV is a distinct receivables vehicle from Florida Food Products.",yes
+92,rackspace technology,rackspace technology | rackspace technology global,y,high,Rackspace Technology Global is the borrowing entity.,no
+93,icon,icon | instructure | media icon,unsure,low,"Icon Parent is the Instructure borrower, but ""media icon"" may be a different Icon company.",yes
+94,directv financing,directv | directv financing | media directv financing,y,high,DirecTV Financing with industry prefix.,no
+95,ncr voyix,dragon ncr voyix | ncr voyix,unsure,medium,"Dragon Buyer is the carved-out NCR Voyix digital banking business; plain ""ncr voyix"" may be the parent, a different borrower.",yes
+96,archduke,archduke | archduke software,y,medium,Suffix variant; borrower not well known to me.,yes
+97,king juice,king juice | king juice member,y,high,"""member"" suffix.",no
+98,cadent,cadent | cadent l l c,y,high,LLC suffix.,no
+99,riser interco,insurance riser interco | riser interco,y,high,Industry prefix.,no
+100,featherstone,featherstone | montalban featherstone,y,medium,"Distinctive shared word; ""montalban"" prefix unverified.",yes
+101,boots,boots | multiline retail boots,y,medium,"Industry prefix; ""boots"" is short/generic.",yes
+102,visante,visante | visante acuqisition,y,high,"""acquisition"" typo suffix.",no
+103,jand j darling ventures,clean air lawn care austin nw | jand j darling ventures,y,medium,Looks like an SBA borrower and its dba (J and J Darling Ventures dba Clean Air Lawn Care Austin NW); not verified.,yes
+104,heads up technologies,heads up technologies | heads up technologies industrials,y,high,Industry suffix.,no
+105,all state parts,all state parts | all states parts | parts | trading companies distributors all states parts,unsure,low,"All State(s) Parts variants match, but bare ""parts"" is a generic remainder that could be another company.",yes
+106,wrench,wrench | wrench first lien non affiliated issuer | wrench none,y,high,Label junk suffixes.,no
+107,pave america,pave america | pave america interco | pave america pave america interco | pave america pavement partners interco | pavement | pavement america interco | pavement partners interco,y,medium,"Pave America Interco fka Pavement Partners Interco; bare ""pavement"" is generic.",yes
+108,ardonagh 3 ardonagh,ardonagh | ardonagh 3 ardonagh | ardonagh 3 ardonagh ardonagh | ardonagh 3 ardonagh ardonagh ardonagh | ardonagh the,y,high,Ardonagh Midco 3 variants.,no
+109,roscoe medical,compass health roscoe medical | roscoe medical,y,high,Roscoe Medical / Compass Health Brands.,no
+110,madonna,isio madonna | madonna,y,medium,Madonna Bidco is believed to be the Isio borrower.,yes
+111,mclaren,mclaren | mclaren finance,y,high,Finance entity of same issuer.,no
+112,sentinel,sentinel | simplisafe,unsure,low,"Not known to me that ""Sentinel"" is the SimpliSafe borrower; several unrelated Sentinel borrowers exist.",yes
+113,sparta,sparta | sparta u s,y,medium,"Sparta U.S. HoldCo; bare ""sparta"" is generic.",yes
+114,elliott aviation,elliott aviation | elliott aviation sp ea,y,medium,Suffix looks like sponsor/holdco tag.,yes
+115,fairbanks morse,fairbanks more defense | fairbanks morse | fairbanks morse defense,y,high,Fairbanks Morse Defense with typo.,no
+116,porcelain,building products porcelain | porcelain,y,medium,Industry prefix on Porcelain Acquisition.,yes
+117,fishbowl solutions,fishbowl solutions | inv fishbowl solutions,y,high,"""inv"" label prefix.",no
+118,monroe engineering,monroe engineering | monroe engineering electronic equipment instruments components | monroe engineering industrials | monroe engineering industrials one | monroe engineering one,y,high,Industry/label suffixes.,no
+119,jonah energy south texas,jonah energy south texas | jonah energy south texas mergeco,y,medium,MergeCo suffix on same name.,yes
+120,messer,messer | messer industries,y,high,Messer Industries.,no
+121,shrieve chemical,shrieve | shrieve chemical,y,high,Shrieve Chemical.,no
+122,income contingent student loans 1 2002 2006,income contingent student loans 1 2002 2006 | income contingent student loans 1 2002 2006 abs,y,high,Asset-type suffix on same securitisation.,no
+123,apt healtcare,apt healtcare | apt healtcare revolving credit | apt healthcare,y,high,Typo and facility suffix.,no
+124,summit,insurance summit | summit,unsure,low,"Bare ""summit"" is generic; many unrelated Summit borrowers (e.g. Summit Buyer in consumer services).",yes
+125,audax credit bdc,audax credit bdc | dynatect | ptfl audax credit bdc,n,high,Filer name (Audax Credit BDC) merged with borrower Dynatect.,yes
+126,webcentral,webcentra | webcentral,y,high,Truncated last letter.,no
+127,datacom,datacom | hylan | hylan datacom electrical,y,medium,"Hylan Datacom & Electrical; bare ""datacom"" is generic.",yes
+128,intermedia,high tech industries intermedia | intermedia | intermedia cloud communications,y,high,Intermedia Cloud Communications.,no
+129,power grid components,electric power grid components | power grid components,y,high,Industry prefix.,no
+130,passageways,passageways | t services passageways,y,high,Industry prefix fragment.,no
+131,appfire,appfire | appfire technologies,y,high,Appfire Technologies.,no
+132,antylia scientific,antylia scientific | antylia scientific cpi,y,high,Antylia Scientific fka Cole-Parmer (CPI).,no
+133,radwell,radwell | radwell international | radwell international pa,y,high,Radwell International.,no
+134,precision concepts,containers packaging glass precision concepts | precision concepts,y,high,Industry prefix.,no
+135,elder care opco,elder care opco | health care services elder care opco,y,high,Industry prefix.,no
+136,options it,options it | options technology,y,high,Options Technology / Options IT.,no
+137,meriplex communications,conterra meriplex communications | meriplex communications,unsure,low,"Conterra and Meriplex are, as far as I know, different companies; the combined variant is unexplained.",yes
+138,phaidon,phaidon | phaidon international,y,high,Phaidon International.,no
+139,spencer spirit,spencer spirit | spencer spirit ih,y,high,Holdco suffix.,no
+140,huskies,huskies | huskies gi insurity,y,high,Huskies Parent dba Insurity (GI Partners).,no
+141,dexko,dexko | dexko global,y,high,DexKo Global.,no
+142,protect animals with satellites,information protect animals with satellites | protect animals with satellites,y,high,Industry prefix fragment.,no
+143,genova diagnostics,genova diagnostics | genova diagnostics member,y,high,"""member"" suffix.",no
+144,travelperk,perk international | tk operations | travelperk,y,medium,TravelPerk rebranded as Perk; TK Operations believed to be its borrowing entity.,yes
+145,pavement preservation,pavement preservation | pavement preservation pavement preservation,y,high,Duplicated name.,no
+146,fineline,fineline | fineline merger,y,high,Merger-sub suffix.,no
+147,affinipay,affinipay | affinipay eclipse,y,medium,"""eclipse"" suffix unverified.",yes
+148,walker edison,walker edison | walker edison furniture,y,high,Walker Edison Furniture.,no
+149,information clearinghouse,information clearinghouse | services information clearinghouse,y,high,Industry prefix.,no
+150,flywheel acquireco,fly wheel acquireco | flywheel acquireco,y,high,Spacing variant.,no
